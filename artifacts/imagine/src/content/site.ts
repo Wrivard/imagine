@@ -13,19 +13,22 @@ export const statsNote =
   'Indicateurs publiés sur le profil Houzz de l’entreprise, à revalider avant la mise en ligne. Les 32 projets présentés sur Houzz ne représentent pas l’ensemble des travaux réalisés.';
 
 const d = (f: string) => `${import.meta.env.BASE_URL}images/demo/${f.replace(/\.jpg$/, '.webp')}`;
+const projectPhoto = (f: string) => `${import.meta.env.BASE_URL}images/projects/${f}.webp`;
+// Project photographs from the supplied Houzz profile, reused at the user's request.
+// Legacy media keys remain to avoid breaking page consumers.
 export const img = {
-  hero: d('hero-terrasse.jpg'),
-  pergolaDetail: d('detail-pergola.jpg'),
-  balcon: d('balcon.jpg'),
-  cloture: d('cloture.jpg'),
-  cuisine: d('cuisine.jpg'),
-  sdb: d('salle-de-bain.jpg'),
-  agrandissement: d('agrandissement.jpg'),
-  sousSol: d('sous-sol.jpg'),
-  pergolaTerrasse: d('pergola-terrasse.jpg'),
-  atelier: d('atelier.jpg'),
-  cedre: d('mat-cedre.jpg'),
-  ipe: d('mat-ipe.jpg'),
+  hero: projectPhoto('patio-contemporain'),
+  pergolaDetail: projectPhoto('patio-detail'),
+  balcon: projectPhoto('balcon-1922'),
+  cloture: projectPhoto('patio-ipe-cedre'),
+  cuisine: projectPhoto('cuisine-varennes'),
+  sdb: projectPhoto('salle-de-bain-longueuil'),
+  agrandissement: projectPhoto('agrandissement-etage'),
+  sousSol: projectPhoto('salle-de-bain-longueuil'),
+  pergolaTerrasse: projectPhoto('patio-ensemble'),
+  atelier: projectPhoto('veranda-garage'),
+  cedre: projectPhoto('balcon-cedre'),
+  ipe: projectPhoto('patio-contemporain'),
   garapa: d('mat-garapa.jpg'),
   composite: d('mat-composite.jpg'),
 };
@@ -69,6 +72,7 @@ export const budgetOptions = [
   'À déterminer',
 ];
 export const timelineOptions = [
+  'À déterminer',
   'Dès que possible',
   'Dans les 1 à 3 prochains mois',
   'Dans les 3 à 6 prochains mois',
@@ -107,10 +111,10 @@ export const expertises: { key: string; index: string; title: string; lead: stri
 ];
 
 export const materials = [
-  { n: '01', name: 'Cèdre rouge de l’Ouest', short: 'Cèdre rouge', text: 'Un bois chaleureux et léger, souvent choisi pour les terrasses, les pergolas et les clôtures. Il prend une teinte argentée s’il n’est pas traité.', tone: 'Teintes rosées à brun miel', image: img.cedre },
-  { n: '02', name: 'Ipé', short: 'Ipé', text: 'Un bois franc tropical très dense, utilisé pour les planchers de terrasse. Son grain serré et sa teinte foncée donnent un fini sobre.', tone: 'Brun profond', image: img.ipe },
-  { n: '03', name: 'Garapa', short: 'Garapa', text: 'Un bois franc tropical aux tons dorés, plus clair que l’ipé. Une option lumineuse pour les terrasses contemporaines.', tone: 'Doré, miel clair', image: img.garapa },
-  { n: '04', name: 'Composite', short: 'Composite', text: 'Une alternative pour ceux qui recherchent une autre apparence et un entretien différent du bois naturel.', tone: 'Selon la gamme choisie', image: img.composite },
+  { n: '01', name: 'Cèdre rouge de l’Ouest', short: 'Cèdre rouge', text: 'Un bois chaleureux et léger, souvent choisi pour les terrasses, les pergolas et les clôtures. Il prend une teinte argentée s’il n’est pas traité.', tone: 'Teintes rosées à brun miel', image: img.cedre, imageLabel: 'Balcon en cèdre rouge — projet à Montréal' },
+  { n: '02', name: 'Ipé', short: 'Ipé', text: 'Un bois franc tropical très dense, utilisé pour les planchers de terrasse. Son grain serré et sa teinte foncée donnent un fini sobre.', tone: 'Brun profond', image: img.ipe, imageLabel: 'Patio contemporain en ipé — projet à Montréal' },
+  { n: '03', name: 'Garapa', short: 'Garapa', text: 'Un bois franc tropical aux tons dorés, plus clair que l’ipé. Une option lumineuse pour les terrasses contemporaines.', tone: 'Doré, miel clair', image: img.garapa, imageLabel: 'Texture illustrative — pas une photo de réalisation' },
+  { n: '04', name: 'Composite', short: 'Composite', text: 'Une alternative pour ceux qui recherchent une autre apparence et un entretien différent du bois naturel.', tone: 'Selon la gamme choisie', image: img.composite, imageLabel: 'Texture illustrative — pas une photo de réalisation' },
 ];
 
 export type ProjectCat = 'exterieur' | 'renovation' | 'agrandissement';
@@ -120,15 +124,15 @@ export const projectFilters: { id: 'tous' | ProjectCat; label: string }[] = [
   { id: 'renovation', label: 'Rénovation' },
   { id: 'agrandissement', label: 'Agrandissement' },
 ];
-// Images de démonstration générées — à remplacer par les photos approuvées.
-export const projects: { id: string; title: string; place: string; cat: ProjectCat; catLabel: string; image: string; alt: string; layout: string }[] = [
-  { id: 'terrasse-multiniveau', title: 'Terrasse sur deux niveaux', place: 'Rive-Sud', cat: 'exterieur', catLabel: 'Patio et terrasse', image: img.hero, alt: 'Terrasse de bois sur deux niveaux à l’arrière d’une maison contemporaine', layout: 'wide' },
-  { id: 'agrandissement-etage', title: 'Agrandissement avec ajout d’un étage', place: 'Rive-Sud', cat: 'agrandissement', catLabel: 'Agrandissement', image: img.agrandissement, alt: 'Maison avec un étage ajouté, revêtement métallique et bois', layout: 'tall' },
-  { id: 'cuisine-varennes', title: 'Rénovation de cuisine', place: 'Varennes', cat: 'renovation', catLabel: 'Cuisine', image: img.cuisine, alt: 'Cuisine rénovée aux armoires de bois pâle', layout: 'square' },
-  { id: 'pergola-jardin', title: 'Terrasse et pergola', place: 'Saint-Bruno-de-Montarville', cat: 'exterieur', catLabel: 'Pergola', image: img.pergolaTerrasse, alt: 'Terrasse de jardin avec banc intégré et pergola', layout: 'square' },
-  { id: 'sdb-longueuil', title: 'Rénovation de salle de bain', place: 'Longueuil', cat: 'renovation', catLabel: 'Salle de bain', image: img.sdb, alt: 'Salle de bain rénovée avec douche vitrée', layout: 'tall' },
-  { id: 'balcon-plex', title: 'Balcon et garde-corps', place: 'Montréal', cat: 'exterieur', catLabel: 'Balcon', image: img.balcon, alt: 'Balcon de bois avec garde-corps noir sur un plex de brique', layout: 'wide' },
-  { id: 'cloture-lattes', title: 'Clôture à lattes horizontales', place: 'Boucherville', cat: 'exterieur', catLabel: 'Clôture', image: img.cloture, alt: 'Clôture de bois à lattes horizontales', layout: 'square' },
+// Titles and locations verified against the profile's ProjectStore; unknown locations are omitted.
+export const projects: { id: string; title: string; place: string; cat: ProjectCat; catLabel: string; image: string; alt: string; layout: string; source: string }[] = [
+  { id: 'patio-ipe-cedre', title: 'Patio en ipé et cèdre rouge', place: 'Longueuil', cat: 'exterieur', catLabel: 'Patio et terrasse', image: projectPhoto('patio-ipe-cedre'), alt: 'Plancher de patio en ipé et cèdre rouge avec garde-corps vitré', layout: 'wide', source: 'https://www.houzz.com/hznb/projects/patio-en-ipe-et-cedre-rouge-ipe-and-red-cedar-deck-pj-vj~1992611' },
+  { id: 'agrandissement-etage', title: 'Ajout d’un étage sur une maison', place: '', cat: 'agrandissement', catLabel: 'Agrandissement', image: img.agrandissement, alt: 'Maison agrandie avec ajout d’un étage et revêtement clair', layout: 'tall', source: 'https://www.houzz.com/hznb/projects/rajout-d-un-etage-sur-une-maison-pj-vj~7622687' },
+  { id: 'cuisine-varennes', title: 'Rénovation de cuisine', place: 'Varennes', cat: 'renovation', catLabel: 'Cuisine', image: img.cuisine, alt: 'Cuisine blanche rénovée avec îlot central et luminaires suspendus', layout: 'square', source: 'https://www.houzz.com/hznb/projects/modern-kitchen-renovation-pj-vj~7160534' },
+  { id: 'patio-contemporain', title: 'Patio contemporain en ipé', place: 'Montréal', cat: 'exterieur', catLabel: 'Patio', image: img.hero, alt: 'Patio en ipé avec coin détente, marches et garde-corps vitré', layout: 'square', source: 'https://www.houzz.com/hznb/projects/contemporary-ipe-deck-patio-en-ipe-contemporain-pj-vj~1992712' },
+  { id: 'sdb-longueuil', title: 'Salle de bain au sous-sol', place: 'Longueuil', cat: 'renovation', catLabel: 'Salle de bain', image: img.sdb, alt: 'Salle de bain avec vasque blanche et mosaïque murale', layout: 'tall', source: 'https://www.houzz.com/hznb/projects/salle-de-bain-au-sous-sol-basement-bathroom-pj-vj~2043238' },
+  { id: 'balcon-1922', title: 'Reproduction d’un balcon de 1922', place: 'Montréal', cat: 'exterieur', catLabel: 'Balcon', image: img.balcon, alt: 'Escalier extérieur avec garde-corps blanc reproduisant un balcon de 1922', layout: 'wide', source: 'https://www.houzz.com/hznb/projects/reproduction-of-a-1922-balcony-pj-vj~1366062' },
+  { id: 'renovation-saint-lambert', title: 'Rénovation extérieure complète', place: 'Saint-Lambert', cat: 'renovation', catLabel: 'Rénovation', image: projectPhoto('renovation-saint-lambert'), alt: 'Façade rénovée d’une maison de plain-pied avec pierre et aménagement extérieur', layout: 'square', source: 'https://www.houzz.com/hznb/projects/renovation-complete-exterieur-d-une-maison-pj-vj~7622693' },
 ];
 
 export const timeline = [

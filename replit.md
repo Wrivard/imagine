@@ -44,7 +44,7 @@ Outdoor structures (patios, terraces, balconies, fences, pergolas, privacy scree
 ## User preferences
 
 - Use the new-site brief as the functional requirements source; the accompanying “effet wow” document supplies visual guidance, not a request to preserve or modify the old site.
-- Use the supplied official logo. Demonstration imagery must be identified and easy to replace; never republish Houzz project images or individual reviews without authorization.
+- Use the supplied official logo. The user authorized reuse of Imagine Entrepreneurs' project photos from the supplied Houzz profile; retain accurate project titles, locations and source links. Do not republish individual reviews without authorization. Remaining illustrative material textures must be clearly identified.
 - Do not fabricate testimonials, credentials, email addresses, photos of staff, or completed-project totals.
 - Business phone is provisionally 514 617-4787 as specified in the brief; Houzz lists a different number. Keep it centralized for confirmation.
 - The user wants a small visual in every content section and dislikes the monospaced tag font. Favor warm neutrals over green for this site.

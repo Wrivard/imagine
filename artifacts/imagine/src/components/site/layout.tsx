@@ -135,7 +135,7 @@ function Footer() {
           <span>© {new Date().getFullYear()} {business.legalName} — Licence RBQ {business.rbq}</span>
           <span className="flex gap-6">
             <button className="link-u" onClick={() => setPrivacy(true)} data-testid="button-footer-privacy">Confidentialité</button>
-            <span>Images de démonstration</span>
+            <a className="link-u" href={business.houzzUrl} target="_blank" rel="noopener noreferrer">Photographies de projets : Houzz</a>
           </span>
         </div>
       </div>

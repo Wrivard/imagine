@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { ArrowLeft, ArrowRight, X } from 'lucide-react';
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogClose } from '@/components/ui/dialog';
 
-export type LightboxItem = { id: string; image: string; alt: string; title: string; place: string; catLabel: string };
+export type LightboxItem = { id: string; image: string; alt: string; title: string; place: string; catLabel: string; source: string };
 
 export function Lightbox({ items, index, onIndex, onClose }: { items: LightboxItem[]; index: number | null; onIndex: (i: number) => void; onClose: () => void }) {
   const open = index !== null && items.length > 0;
@@ -34,9 +34,9 @@ export function Lightbox({ items, index, onIndex, onClose }: { items: LightboxIt
             <div className="px-5 sm:px-8 py-5 flex flex-wrap items-baseline justify-between gap-3 shrink-0">
               <div>
                 <DialogTitle className="text-[22px] font-medium tracking-tight">{item.title}</DialogTitle>
-                <DialogDescription className="caption opacity-70 mt-1 text-inherit">{item.place} — {item.catLabel}</DialogDescription>
+                <DialogDescription className="caption opacity-70 mt-1 text-inherit">{item.place ? `${item.place} — ` : ''}{item.catLabel}</DialogDescription>
               </div>
-              <span className="caption opacity-55">Image de démonstration, à remplacer par une photo de projet approuvée</span>
+              <a href={item.source} target="_blank" rel="noopener noreferrer" className="caption min-h-11 inline-flex items-center link-u opacity-75 hover:opacity-100">Voir ce projet sur Houzz</a>
             </div>
           </>
         )}

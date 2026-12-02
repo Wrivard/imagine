@@ -1,21 +1,21 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'wouter';
-import { ArrowUpRight, ArrowRight, Plus, Minus, CalendarDays, Star, MessageSquareText, Award, MessagesSquare, PencilRuler, FileText, Hammer, ClipboardCheck, Ruler } from 'lucide-react';
+import { ArrowUpRight, ArrowRight, Plus, Minus, CalendarDays, Star, MessageSquareText, Award, MessagesSquare, PencilRuler, FileText, Hammer, ClipboardCheck } from 'lucide-react';
 import { ResponsiveImage } from '@/components/site/responsive-image';
 import { RatingBar, GrowthRings } from '@/components/site/section-visuals';
-import { ServiceAreaMap } from '@/components/site/service-area-map';
+import { ServiceAreas } from '@/components/site/service-area-map';
 import { houzzAwards } from '@/content/houzz-awards';
 import { SiteLayout, NavHashLink } from '@/components/site/layout';
 import { Lightbox } from '@/components/site/lightbox';
 import { useSeo } from '@/lib/seo';
 import {
   business, stats, statsNote, img, expertises, materials, projects, projectFilters,
-  timeline, processSteps, areas, professionalLogos,
+  timeline, processSteps, professionalLogos,
 } from '@/content/site';
 
 
-function DemoTag({ className = '' }: { className?: string }) {
-  return <span className={`caption ${className}`}>Image de démonstration</span>;
+function PhotoCredit({ className = '' }: { className?: string }) {
+  return <span className={`caption ${className}`}>Projet Imagine Entrepreneurs</span>;
 }
 
 function Hero() {
@@ -50,18 +50,18 @@ function Hero() {
         <div className="relative grid grid-cols-12 gap-x-6">
           <figure className="col-span-12 lg:col-span-10 relative">
             <div className="aspect-[4/5] sm:aspect-[16/9] overflow-hidden bg-muted">
-              <ResponsiveImage src={img.hero} alt="Terrasse de cèdre sur deux niveaux à l’arrière d’une maison contemporaine" className="h-full w-full object-cover" loading="eager" fetchPriority="high" sizes="(min-width:1024px) 80vw, 100vw" />
+              <ResponsiveImage src={img.hero} alt="Patio contemporain en ipé avec coin détente et garde-corps vitré à Montréal" className="h-full w-full object-cover" loading="eager" fetchPriority="high" sizes="(min-width:1024px) 80vw, 100vw" />
             </div>
             <figcaption className="mt-3 flex flex-wrap sm:flex-col gap-x-4 gap-y-1 text-muted-foreground">
-              <span className="caption">Terrasse sur deux niveaux — Rive-Sud</span>
-              <DemoTag />
+              <span className="caption">Patio contemporain en ipé — Montréal</span>
+              <PhotoCredit />
             </figcaption>
           </figure>
           <figure className="hidden sm:block absolute right-0 -bottom-14 w-[32%] lg:w-[24%] z-10">
             <div className="aspect-[3/4] overflow-hidden border-[10px] border-background bg-muted">
-              <ResponsiveImage src={img.pergolaDetail} alt="Détail d’assemblage d’une pergola de bois avec quincaillerie noire" className="h-full w-full object-cover" sizes="(min-width:1024px) 24vw, 32vw" />
+              <ResponsiveImage src={img.pergolaDetail} alt="Coin repas sur un patio en ipé et cèdre rouge à Longueuil" className="h-full w-full object-cover" sizes="(min-width:1024px) 24vw, 32vw" />
             </div>
-            <figcaption className="caption mt-2 text-muted-foreground pl-[10px]">Détail — assemblage de pergola</figcaption>
+            <figcaption className="caption mt-2 text-muted-foreground pl-[10px]">Un patio pensé pour les beaux jours</figcaption>
           </figure>
         </div>
       </div>
@@ -109,12 +109,12 @@ function Intro() {
       <div className="wrap grid grid-cols-12 gap-x-6 gap-y-14">
         <div className="col-span-12 lg:col-span-6 lg:col-start-1 relative">
           <div className="aspect-[4/5] w-[82%] overflow-hidden img-zoom">
-            <ResponsiveImage src={img.pergolaTerrasse} alt="Terrasse de jardin avec banc intégré et pergola au coucher du soleil" className="h-full w-full object-cover" sizes="(min-width:1024px) 40vw, 82vw" />
+            <ResponsiveImage src={img.pergolaTerrasse} alt="Patio en ipé et cèdre rouge avec coin repas à Longueuil" className="h-full w-full object-cover" sizes="(min-width:1024px) 40vw, 82vw" />
           </div>
           <div className="absolute right-0 bottom-[-40px] w-[44%] aspect-square overflow-hidden border-[10px] border-[hsl(var(--secondary))]">
-            <ResponsiveImage src={img.cedre} alt="Gros plan de planches de bois de couleur chaude" className="h-full w-full object-cover" sizes="(min-width:1024px) 22vw, 44vw" />
+            <ResponsiveImage src={img.cedre} alt="Balcons en cèdre rouge sur un immeuble montréalais" className="h-full w-full object-cover" sizes="(min-width:1024px) 22vw, 44vw" />
           </div>
-          <DemoTag className="block mt-4 text-muted-foreground" />
+          <PhotoCredit className="block mt-4 text-muted-foreground" />
         </div>
         <div className="col-span-12 lg:col-span-5 lg:col-start-8 flex flex-col justify-center">
           <p className="label text-accent">Imagine Entrepreneurs</p>
@@ -205,7 +205,7 @@ function Expertises() {
               </div>
               <div className="mt-3 flex justify-between text-muted-foreground">
                 <span className="caption">{svc.title}</span>
-                <DemoTag />
+                <PhotoCredit />
               </div>
             </div>
           </div>
@@ -244,14 +244,14 @@ function Materials() {
         </div>
         <div className="col-span-12 lg:col-span-6 lg:col-start-7" role="tabpanel">
           <div className="relative aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] overflow-hidden bg-black/20">
-            <ResponsiveImage key={mat.n} src={mat.image} alt={`Texture illustrant ${mat.name}`} className="absolute inset-0 h-full w-full object-cover" sizes="(min-width:1024px) 45vw, 100vw" />
+            <ResponsiveImage key={mat.n} src={mat.image} alt={`${mat.name} — ${mat.imageLabel}`} className="absolute inset-0 h-full w-full object-cover" sizes="(min-width:1024px) 45vw, 100vw" />
             <span className="absolute top-4 left-4 display text-[clamp(70px,11vw,150px)] text-[hsl(var(--ivory)/0.85)] leading-none mix-blend-overlay">{mat.n}</span>
           </div>
           <div className="mt-6 grid sm:grid-cols-[1fr_auto] gap-4">
             <p className="text-[16px] leading-relaxed opacity-85 max-w-[48ch]" aria-live="polite">{mat.text}</p>
             <div className="caption opacity-60 sm:text-right">
               <span className="block">Ton : {mat.tone}</span>
-              <span className="block mt-1">Texture de démonstration (illustration)</span>
+              <span className="block mt-1">{mat.imageLabel}</span>
             </div>
           </div>
         </div>
@@ -299,17 +299,26 @@ function Portfolio() {
                 </div>
                 <div className="mt-3 w-full shrink-0 flex flex-col md:flex-row md:items-baseline justify-between gap-x-3 gap-y-1">
                   <span className="text-[16px] tracking-tight">{p.title}</span>
-                  <span className="caption text-muted-foreground">{p.place} — {p.catLabel}</span>
+                  <span className="caption text-muted-foreground">{p.place ? `${p.place} — ` : ''}{p.catLabel}</span>
                 </div>
               </button>
             </li>
           ))}
         </ul>
         <div className="mt-16 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-border pt-6">
-          <p className="caption text-muted-foreground max-w-xl">Images de démonstration générées pour la maquette. Elles seront remplacées par des photographies de projets autorisées.</p>
+          <p className="caption text-muted-foreground max-w-xl">Photographies de réalisations publiées sur le profil Houzz d’Imagine Entrepreneurs. Les titres et lieux reprennent les renseignements des projets.</p>
           <a href={business.houzzUrl} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-2 text-[15px] link-u" data-testid="link-houzz-portfolio">
             Voir les 32 projets publiés sur Houzz <ArrowUpRight className="h-4 w-4 arrow-move" />
           </a>
+        </div>
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-[1fr_auto] items-center gap-6 bg-secondary/60 px-6 py-7 sm:px-8">
+          <div>
+            <p className="text-[clamp(22px,2.4vw,30px)] tracking-[-0.02em] leading-tight">Un projet semblable en tête?</p>
+            <p className="mt-2 text-[15px] text-muted-foreground max-w-[52ch]">Décrivez votre propriété et ce que vous imaginez. Nous vous recontactons pour en discuter.</p>
+          </div>
+          <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-accent transition-colors font-medium text-[15px]" data-testid="link-portfolio-quote">
+            Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
+          </Link>
         </div>
       </div>
       <Lightbox items={list} index={lb} onIndex={setLb} onClose={() => setLb(null)} />
@@ -340,8 +349,8 @@ function About() {
         </div>
         <div className="col-span-12 lg:col-span-5 lg:col-start-8">
           <figure className="lg:mt-24">
-            <div className="aspect-[3/4] overflow-hidden"><ResponsiveImage src={img.atelier} alt="Équerre, crayon et planches de cèdre fraîchement coupées sur un chevalet" className="h-full w-full object-cover" sizes="(min-width:1024px) 38vw, 100vw" /></div>
-            <figcaption className="mt-3 flex justify-between text-muted-foreground"><span className="caption">Sur le chantier</span><DemoTag /></figcaption>
+            <div className="aspect-[3/4] overflow-hidden"><ResponsiveImage src={img.atelier} alt="Extension de garage avec véranda vitrée au-dessus, réalisée par Imagine Entrepreneurs" className="h-full w-full object-cover" sizes="(min-width:1024px) 38vw, 100vw" /></div>
+            <figcaption className="mt-3 flex flex-wrap justify-between gap-2 text-muted-foreground"><span className="caption">Extension et véranda</span><PhotoCredit /></figcaption>
           </figure>
         </div>
       </div>
@@ -396,6 +405,9 @@ function Reviews() {
           <a href={business.houzzReviewsUrl} target="_blank" rel="noopener noreferrer" className="group mt-8 inline-flex items-center gap-3 h-12 px-6 border border-foreground hover:bg-foreground hover:text-background transition-colors text-[15px]" data-testid="link-houzz-reviews">
             Lire les avis sur Houzz <ArrowUpRight className="h-4 w-4 arrow-move" />
           </a>
+          <Link href="/soumission" className="group mt-8 ml-0 sm:ml-6 inline-flex items-center gap-2 text-[15px] font-medium text-accent link-u" data-testid="link-reviews-quote">
+            Parler de votre projet <ArrowUpRight className="h-4 w-4 arrow-move" />
+          </Link>
         </div>
       </div>
     </section>
@@ -406,19 +418,14 @@ function Credentials() {
   const items = [
     { k: 'Licence RBQ', v: business.rbq, logo: professionalLogos.rbq, alt: 'Régie du bâtiment du Québec', width: 568, height: 172 },
     { k: 'Association', v: 'Association de la construction du Québec', logo: professionalLogos.acq, alt: 'Association de la construction du Québec', width: 1080, height: 219 },
-    { k: 'Entrepreneur général', v: 'Depuis 2009', logo: null, alt: '', width: 0, height: 0 },
   ];
   return (
     <section id="certifications" aria-label="Certifications et reconnaissance" className="bg-secondary/60 py-14">
-      <dl className="wrap grid grid-cols-1 sm:grid-cols-3 gap-y-8 gap-x-6">
+      <dl className="wrap grid grid-cols-1 sm:grid-cols-2 gap-y-8 gap-x-6">
         {items.map((x) => (
           <div key={x.k} className="border-l border-accent/40 pl-4">
             <div className="h-20 flex items-center mb-5">
-              {x.logo ? (
-                <img src={x.logo} alt={x.alt} width={x.width} height={x.height} loading="lazy" decoding="async" className="h-full w-full max-w-[290px] object-contain object-left" />
-              ) : (
-                <Ruler className="h-8 w-8 text-accent" strokeWidth={1.5} aria-hidden="true" />
-              )}
+              <img src={x.logo} alt={x.alt} width={x.width} height={x.height} loading="lazy" decoding="async" className="h-full w-full max-w-[290px] object-contain object-left brightness-0 opacity-75" />
             </div>
             <dt className="caption text-muted-foreground">{x.k}</dt>
             <dd className="mt-2 text-[16px] tracking-tight">{x.v}</dd>
@@ -448,41 +455,13 @@ function Credentials() {
   );
 }
 
-function Areas() {
-  return (
-    <section className="py-24 sm:py-36" aria-labelledby="areas-title">
-      <div className="wrap grid grid-cols-12 gap-x-6 gap-y-10">
-        <div className="col-span-12 lg:col-span-5">
-          <h2 id="areas-title" className="display text-[clamp(34px,4.4vw,60px)]">
-            Montréal, la Rive-Sud <span className="serif-i">et les environs.</span>
-          </h2>
-          <ServiceAreaMap />
-        </div>
-        <div className="col-span-12 lg:col-span-6 lg:col-start-7">
-          <ul className="flex flex-wrap gap-x-4 gap-y-2 text-[clamp(20px,2vw,26px)] leading-[1.45] tracking-[-0.01em]">
-            {areas.map((a, i) => (
-              <li key={a} className="max-w-full min-w-0 flex items-baseline gap-3">
-                {i > 0 && <span className="shrink-0 text-accent" aria-hidden="true">/</span>}
-                <span className="min-w-0 break-words">{a}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-8 text-[15px] text-muted-foreground max-w-[46ch]">
-            Votre propriété est ailleurs dans la région? Écrivez-nous quand même : nous vous dirons franchement si nous pouvons réaliser votre projet.
-          </p>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function FinalCta() {
   return (
     <section className="relative on-dark overflow-hidden" aria-labelledby="cta-title">
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="relative min-h-[360px] lg:min-h-[640px]">
-          <ResponsiveImage src={img.balcon} alt="Balcon de bois avec garde-corps noir" className="absolute inset-0 h-full w-full object-cover" sizes="(min-width:1024px) 50vw, 100vw" />
-          <DemoTag className="absolute bottom-4 left-4 bg-[hsl(var(--charcoal)/0.75)] px-2 py-1" />
+          <ResponsiveImage src={img.balcon} alt="Reproduction d’un balcon de 1922 à Montréal, avec escalier et garde-corps blanc" className="absolute inset-0 h-full w-full object-cover" sizes="(min-width:1024px) 50vw, 100vw" />
+          <PhotoCredit className="absolute bottom-4 left-4 bg-[hsl(var(--charcoal)/0.75)] px-2 py-1" />
         </div>
         <div className="px-[var(--gutter)] py-20 lg:py-28 flex flex-col justify-center">
           <h2 id="cta-title" className="display text-[clamp(42px,5.6vw,84px)]">
@@ -513,15 +492,16 @@ export default function HomePage() {
     <SiteLayout>
       <Hero />
       <Stats />
-      <Intro />
+      {/* Clarify the offer, then show real work and trust before the longer editorial sections. */}
       <Expertises />
-      <Materials />
       <Portfolio />
-      <About />
-      <Process />
       <Reviews />
       <Credentials />
-      <Areas />
+      <Intro />
+      <Materials />
+      <About />
+      <Process />
+      <ServiceAreas />
       <FinalCta />
     </SiteLayout>
   );

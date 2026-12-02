@@ -1,1 +1,2 @@
 - [Private storage verification](private-storage-verification.md) — signed upload URLs do not prove server-side storage access works.
+- [Form validation compatibility](form-validation-compatibility.md) — the form resolver must support the schema's Zod major version; builds alone miss runtime mismatches.

@@ -2,14 +2,14 @@ import type { ImgHTMLAttributes } from 'react';
 
 type PhotoProps = Omit<ImgHTMLAttributes<HTMLImageElement>, 'src'> & { src: string };
 
-/** Only the demonstration photographs have generated size variants. */
+/** Project photographs and illustrative material textures have optimized variants. */
 export function ResponsiveImage({
   src, sizes = '(min-width: 1024px) 50vw, 100vw',
   loading = 'lazy', decoding = 'async', ...props
 }: PhotoProps) {
-  const hasVariants = src.includes('/images/demo/') && src.endsWith('.webp');
+  const hasVariants = /\/images\/(?:demo|projects)\//.test(src) && src.endsWith('.webp');
   const variant = (width: number) => src
-    .replace('/images/demo/', '/images/demo/responsive/')
+    .replace(/\/images\/(demo|projects)\//, '/images/$1/responsive/')
     .replace(/\.webp$/, `-${width}.webp`);
   return (
     <img

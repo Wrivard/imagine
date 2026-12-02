@@ -13,7 +13,7 @@ function transform(html: string, isQuote: boolean): string {
       .replace(/(<meta name="description" content=")[^"]*"/, `$1${escape(quote.description)}"`)
       .replace(/(<meta property="og:title" content=")[^"]*"/, `$1${escape(quote.title)}"`)
       .replace(/(<meta property="og:description" content=")[^"]*"/, `$1${escape(quote.description)}"`)
-      .replace(/hero-terrasse.webp/g, 'pergola-terrasse.webp');
+      .replace(/patio-contemporain.webp/g, 'patio-ensemble.webp');
   }
   const json = JSON.stringify({
     '@context': 'https://schema.org', '@type': 'GeneralContractor',
