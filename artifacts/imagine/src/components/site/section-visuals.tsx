@@ -39,25 +39,3 @@ export function GrowthRings({ className = '' }: { className?: string }) {
   );
 }
 
-// Schéma indicatif du territoire — non à l'échelle.
-export function AreaSketch({ className = '' }: { className?: string }) {
-  const pts: [number, number, string][] = [
-    [118, 96, 'Montréal'], [96, 82, 'Outremont'], [88, 104, 'Westmount'], [104, 66, 'Mont-Royal'],
-    [210, 92, 'Boucherville'], [196, 132, 'Longueuil'], [172, 158, 'Saint-Lambert'], [162, 190, 'Brossard'],
-    [262, 128, 'Saint-Bruno'], [256, 92, 'Sainte-Julie'], [130, 228, 'Candiac'],
-  ];
-  return (
-    <svg viewBox="0 0 320 260" className={className} role="img" aria-label="Schéma indicatif du territoire desservi, non à l’échelle">
-      <path d="M40 70 C80 40 150 40 170 70 C185 95 150 130 110 130 C70 130 30 105 40 70Z" fill="hsl(var(--secondary))" />
-      <path d="M0 210 C70 190 120 150 160 120 C200 92 250 70 320 40" fill="none" stroke="hsl(var(--wood))" strokeWidth="14" strokeLinecap="round" opacity=".35" />
-      <path d="M0 210 C70 190 120 150 160 120 C200 92 250 70 320 40" fill="none" stroke="hsl(var(--wood))" strokeWidth="1" strokeDasharray="3 5" />
-      {pts.map(([x, y, n], i) => (
-        <g key={n}>
-          <circle cx={x} cy={y} r={i === 0 ? 5 : 3} fill={i === 0 ? 'hsl(var(--accent))' : 'hsl(var(--foreground))'} />
-          <text x={x + 7} y={n === 'Sainte-Julie' ? y + 17 : n === 'Boucherville' ? y - 7 : y + 4} fontSize="9.5" fill="hsl(var(--muted-foreground))" fontFamily="var(--app-font-sans)">{n}</text>
-        </g>
-      ))}
-      <text x="310" y="30" textAnchor="end" fontSize="9" fill="hsl(var(--muted-foreground))" fontStyle="italic" fontFamily="var(--app-font-serif)">fleuve Saint-Laurent</text>
-    </svg>
-  );
-}

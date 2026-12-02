@@ -2,7 +2,9 @@ import { useMemo, useState } from 'react';
 import { Link } from 'wouter';
 import { ArrowUpRight, ArrowRight, Plus, Minus, CalendarDays, Star, MessageSquareText, Award, MessagesSquare, PencilRuler, FileText, Hammer, ClipboardCheck, ShieldCheck, Users, Ruler } from 'lucide-react';
 import { ResponsiveImage } from '@/components/site/responsive-image';
-import { RatingBar, GrowthRings, AreaSketch } from '@/components/site/section-visuals';
+import { RatingBar, GrowthRings } from '@/components/site/section-visuals';
+import { ServiceAreaMap } from '@/components/site/service-area-map';
+import { houzzAwards } from '@/content/houzz-awards';
 import { SiteLayout, NavHashLink } from '@/components/site/layout';
 import { Lightbox } from '@/components/site/lightbox';
 import { useSeo } from '@/lib/seo';
@@ -403,12 +405,11 @@ function Credentials() {
   const items = [
     { k: 'Licence RBQ', v: business.rbq, I: ShieldCheck },
     { k: 'Association', v: 'Association de la construction du Québec', I: Users },
-    { k: 'Reconnaissance', v: '9 distinctions Best of Houzz', I: Award },
     { k: 'Entrepreneur général', v: 'Depuis 2009', I: Ruler },
   ];
   return (
     <section aria-label="Certifications et reconnaissance" className="bg-secondary/60 py-14">
-      <dl className="wrap grid grid-cols-2 lg:grid-cols-4 gap-y-8 gap-x-6">
+      <dl className="wrap grid grid-cols-1 sm:grid-cols-3 gap-y-8 gap-x-6">
         {items.map((x) => (
           <div key={x.k} className="border-l border-accent/40 pl-4">
             <x.I className="h-5 w-5 text-accent mb-3" strokeWidth={1.5} aria-hidden="true" />
@@ -417,7 +418,25 @@ function Credentials() {
           </div>
         ))}
       </dl>
-      <p className="wrap caption text-muted-foreground mt-8">Renseignements à revalider avant la mise en ligne. Les logos officiels seront ajoutés après autorisation.</p>
+      <div className="wrap mt-12">
+        <div className="border-t border-border pt-8">
+          <h2 id="awards-title" className="text-[24px] tracking-tight font-medium">Best of Houzz — Service</h2>
+          <p className="mt-2 text-[15px] text-muted-foreground">Neuf distinctions, de 2017 à 2025, présentées sur notre profil Houzz.</p>
+          <ul className="mt-6 grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-x-4 gap-y-6" aria-labelledby="awards-title">
+            {houzzAwards.map(award => (
+              <li key={award.year}>
+                <a href={business.houzzUrl} target="_blank" rel="noopener noreferrer" className="group inline-flex flex-col items-center gap-2" aria-label={`${award.title} — voir le profil Houzz`}>
+                  <img src={award.image} alt={award.title} width={108} height={108} loading="lazy" decoding="async" className="h-auto w-full max-w-[108px]" />
+                  <span className="caption text-muted-foreground group-hover:text-foreground">{award.year}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a href={business.houzzUrl} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-2 text-[14px] link-u">
+            Voir les distinctions sur Houzz <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
     </section>
   );
 }
@@ -430,10 +449,7 @@ function Areas() {
           <h2 id="areas-title" className="display text-[clamp(34px,4.4vw,60px)]">
             Montréal, la Rive-Sud <span className="serif-i">et les environs.</span>
           </h2>
-          <figure className="mt-10 max-w-[420px]">
-            <AreaSketch className="w-full h-auto" />
-            <figcaption className="caption text-muted-foreground mt-2">Schéma indicatif — non à l’échelle</figcaption>
-          </figure>
+          <ServiceAreaMap />
         </div>
         <div className="col-span-12 lg:col-span-6 lg:col-start-7">
           <ul className="flex flex-wrap gap-x-4 gap-y-2 text-[clamp(20px,2vw,26px)] leading-[1.45] tracking-[-0.01em]">

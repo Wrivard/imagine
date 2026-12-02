@@ -48,6 +48,7 @@ Outdoor structures (patios, terraces, balconies, fences, pergolas, privacy scree
 - Do not fabricate testimonials, credentials, email addresses, photos of staff, or completed-project totals.
 - Business phone is provisionally 514 617-4787 as specified in the brief; Houzz lists a different number. Keep it centralized for confirmation.
 - The user wants a small visual in every content section and dislikes the monospaced tag font. Favor warm neutrals over green for this site.
+- Use a real map, not an illustrative territory sketch. Use the actual Houzz award badges from the supplied business profile, not invented badge designs.
 - Keep scrolling lightweight: the user reported severe sluggishness. Avoid fixed SVG noise, blurred sticky headers, scroll-gated content reveals and stacks of hidden full-size photos.
 - Revalidate professional credentials and current statistics before production; do not imply that 32 Houzz projects equal all completed projects.
 
