@@ -30,6 +30,10 @@ export const img = {
   composite: d('mat-composite.jpg'),
 };
 export const logo = `${import.meta.env.BASE_URL}images/logo-tight.webp`;
+export const professionalLogos = {
+  rbq: `${import.meta.env.BASE_URL}images/credentials/rbq.webp`,
+  acq: `${import.meta.env.BASE_URL}images/credentials/acq.webp`,
+};
 
 // Types de projet — libellés exacts du formulaire.
 export const projectTypes = [
@@ -125,7 +129,6 @@ export const projects: { id: string; title: string; place: string; cat: ProjectC
   { id: 'sdb-longueuil', title: 'Rénovation de salle de bain', place: 'Longueuil', cat: 'renovation', catLabel: 'Salle de bain', image: img.sdb, alt: 'Salle de bain rénovée avec douche vitrée', layout: 'tall' },
   { id: 'balcon-plex', title: 'Balcon et garde-corps', place: 'Montréal', cat: 'exterieur', catLabel: 'Balcon', image: img.balcon, alt: 'Balcon de bois avec garde-corps noir sur un plex de brique', layout: 'wide' },
   { id: 'cloture-lattes', title: 'Clôture à lattes horizontales', place: 'Boucherville', cat: 'exterieur', catLabel: 'Clôture', image: img.cloture, alt: 'Clôture de bois à lattes horizontales', layout: 'square' },
-  { id: 'sous-sol', title: 'Aménagement de sous-sol', place: 'Brossard', cat: 'renovation', catLabel: 'Sous-sol', image: img.sousSol, alt: 'Sous-sol aménagé avec plancher de bois et étagères', layout: 'square' },
 ];
 
 export const timeline = [

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'wouter';
-import { ArrowUpRight, ArrowRight, Plus, Minus, CalendarDays, Star, MessageSquareText, Award, MessagesSquare, PencilRuler, FileText, Hammer, ClipboardCheck, ShieldCheck, Users, Ruler } from 'lucide-react';
+import { ArrowUpRight, ArrowRight, Plus, Minus, CalendarDays, Star, MessageSquareText, Award, MessagesSquare, PencilRuler, FileText, Hammer, ClipboardCheck, Ruler } from 'lucide-react';
 import { ResponsiveImage } from '@/components/site/responsive-image';
 import { RatingBar, GrowthRings } from '@/components/site/section-visuals';
 import { ServiceAreaMap } from '@/components/site/service-area-map';
@@ -10,7 +10,7 @@ import { Lightbox } from '@/components/site/lightbox';
 import { useSeo } from '@/lib/seo';
 import {
   business, stats, statsNote, img, expertises, materials, projects, projectFilters,
-  timeline, processSteps, areas,
+  timeline, processSteps, areas, professionalLogos,
 } from '@/content/site';
 
 
@@ -231,7 +231,8 @@ function Materials() {
           </p>
           <div className="mt-12 border-t border-white/15" role="tablist" aria-label="Matériaux">
             {materials.map((x, i) => (
-              <button key={x.n} role="tab" aria-selected={m === i} onClick={() => setM(i)}
+              <button key={x.n} role="tab" aria-selected={m === i}
+                onMouseEnter={() => setM(i)} onFocus={() => setM(i)} onClick={() => setM(i)}
                 className={`w-full flex items-baseline gap-5 py-5 border-b border-white/15 text-left transition-opacity ${m === i ? 'opacity-100' : 'opacity-65 hover:opacity-90'}`}
                 data-testid={`tab-material-${i}`}>
                 <span className="caption w-6">{x.n}</span>
@@ -403,16 +404,22 @@ function Reviews() {
 
 function Credentials() {
   const items = [
-    { k: 'Licence RBQ', v: business.rbq, I: ShieldCheck },
-    { k: 'Association', v: 'Association de la construction du Québec', I: Users },
-    { k: 'Entrepreneur général', v: 'Depuis 2009', I: Ruler },
+    { k: 'Licence RBQ', v: business.rbq, logo: professionalLogos.rbq, alt: 'Régie du bâtiment du Québec', width: 568, height: 172 },
+    { k: 'Association', v: 'Association de la construction du Québec', logo: professionalLogos.acq, alt: 'Association de la construction du Québec', width: 1080, height: 219 },
+    { k: 'Entrepreneur général', v: 'Depuis 2009', logo: null, alt: '', width: 0, height: 0 },
   ];
   return (
-    <section aria-label="Certifications et reconnaissance" className="bg-secondary/60 py-14">
+    <section id="certifications" aria-label="Certifications et reconnaissance" className="bg-secondary/60 py-14">
       <dl className="wrap grid grid-cols-1 sm:grid-cols-3 gap-y-8 gap-x-6">
         {items.map((x) => (
           <div key={x.k} className="border-l border-accent/40 pl-4">
-            <x.I className="h-5 w-5 text-accent mb-3" strokeWidth={1.5} aria-hidden="true" />
+            <div className="h-20 flex items-center mb-5">
+              {x.logo ? (
+                <img src={x.logo} alt={x.alt} width={x.width} height={x.height} loading="lazy" decoding="async" className="h-full w-full max-w-[290px] object-contain object-left" />
+              ) : (
+                <Ruler className="h-8 w-8 text-accent" strokeWidth={1.5} aria-hidden="true" />
+              )}
+            </div>
             <dt className="caption text-muted-foreground">{x.k}</dt>
             <dd className="mt-2 text-[16px] tracking-tight">{x.v}</dd>
           </div>
