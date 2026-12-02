@@ -1,0 +1,1101 @@
+# Imagine Entrepreneurs — Website Design & Development
+
+## 1. Project objective
+
+Design and develop a high-end, custom website for Imagine Entrepreneurs Inc., also operating under Imagine Patios, Balcons et Clôtures, a Québec-based general contractor specializing in custom outdoor living structures and residential renovations.
+
+The website must contain exactly two pages:
+
+- Homepage — `/`
+- Quote request page — `/soumission`
+
+The entire customer-facing website must be written in natural Québec French.
+
+The primary objectives are to showcase the company's expertise, highlight its extensive portfolio, establish credibility and generate qualified project inquiries.
+
+Design quality is a critical priority.
+
+The website must feel like the work of an established digital agency with experienced art directors, UI/UX designers and frontend developers.
+
+High-end does not mean luxury for the sake of luxury. It means intentional composition, excellent typography, sophisticated spacing, strong photography and a cohesive visual identity.
+
+Do not produce a generic AI-generated contractor website.
+
+## 2. Research and reference material
+
+Use the following existing sources to understand the company, its services, its positioning and its actual projects.
+
+**Houzz profile:**
+
+https://www.houzz.com/professionals/general-contractors/imagine-entrepreneurs-patios-balcons-and-clotures-pfvwus-pf~1704706041
+
+**Existing company website:**
+
+https://www.imaginepatio.com/
+
+Analyze both sources before building.
+
+Extract relevant business information, services, project categories, credentials and available brand assets.
+
+The existing website is a source of business information, not a design reference. Do not reproduce its current visual design.
+
+Use the previously established high-end editorial website direction as general inspiration, but develop a distinct visual identity appropriate for Imagine Entrepreneurs.
+
+### Mobbin integration
+
+Use the available Mobbin integration to research professionally designed interfaces before implementation.
+
+Prioritize inspiration from:
+
+- Architecture studios.
+- Landscape architecture firms.
+- Interior design studios.
+- Design-build companies.
+- Furniture and architectural material brands.
+- Creative agency websites.
+- Editorial portfolio websites.
+- Premium residential construction companies.
+
+Research specific components and compositions, including:
+
+- Editorial hero sections.
+- Minimalist navigation.
+- Asymmetric image layouts.
+- Portfolio presentations.
+- Project galleries.
+- Interactive service selectors.
+- Material showcases.
+- Testimonial sections.
+- Statistics sections.
+- Contact and inquiry forms.
+- Mobile layouts.
+
+Do not simply combine unrelated Mobbin components.
+
+Use the research to establish a coherent design language and adapt the components to the company's brand.
+
+If Mobbin is unavailable, continue using the provided sources and professional design principles. Do not claim to have used the integration if it was unavailable.
+
+## 3. Business information
+
+- **Legal name:** Imagine Entrepreneurs Inc.
+- **Commercial identity:** Imagine Patios, Balcons et Clôtures
+- **Industry:** Construction, rénovation résidentielle et structures extérieures
+- **Founder:** Mathieu Lacroix
+- **Established:** 2004
+- **General contractor licence obtained:** 2009
+- **RBQ licence listed by the company:** 5586-8962-01
+- **Telephone listed on the official website:** 514 617-4787
+- **Telephone listed on Houzz:** 514 700-4398
+- **Website:** imaginepatio.com
+- **Service area:** Montréal, Rive-Sud et environs
+- **Primary CTA:** Demander une soumission gratuite
+
+The telephone numbers differ between the official website and Houzz. Use the official website number provisionally and centralize it in the business configuration for easy correction.
+
+Do not invent an email address.
+
+### Published credibility indicators
+
+- Entreprise fondée en 2004.
+- Note de 4,9/5 sur Houzz.
+- 68 avis sur Houzz.
+- 9 distinctions Best of Houzz.
+- 32 projets présentés sur Houzz.
+- Licence RBQ 5586-8962-01.
+- Membership in the Association de la construction du Québec mentioned on the existing website.
+
+Revalidate credentials and review statistics before production.
+
+Do not confuse the number of projects published on Houzz with the company's total number of completed projects.
+
+## 4. Business positioning
+
+The company has two complementary areas of expertise.
+
+### Primary expertise — Outdoor living
+
+- Construction de patios et terrasses.
+- Construction de balcons.
+- Construction de clôtures.
+- Construction de pergolas.
+- Construction d'écrans d'intimité.
+- Rampes et structures extérieures.
+- Structures de bois sur mesure.
+
+### Secondary expertise — Residential renovations
+
+- Rénovation de cuisines.
+- Rénovation de salles de bain.
+- Rénovation de sous-sols.
+- Agrandissements résidentiels.
+- Rénovations majeures.
+- Gestion de projets de construction.
+
+The homepage should emphasize outdoor living as the company's distinctive specialization while clearly communicating its broader capabilities as a general contractor.
+
+Do not make the business look like a landscaping company or a retailer of prefabricated patios.
+
+Position Imagine as a specialized construction company capable of designing and building personalized spaces.
+
+## 5. Artistic direction
+
+Create a contemporary visual identity inspired by architecture, outdoor living, natural materials and editorial design.
+
+The website should feel:
+
+- Architectural.
+- Contemporary.
+- Warm.
+- Refined.
+- Natural.
+- Structured.
+- Established.
+- Photography-driven.
+
+Avoid the stereotypical construction website aesthetic.
+
+The design should feel closer to a contemporary architecture studio than a traditional contractor template.
+
+### Color palette
+
+Use the official company logo as the foundation for the final color system.
+
+Explore the following proposed palette:
+
+- Warm off-white: #F3F0E9
+- Stone: #DED9CE
+- Charcoal: #222521
+- Muted olive: #626B58
+- Natural wood accent: #A48465
+- Primary text: #222521
+
+These are creative starting points, not strict requirements.
+
+Adapt the palette based on the actual logo, project photography and design research.
+
+The interface should remain primarily neutral, allowing the natural colors of wood, vegetation and architectural materials to provide visual richness.
+
+Use accent colors sparingly.
+
+Avoid excessive beige styling that would make the website look like a furniture retailer or wellness brand.
+
+### Typography
+
+Typography must be a central element of the visual identity.
+
+Explore contemporary typefaces such as:
+
+- Geist.
+- Manrope.
+- Inter Tight.
+- DM Sans.
+- Instrument Sans.
+
+Consider a restrained editorial serif only if it meaningfully strengthens the identity.
+
+Prefer refined medium-weight typography over excessively heavy construction-style headings.
+
+Use strong typographic compositions, deliberate line breaks, tight but readable headline spacing and generous negative space.
+
+Suggested desktop type scale:
+
+- Hero headline: 80–112px.
+- Major section headings: 48–72px.
+- Secondary headings: 28–40px.
+- Body text: 16–18px.
+- Section labels: 11–13px.
+
+Use responsive typography and adjust according to the final composition.
+
+Avoid making every heading bold, uppercase or oversized.
+
+## 6. Layout and spacing system
+
+This is one of the most important parts of the brief.
+
+Do not compress the entire website into a series of short sections.
+
+The website should have a deliberate editorial rhythm, with generous breathing room and varied compositions.
+
+Establish:
+
+- A consistent 12-column desktop grid.
+- A maximum content width of approximately 1280–1440px.
+- Responsive horizontal margins.
+- Consistent alignment between unrelated sections.
+- An established spacing scale.
+- Carefully controlled typography widths.
+
+Recommended starting points:
+
+- Major section padding: 120–180px.
+- Secondary section padding: 80–120px.
+- Desktop horizontal margins: 64–100px where appropriate.
+- Internal content spacing: 24–48px.
+- Consistent 4px or 8px spacing system.
+
+Adjust these values according to the final design.
+
+Some sections should be contained, while others should use full-width photography or break outside the standard grid.
+
+Create visual rhythm by alternating between:
+
+- Immersive photography.
+- Quiet editorial compositions.
+- Large typographic sections.
+- Asymmetric image layouts.
+- Dark contrast sections.
+- Material-focused details.
+- More compact informational sections.
+
+Avoid applying the same section layout repeatedly.
+
+Whitespace should be treated as a deliberate design element, not wasted space.
+
+## 7. Homepage structure
+
+The following structure establishes the recommended content and creative direction.
+
+You have creative freedom to improve the section order, layouts and compositions if the result is stronger.
+
+### A. Navigation
+
+Create an understated, premium navigation system.
+
+Include:
+
+- Official Imagine logo.
+- Accueil.
+- Expertises.
+- Réalisations.
+- Matériaux.
+- À propos.
+- Demander une soumission.
+
+Consider a warm off-white navigation background with a refined dark CTA.
+
+Alternatively, integrate the navigation into the hero if the photography and logo work better with that approach.
+
+Avoid unnecessary navigation bars, oversized buttons, excessive dividers and decorative icons.
+
+All navigation links should lead to homepage sections or the quote page.
+
+Create a carefully designed mobile navigation experience.
+
+### B. Hero section
+
+The hero should be the strongest visual composition on the website.
+
+Do not automatically use a full-width background image with a dark gradient and white text. This is a common AI-generated website pattern.
+
+Instead, explore an editorial hero where typography and photography coexist as separate but connected elements.
+
+Possible direction:
+
+- Large headline occupying the upper-left portion.
+- Short supporting description positioned to the right.
+- A large landscape photograph below the heading.
+- An overlapping secondary image showing an architectural detail.
+- A refined CTA integrated into the composition.
+- A small project or material caption.
+
+**Suggested eyebrow:**
+
+CONSTRUCTION ET RÉNOVATION — DEPUIS 2004
+
+**Suggested headline:**
+
+L'art de vivre,  
+dedans comme dehors.
+
+Alternative headlines:
+
+- Votre espace. Autrement.
+- Des espaces qui prolongent votre maison.
+- Construire pour mieux vivre.
+- Repensez votre façon d'habiter.
+
+Choose the strongest headline based on the final art direction.
+
+**Suggested description:**
+
+Patios, terrasses, structures extérieures et rénovations résidentielles. Des espaces conçus autour de votre façon de vivre.
+
+**Primary CTA:**
+
+Demander une soumission
+
+**Secondary CTA:**
+
+Découvrir nos réalisations
+
+The main photograph should showcase a real, professionally executed outdoor living project whenever approved client photography is available.
+
+The hero should communicate quality through composition and photography rather than marketing claims.
+
+### C. Statistics and credibility
+
+Create a refined editorial statistics section immediately following the hero.
+
+Use large numbers, small supporting labels and subtle separators.
+
+Display the following published indicators:
+
+**Depuis 2004**  
+Une entreprise établie
+
+**4,9/5**  
+Note sur Houzz
+
+**68**  
+Avis sur Houzz
+
+**9**  
+Distinctions Best of Houzz
+
+Keep statistics configurable and link Houzz-related information to the original profile.
+
+Do not use animated counters, oversized colorful icons or decorative cards.
+
+The statistics should feel integrated into the architecture of the website.
+
+### D. Introduction and positioning
+
+**Suggested heading:**
+
+Votre maison ne s'arrête pas à ses quatre murs.
+
+Introduce the company through a concise editorial composition.
+
+Suggested content:
+
+Depuis 2004, Imagine Entrepreneurs réalise des projets de construction et de rénovation qui transforment les espaces de vie. Des structures extérieures aux rénovations intérieures, notre équipe intervient sur des projets adaptés à chaque propriété.
+
+Combine a large architectural photograph with a secondary detail image and a concise text block.
+
+Consider offset image alignment, asymmetry and controlled layering.
+
+Avoid a generic two-column About Us section.
+
+### E. Services and expertise
+
+**Suggested heading:**
+
+Deux expertises. Une même attention aux détails.
+
+Organize the services around two major categories.
+
+#### Aménagement et construction extérieure
+
+- Patios et terrasses.
+- Balcons.
+- Clôtures.
+- Pergolas et écrans d'intimité.
+- Structures de bois personnalisées.
+
+#### Rénovation résidentielle
+
+- Cuisines.
+- Salles de bain.
+- Sous-sols.
+- Agrandissements.
+- Rénovations majeures.
+
+Do not display ten identical service cards.
+
+Explore more sophisticated alternatives:
+
+- Two large featured editorial compositions.
+- A numbered interactive service list connected to changing photography.
+- An accordion with a persistent architectural image.
+- A horizontal portfolio-style navigation.
+- A combination of primary service categories and secondary service details.
+
+The section should allow visitors to understand the company's full offering without overwhelming them.
+
+Each service must include a concise, meaningful description.
+
+Service interactions should expand relevant information or direct visitors to the quote page with the selected service already populated.
+
+Do not create additional service pages.
+
+### F. Materials showcase
+
+This is an important differentiating section.
+
+Unlike many general contractors, Imagine specializes in several materials used in outdoor structures.
+
+**Suggested heading:**
+
+La différence commence par la matière.
+
+Create a material-focused editorial section showcasing:
+
+**01 — Cèdre rouge de l'Ouest**
+
+A warm natural wood frequently used for outdoor structures.
+
+**02 — Ipé**
+
+A dense tropical hardwood used for outdoor decking.
+
+**03 — Garapa**
+
+A tropical hardwood with lighter golden tones.
+
+**04 — Composite**
+
+An alternative for clients looking for different appearances and maintenance requirements.
+
+Use macro photography and close-up material textures.
+
+Explore a composition inspired by an architectural material library.
+
+Possible layouts:
+
+- Large material samples aligned vertically.
+- Interactive material selector.
+- Split composition with close-up texture and completed project photography.
+- Horizontal editorial gallery with material captions.
+
+The design should communicate expertise in material selection without looking like an e-commerce product catalog.
+
+Do not make unsupported claims about material lifespan, warranties or environmental certifications.
+
+### G. Portfolio and selected projects
+
+**Suggested heading:**
+
+Des espaces à découvrir.
+
+This should be one of the largest and most visually distinctive sections of the website.
+
+Imagine already has an extensive portfolio on Houzz.
+
+Use actual project photography from the company when supplied or authorized. Do not automatically download and republish Houzz images without the necessary rights.
+
+Examples of documented project categories include:
+
+- Patios et terrasses.
+- Balcons et structures extérieures.
+- Rénovations résidentielles majeures.
+- Agrandissements.
+- Cuisines.
+- Salles de bain.
+
+Examples of projects documented on Houzz:
+
+- Rénovation résidentielle majeure à Saint-Lambert.
+- Agrandissement avec ajout d'un étage.
+- Extension de garage avec véranda.
+- Rénovation de salle de bain à Longueuil.
+- Rénovation de cuisine à Varennes.
+- Rénovation extérieure d'une maison à Saint-Lambert.
+
+Avoid small repetitive portfolio cards.
+
+Instead, create a curated architectural portfolio.
+
+Explore:
+
+- Large featured case studies.
+- Asymmetric image compositions.
+- Alternating image proportions.
+- Full-width project photography.
+- Smaller architectural detail images.
+- Minimal location and project category captions.
+- Gallery filtering.
+- Fullscreen lightboxes.
+
+Display approximately four to six selected projects initially, depending on available photography.
+
+Include a discreet link to the full Houzz portfolio.
+
+Do not create separate project pages.
+
+Until approved photographs are available, use clearly identified demonstration images that are easy to replace.
+
+### H. About the company
+
+**Suggested heading:**
+
+Une expertise qui se construit depuis 2004.
+
+Tell the company's story concisely.
+
+Key facts:
+
+- Founded by Mathieu Lacroix in 2004.
+- Initially specialized in patio construction.
+- Obtained a specialized contractor licence in 2006.
+- Obtained a general contractor licence in 2009.
+- Expanded into outdoor structures and residential renovations.
+- Has collaborated with architecture and landscaping professionals in the Montréal region.
+
+Use actual team photography if provided.
+
+Otherwise, use relevant photographs of craftsmanship, construction details or real projects.
+
+Do not use generic stock portraits or AI-generated employees.
+
+The section should communicate the evolution of the company without turning into a long corporate history.
+
+### I. Project process
+
+**Suggested heading:**
+
+Du premier échange au dernier détail.
+
+Present a proposed five-step customer journey.
+
+**01 — Premier échange**
+
+Discussion de vos besoins, de votre propriété et de votre projet.
+
+**02 — Évaluation et conception**
+
+Définition des travaux, des matériaux et des options adaptées au projet.
+
+**03 — Soumission**
+
+Présentation d'une proposition détaillée.
+
+**04 — Réalisation**
+
+Planification et réalisation des travaux convenus.
+
+**05 — Suivi**
+
+Validation du résultat et suivi après les travaux.
+
+Keep the process easy to understand.
+
+The exact steps can be adjusted after client confirmation.
+
+Use a refined numbered layout, editorial timeline or a composition combining a large image and structured text.
+
+Do not use five identical icon cards.
+
+### J. Testimonials
+
+**Suggested heading:**
+
+La parole à nos clients.
+
+The company has 68 published Houzz reviews and an average rating of 4.9/5.
+
+Create a strong testimonial section that uses this existing credibility.
+
+Possible design direction:
+
+- Oversized 4,9/5 rating.
+- A prominent customer quotation.
+- Minimal carousel controls.
+- A secondary link to all Houzz reviews.
+- Generous whitespace.
+- Understated quotation marks.
+- Houzz attribution.
+
+Use only genuine customer testimonials approved for republication.
+
+Keep original review wording intact and do not fabricate customer names, experiences or ratings.
+
+Prioritize testimonials covering different project categories, including outdoor construction and residential renovations.
+
+### K. Certifications and recognition
+
+Create a restrained certification and recognition section.
+
+Prepare space for:
+
+- Licence RBQ: 5586-8962-01.
+- Association de la construction du Québec.
+- Best of Houzz awards.
+
+Use official, authorized logos after verifying current credentials and brand usage requirements.
+
+Do not create fictional awards or decorative certification badges.
+
+Avoid making the section unnecessarily large.
+
+The credibility indicators should feel natural within the overall brand experience.
+
+### L. Service areas
+
+**Suggested heading:**
+
+Montréal, la Rive-Sud et les environs.
+
+Present the company's service territory in a concise and visually restrained manner.
+
+Confirmed locations listed on Houzz include:
+
+- Montréal.
+- Boucherville.
+- Longueuil.
+- Saint-Lambert.
+- Brossard.
+- Saint-Bruno-de-Montarville.
+- Sainte-Julie.
+- Candiac.
+- Westmount.
+- Outremont.
+- Ville Mont-Royal.
+
+Do not create separate location pages.
+
+Avoid turning the section into a large, keyword-stuffed list of municipalities.
+
+Include a short invitation for customers outside the listed areas to contact the company.
+
+### M. Final conversion section
+
+**Suggested heading:**
+
+Et si on repensait votre espace?
+
+Create a memorable closing section using strong photography, carefully composed typography and a clear conversion path.
+
+Suggested description:
+
+Vous envisagez un nouveau patio, un agrandissement ou une rénovation? Parlons des possibilités pour votre propriété.
+
+**Primary CTA:**
+
+Demander une soumission gratuite
+
+Include the telephone number as a secondary contact option.
+
+Explore a layered composition with architectural photography, charcoal backgrounds and natural material details.
+
+Avoid a generic full-width colored CTA banner.
+
+### N. Footer
+
+Create a premium, editorial footer.
+
+Include:
+
+- Official Imagine logo.
+- Concise description of the business.
+- Navigation.
+- Telephone number.
+- Email address once confirmed.
+- Service area.
+- Houzz profile.
+- Official social media links when available.
+- RBQ licence.
+- Privacy information.
+- Copyright.
+
+Consider an oversized brand wordmark as a visual closing element if it fits the final identity.
+
+Give the footer the same level of design attention as the hero.
+
+## 8. Quote request page
+
+Build a dedicated quote request page with the same level of art direction as the homepage.
+
+Do not place a generic contact form in a centered white card.
+
+Create an editorial split-screen layout with:
+
+- A confident headline.
+- Supporting text.
+- Relevant architectural photography.
+- Direct contact information.
+- A carefully structured project inquiry form.
+
+**Suggested heading:**
+
+Imaginons la suite.
+
+**Suggested description:**
+
+Parlez-nous de votre propriété, de vos idées et des travaux que vous envisagez. Nous pourrons ainsi mieux comprendre votre projet et vous proposer les prochaines étapes.
+
+### Form — Coordonnées
+
+- Prénom et nom.
+- Adresse courriel.
+- Numéro de téléphone.
+- Ville du projet.
+- Code postal, optional.
+
+### Form — Type de projet
+
+Allow multiple selections:
+
+- Patio ou terrasse.
+- Balcon.
+- Clôture.
+- Pergola ou écran d'intimité.
+- Autre structure extérieure.
+- Rénovation de cuisine.
+- Rénovation de salle de bain.
+- Rénovation de sous-sol.
+- Agrandissement.
+- Rénovation majeure.
+- Autre.
+
+### Form — Matériau envisagé
+
+Display this field only when relevant to an outdoor project.
+
+- Cèdre rouge.
+- Ipé.
+- Garapa.
+- Composite.
+- Autre.
+- J'aimerais être conseillé.
+
+### Form — Budget approximatif
+
+- Moins de 5 000 $.
+- 5 000 $ à 10 000 $.
+- 10 000 $ à 25 000 $.
+- 25 000 $ à 50 000 $.
+- 50 000 $ à 100 000 $.
+- 100 000 $ à 250 000 $.
+- 250 000 $ et plus.
+- À déterminer.
+
+These ranges are suggested form options, not minimum project requirements.
+
+### Form — Échéancier
+
+- Dès que possible.
+- Dans les 1 à 3 prochains mois.
+- Dans les 3 à 6 prochains mois.
+- Dans plus de 6 mois.
+- Flexible.
+
+### Form — Description du projet
+
+Include:
+
+- Detailed project description.
+- Optional photograph uploads.
+- Optional architectural plan uploads.
+- Optional PDF document uploads.
+- Consent to be contacted regarding the request.
+
+**Submit button:**
+
+Envoyer ma demande de soumission
+
+Use conditional fields where appropriate so the form adapts to the type of project selected.
+
+The form should feel intuitive and approachable despite collecting qualified lead information.
+
+Use elegant input borders, intentional spacing, accessible labels and clearly defined validation states.
+
+## 9. File upload and lead delivery
+
+Implement functional and secure file uploads directly within the quote request form.
+
+Support:
+
+- JPG.
+- JPEG.
+- PNG.
+- WEBP.
+- PDF.
+
+All customer-facing upload instructions, labels, loading states and error messages must be in Québec French.
+
+Optimize uploaded images and PDF documents while preserving sufficient visual quality to review construction details and architectural plans.
+
+When using direct Vercel request uploads, keep the entire encoded request safely below the applicable platform payload limit. Prefer secure direct-to-storage uploads for larger documents rather than excessively compressing important architectural information.
+
+Requirements:
+
+- Secure file type validation.
+- File size validation.
+- Upload progress indicators.
+- File removal before submission.
+- Private file storage where required.
+- No public exposure of submitted customer documents.
+- Secure server-side validation.
+
+Associate every uploaded file with its corresponding quote request.
+
+Send the company owner a structured email containing the project information and uploaded attachments when supported. Otherwise, provide secure links to the associated documents.
+
+Keep the recipient email configurable until the correct address is confirmed.
+
+Implement reliable loading, success and error states.
+
+Never display a successful submission message if the request has not actually been received and stored or delivered.
+
+## 10. Photography and image direction
+
+Photography should be the primary driver of perceived quality.
+
+Prioritize:
+
+- Contemporary Québec residential properties.
+- Well-designed outdoor living areas.
+- Natural wood decking.
+- Architectural pergolas.
+- Privacy screens.
+- Modern balconies.
+- Exterior carpentry details.
+- Natural wood textures.
+- Refined kitchens and bathrooms.
+- Residential architectural details.
+- Construction craftsmanship.
+
+Use a consistent photographic treatment:
+
+- Natural lighting.
+- Restrained contrast.
+- Realistic material colors.
+- Balanced highlights and shadows.
+- Architectural framing.
+- Professional real estate photography quality.
+
+Avoid:
+
+- Oversaturated green vegetation.
+- Artificial HDR.
+- Generic stock photos of construction workers.
+- Unrealistic luxury estates.
+- Artificial-looking AI-generated architecture.
+- Repeating the same photograph throughout the website.
+- Excessive dark overlays.
+
+Explore image layering, offset alignment, cropping, asymmetry and overlapping compositions.
+
+Images should be treated as structural design elements rather than decorative content.
+
+## 11. Copywriting requirements
+
+All customer-facing content must be written in natural Québec French.
+
+The writing should be:
+
+- Clear.
+- Concise.
+- Professional.
+- Specific.
+- Human.
+- Appropriate for residential property owners.
+
+Avoid generic AI-generated marketing language such as:
+
+- Votre partenaire de confiance.
+- L'excellence au service de vos ambitions.
+- Là où la passion rencontre le savoir-faire.
+- Bien plus qu'un simple patio.
+- Transformer vos rêves en réalité.
+- Une expertise inégalée.
+- Des solutions innovantes et personnalisées.
+
+Do not repeat the same message across several sections.
+
+Do not add paragraphs just to fill empty space.
+
+Use photography, typography and layout to communicate quality.
+
+The suggested copy in this brief is a starting point. Improve it whenever a more natural and effective alternative is available.
+
+## 12. Animation and interactions
+
+Use restrained motion to enhance the website's editorial character.
+
+Explore:
+
+- Subtle image reveals.
+- Smooth image transitions.
+- Refined hover states.
+- Small arrow movements.
+- Animated service selectors.
+- Material selection transitions.
+- Smooth portfolio interactions.
+- Minimal navigation transitions.
+
+Avoid:
+
+- Excessive parallax.
+- Animating every headline.
+- Floating decorative objects.
+- Bouncing icons.
+- Scroll hijacking.
+- Unnecessary loading screens.
+- Distracting custom cursors.
+- Excessive animation delays.
+
+The website should feel polished, fast and responsive.
+
+Respect reduced-motion preferences.
+
+## 13. Responsive design
+
+Design intentionally for desktop, tablet and mobile.
+
+Mobile must not simply be a vertically stacked version of desktop.
+
+Reconsider:
+
+- Hero typography and line breaks.
+- Photography cropping.
+- Image layering.
+- Navigation.
+- Section spacing.
+- Material selection.
+- Portfolio navigation.
+- Testimonial readability.
+- Form usability.
+- CTA placement.
+
+Ensure that text, buttons, images and interactive elements remain comfortably sized.
+
+Avoid horizontal overflow and awkward image crops.
+
+The mobile version must feel independently designed.
+
+## 14. Technical requirements
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Reusable components.
+- Centralized business information.
+- Centralized content and statistics.
+- Centralized design tokens.
+- Responsive typography.
+- Semantic HTML.
+- Accessible navigation and forms.
+- Optimized WebP or AVIF images.
+- Appropriate image loading priorities.
+- SEO metadata for both pages.
+- Open Graph metadata.
+- LocalBusiness or appropriate contractor structured data.
+- French Canadian document language: fr-CA.
+- Functional telephone links.
+- Secure backend form processing.
+- Spam protection.
+- Secure file upload handling.
+- Environment variables for sensitive credentials.
+- Appropriate privacy information and consent.
+
+Do not create authentication systems, dashboards, blogs, e-commerce functionality or unrelated pages.
+
+### Existing website migration
+
+The company already operates an existing website with French and English content and individual service URLs.
+
+Before any production replacement:
+
+- Inventory existing indexed URLs.
+- Identify important service and location-related organic search landing pages.
+- Preserve valuable content within the new site where appropriate.
+- Prepare a redirect strategy.
+- Evaluate the potential SEO impact of reducing the existing website to two pages.
+- Do not remove existing English content or publish redirects without client approval.
+- Prepare a separate migration plan before connecting the existing production domain.
+
+The initial deliverable is a two-page French-language client demonstration.
+
+## 15. Strict anti-AI-slop requirements
+
+Do not produce a website that looks like a generic AI-generated landing page.
+
+Avoid:
+
+- Repeated three-column card grids.
+- Identical section compositions.
+- Excessive rounded corners.
+- Pill-shaped elements everywhere.
+- Gradient backgrounds.
+- Glassmorphism.
+- Large colored badges.
+- Excessive decorative icons.
+- Unnecessary drop shadows.
+- Generic stock photography.
+- Repetitive eyebrow-heading-description patterns.
+- Oversized buttons without purpose.
+- Artificial visual effects.
+- Overcrowded sections.
+- Excessive use of accent colors.
+- Generic marketing language.
+- Fake statistics.
+- Fake testimonials.
+
+Do not use UI component libraries in their default visual form.
+
+Customize every major component to match the established visual identity.
+
+Every section should demonstrate intentional composition, strong alignment, consistent spacing and thoughtful visual hierarchy.
+
+## 16. Mandatory visual quality assurance
+
+After completing the initial website, perform a dedicated visual design audit.
+
+Capture and inspect actual screenshots at:
+
+- 1920px desktop.
+- 1440px desktop.
+- 1280px laptop.
+- 768px tablet.
+- 390px mobile.
+
+Review both pages.
+
+Evaluate:
+
+- Overall art direction.
+- Typography.
+- Headline line breaks.
+- Horizontal alignment.
+- Vertical spacing.
+- Section proportions.
+- Negative space.
+- Visual rhythm.
+- Image quality.
+- Image cropping.
+- Color consistency.
+- Navigation.
+- Layout diversity.
+- Mobile responsiveness.
+- Form accessibility.
+- CTA hierarchy.
+- Brand consistency.
+
+Compare the result against the supplied visual direction and professionally designed references researched through Mobbin.
+
+If the website looks like a template, redesign the weak sections.
+
+If sections feel compressed, increase breathing room.
+
+If the website relies too heavily on repetitive components, introduce more editorial layout variation.
+
+Complete at least one dedicated visual refinement pass after the initial implementation.
+
+Do not consider the website complete simply because it functions correctly.
+
+## 17. Final creative instructions
+
+You are acting as a senior art director, UI/UX designer and frontend developer at an established digital agency.
+
+This brief establishes the business requirements and creative direction, not a rigid template.
+
+You have creative freedom to improve:
+
+- Layouts.
+- Typography.
+- Color proportions.
+- Image compositions.
+- Navigation.
+- Section order.
+- Spacing.
+- Interactive components.
+- Visual storytelling.
+
+Prioritize the quality of the final design over literal adherence to suggested compositions.
+
+Create a website that communicates the company's established expertise through photography, typography, craftsmanship and thoughtful presentation.
+
+The final result should feel like a custom-designed website that a recognized digital agency would proudly include in its portfolio.

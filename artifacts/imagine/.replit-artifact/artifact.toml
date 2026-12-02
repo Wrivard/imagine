@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Imagine Entrepreneurs"
+description = "Site vitrine architectural en français québécois, avec portfolio et demandes de soumission privées pour Imagine Entrepreneurs."
+version = "1.0.0"
+id = "artifacts/imagine"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22232
+
+[services.development]
+run = "pnpm --filter @workspace/imagine run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/imagine", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/imagine/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22232"
+BASE_PATH = "/"

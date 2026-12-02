@@ -1,0 +1,1 @@
+- [Private storage verification](private-storage-verification.md) — signed upload URLs do not prove server-side storage access works.

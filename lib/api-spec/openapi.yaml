@@ -1,0 +1,124 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+paths:
+  /quotes:
+    post:
+      operationId: createQuote
+      tags: [quotes]
+      summary: Enregistrer une demande de soumission
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/QuoteInput"
+      responses:
+        "201":
+          description: Demande enregistrée
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuoteReceipt"
+        "400":
+          description: Champs invalides
+        "429":
+          description: Trop de demandes
+  /quote-uploads:
+    post:
+      operationId: requestQuoteUpload
+      tags: [quotes]
+      summary: Préparer un téléversement privé
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/QuoteUploadInput"
+      responses:
+        "201":
+          description: URL temporaire
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuoteUploadTicket"
+        "400":
+          description: Fichier non accepté
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+components:
+  schemas:
+    QuoteInput:
+      type: object
+      required: [name, email, phone, city, projectTypes, budget, timeline, description, consent]
+      properties:
+        name: { type: string, minLength: 2, maxLength: 150 }
+        email: { type: string, format: email, maxLength: 254 }
+        phone: { type: string, minLength: 7, maxLength: 30 }
+        city: { type: string, minLength: 2, maxLength: 120 }
+        postalCode: { type: string, maxLength: 10 }
+        projectTypes:
+          type: array
+          minItems: 1
+          maxItems: 11
+          items: { type: string, maxLength: 100 }
+        material: { type: string, maxLength: 100 }
+        budget: { type: string, minLength: 1, maxLength: 100 }
+        timeline: { type: string, minLength: 1, maxLength: 100 }
+        description: { type: string, minLength: 20, maxLength: 10000 }
+        consent: { type: boolean }
+        website: { type: string, maxLength: 200 }
+        uploadTokens:
+          type: array
+          maxItems: 5
+          items: { type: string, maxLength: 100 }
+    QuoteReceipt:
+      type: object
+      required: [reference, message, emailSent]
+      properties:
+        reference: { type: string }
+        message: { type: string }
+        emailSent: { type: boolean }
+    QuoteUploadInput:
+      type: object
+      required: [name, size, contentType]
+      properties:
+        name: { type: string, minLength: 1, maxLength: 180 }
+        size: { type: integer, minimum: 1, maximum: 15728640 }
+        contentType:
+          type: string
+          enum: [image/jpeg, image/png, image/webp, application/pdf]
+    QuoteUploadTicket:
+      type: object
+      required: [uploadURL, token]
+      properties:
+        uploadURL: { type: string }
+        token: { type: string }
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+
