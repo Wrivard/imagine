@@ -82,12 +82,8 @@ function Header() {
   return (
     <header className={`sticky top-0 z-50 transition-colors duration-300 ${scrolled ? 'bg-background/92 backdrop-blur-sm border-b border-border/70' : 'bg-background border-b border-transparent'}`}>
       <div className="wrap flex h-[72px] items-center justify-between gap-6">
-        <Link href="/" className="flex items-center shrink-0" aria-label="Imagine Entrepreneurs — accueil" data-testid="link-home-logo">
-          <img src={logo} alt="Imagine Entrepreneurs" className="logo-light h-11 w-auto" width={81} height={44} />
-          <span className="ml-3 hidden sm:block leading-tight">
-            <span className="block text-[13px] font-medium tracking-tight">Imagine Entrepreneurs</span>
-            <span className="caption block text-muted-foreground">RBQ {business.rbq}</span>
-          </span>
+        <Link href="/" className="flex items-center shrink-0" aria-label="Accueil" data-testid="link-home-logo">
+          <img src={logo} alt="" className="logo-light h-[58px] w-auto" width={107} height={58} />
         </Link>
         <nav aria-label="Navigation principale" className="hidden xl:flex items-center gap-5 xl:gap-7">
           <Link href="/" className={`link-u text-[14px] ${location === '/' ? '' : 'text-muted-foreground'}`} data-testid="link-nav-accueil">Accueil</Link>
