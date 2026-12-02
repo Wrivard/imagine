@@ -4,38 +4,6 @@ import { ArrowUpRight, Menu, X, Phone } from 'lucide-react';
 import { business, logo, nav, areas } from '@/content/site';
 import { PrivacyDialog } from './privacy-dialog';
 
-function useRevealObserver(key: string) {
-  useEffect(() => {
-    if (!document.documentElement.classList.contains('motion-ok')) return;
-    const io = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) {
-          if (e.isIntersecting) {
-            e.target.classList.add('is-in');
-            io.unobserve(e.target);
-          }
-        }
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.05 },
-    );
-    const t = window.setTimeout(() => {
-      document.querySelectorAll('[data-reveal]:not(.is-in)').forEach((el) => io.observe(el));
-    }, 30);
-    // Filet de sécurité : rien ne reste caché.
-    const safety = window.setTimeout(() => {
-      document.querySelectorAll('[data-reveal]').forEach((el) => {
-        const r = el.getBoundingClientRect();
-        if (r.top < window.innerHeight) el.classList.add('is-in');
-      });
-    }, 1200);
-    return () => {
-      io.disconnect();
-      clearTimeout(t);
-      clearTimeout(safety);
-    };
-  }, [key]);
-}
-
 export function NavHashLink({ href, children, className, onClick, testId }: { href: string; children: ReactNode; className?: string; onClick?: () => void; testId?: string }) {
   const [location, setLocation] = useLocation();
   const hash = href.split('#')[1];
@@ -64,14 +32,7 @@ export function NavHashLink({ href, children, className, onClick, testId }: { hr
 
 function Header() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [location] = useLocation();
-  useEffect(() => {
-    const f = () => setScrolled(window.scrollY > 24);
-    f();
-    window.addEventListener('scroll', f, { passive: true });
-    return () => window.removeEventListener('scroll', f);
-  }, []);
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
     const k = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
@@ -80,7 +41,7 @@ function Header() {
   }, [open]);
 
   return (
-    <header className={`sticky top-0 z-50 transition-colors duration-300 ${scrolled ? 'bg-background/92 backdrop-blur-sm border-b border-border/70' : 'bg-background border-b border-transparent'}`}>
+    <header className="sticky top-0 z-50 bg-background border-b border-border/70">
       <div className="wrap flex h-[72px] items-center justify-between gap-6">
         <Link href="/" className="flex items-center shrink-0" aria-label="Accueil" data-testid="link-home-logo">
           <img src={logo} alt="" className="logo-light h-[58px] w-auto" width={107} height={58} />
@@ -185,7 +146,6 @@ function Footer() {
 
 export function SiteLayout({ children }: { children: ReactNode }) {
   const [location] = useLocation();
-  useRevealObserver(location);
   useEffect(() => {
     if (!window.location.hash) {
       window.scrollTo(0, 0);
@@ -198,7 +158,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
     return () => window.clearTimeout(timer);
   }, [location]);
   return (
-    <div className="grain min-h-[100dvh] flex flex-col">
+    <div className="min-h-[100dvh] flex flex-col">
       <a href="#contenu" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[80] focus:bg-primary focus:text-primary-foreground focus:px-4 focus:py-2">Aller au contenu</a>
       <Header />
       <main id="contenu" className="flex-1">{children}</main>

@@ -7,6 +7,7 @@ import { ArrowUpRight, Check, FileText, Image as ImageIcon, Loader2, Phone, Rota
 import { useCreateQuote, useRequestQuoteUpload, type QuoteUploadInputContentType } from '@workspace/api-client-react';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { SiteLayout } from '@/components/site/layout';
+import { ResponsiveImage } from '@/components/site/responsive-image';
 import { PrivacyDialog } from '@/components/site/privacy-dialog';
 import { useSeo } from '@/lib/seo';
 import { business, img, projectTypes, materialOptions, budgetOptions, timelineOptions } from '@/content/site';
@@ -274,7 +275,7 @@ export default function QuotePage() {
               </div>
             </div>
             <figure className="relative flex-1 min-h-[260px] hidden sm:block mx-[var(--gutter)] lg:mx-0 mb-10 lg:mb-0">
-              <img src={img.pergolaTerrasse} alt="Terrasse de jardin avec pergola de bois" className="absolute inset-0 h-full w-full object-cover" />
+              <ResponsiveImage src={img.pergolaTerrasse} alt="Terrasse de jardin avec pergola de bois" className="absolute inset-0 h-full w-full object-cover" loading="eager" sizes="(min-width: 1024px) 40vw, 100vw" />
               <figcaption className="absolute bottom-3 left-3 caption bg-background/85 px-2 py-1">Image de démonstration</figcaption>
             </figure>
           </div>

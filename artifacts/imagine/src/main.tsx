@@ -3,15 +3,8 @@ import { createRoot } from 'react-dom/client';
 import App from './App';
 import { ErrorBoundary } from '@/components/error-boundary';
 
+import './styles/fonts.css';
 import './index.css';
-
-if (
-  typeof window !== 'undefined' &&
-  'IntersectionObserver' in window &&
-  !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-) {
-  document.documentElement.classList.add('motion-ok');
-}
 
 createRoot(document.getElementById('root')!, {
   // Keeps caught errors off reportError(), which would raise the dev overlay.
