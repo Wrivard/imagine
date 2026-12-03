@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm run typecheck && PORT=4173 BASE_PATH=/ NODE_ENV=production pnpm --filter @workspace/imagine run build",
+  "outputDirectory": "artifacts/imagine/dist/public",
+  "rewrites": [
+    {
+      "source": "/soumission",
+      "destination": "/soumission/index.html"
+    }
+  ]
+}
