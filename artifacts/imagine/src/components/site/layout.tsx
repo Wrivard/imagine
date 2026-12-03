@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'wouter';
-import { ArrowUpRight, Menu, X, Phone } from 'lucide-react';
+import { ArrowUpRight, Facebook, Menu, X, Phone } from 'lucide-react';
 import { business, logo, nav, areas } from '@/content/site';
 import { PrivacyDialog } from './privacy-dialog';
 
@@ -120,6 +120,11 @@ function Footer() {
             <ul className="space-y-3 text-[15px]">
               <li><a href={business.phoneHref} className="link-u" data-testid="link-footer-phone">{business.phoneDisplay}</a></li>
               <li><a href={business.houzzUrl} target="_blank" rel="noopener noreferrer" className="link-u" data-testid="link-footer-houzz">Profil Houzz</a></li>
+              <li>
+                <span className="inline-flex h-10 w-10 items-center justify-center border border-white/25 text-primary" role="img" aria-label="Facebook" data-testid="icon-footer-facebook">
+                  <Facebook className="h-5 w-5" aria-hidden="true" />
+                </span>
+              </li>
             </ul>
           </div>
           <div className="col-span-12 md:col-span-3">
