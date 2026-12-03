@@ -5,9 +5,13 @@ The user requested reuse of their contractor's photographs from the supplied
 These are photographs of published projects, not generated demonstration scenes.
 Do not infer a wood species, project location, or project type from appearance alone.
 
-Images are square crops from Houzz's image CDN, encoded locally as 1024px WebP
-masters with 480/768/1024px variants. Original downloads are not distributed.
-The filenames below identify the corresponding public source photographs:
+The original site used square 1024px WebP crops from Houzz's image CDN.
+On 2026-12-03, the user supplied ten optimized replacements. Their unmodified
+1254px JPEG files are now the `*-optimized.jpg` masters, with new
+480/768/1024px WebP variants generated from those replacements. The existing
+`patio-ensemble.webp` remains in use because no replacement was supplied for it.
+Project names, locations and source references are unchanged.
+The legacy filenames below identify the corresponding public source photographs:
 
 | Local filename | Houzz image ID | Project |
 | --- | --- | --- |

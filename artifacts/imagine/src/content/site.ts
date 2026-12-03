@@ -11,7 +11,13 @@ export const stats = [
 ];
 
 const d = (f: string) => `${import.meta.env.BASE_URL}images/demo/${f.replace(/\.jpg$/, '.webp')}`;
-const projectPhoto = (f: string) => `${import.meta.env.BASE_URL}images/projects/${f}.webp`;
+const updatedProjectPhotos = new Set([
+  'agrandissement-etage', 'balcon-1922', 'balcon-cedre', 'cuisine-varennes',
+  'patio-contemporain', 'patio-detail', 'patio-ipe-cedre',
+  'renovation-saint-lambert', 'salle-de-bain-longueuil', 'veranda-garage',
+]);
+const projectPhoto = (f: string) =>
+  `${import.meta.env.BASE_URL}images/projects/${f}${updatedProjectPhotos.has(f) ? '-optimized.jpg' : '.webp'}`;
 // Project photographs from the supplied Houzz profile, reused at the user's request.
 // Legacy media keys remain to avoid breaking page consumers.
 export const img = {
