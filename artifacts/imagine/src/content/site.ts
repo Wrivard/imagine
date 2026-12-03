@@ -155,7 +155,6 @@ export const areas = [
 
 export const nav = [
   { label: 'Expertises', href: '/#expertises' },
-  { label: 'Réalisations', href: '/#realisations' },
   { label: 'Matériaux', href: '/#materiaux' },
-  { label: 'À propos', href: '/#a-propos' },
+  { label: 'Réalisations', href: '/#realisations' },
 ];

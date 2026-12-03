@@ -10,7 +10,7 @@ import { Lightbox } from '@/components/site/lightbox';
 import { useSeo } from '@/lib/seo';
 import {
   business, stats, img, expertises, materials, projects, projectFilters,
-  timeline, processSteps, professionalLogos,
+  processSteps, professionalLogos,
 } from '@/content/site';
 
 
@@ -100,36 +100,6 @@ const statIcons = [CalendarDays, Star, MessageSquareText, Award];
 function StatIcon({ i }: { i: number }) {
   const I = statIcons[i] ?? Award;
   return <I className="order-0 mb-5 h-[18px] w-[18px] text-accent" strokeWidth={1.5} aria-hidden="true" />;
-}
-
-function Intro() {
-  return (
-    <section className="py-24 sm:py-36 bg-secondary/60" aria-labelledby="intro-title">
-      <div className="wrap grid grid-cols-12 gap-x-6 gap-y-14">
-        <div className="col-span-12 lg:col-span-6 lg:col-start-1 relative">
-          <div className="aspect-[4/5] w-[82%] overflow-hidden img-zoom">
-            <ResponsiveImage src={img.pergolaTerrasse} alt="Patio en ipé et cèdre rouge avec coin repas à Longueuil" className="h-full w-full object-cover" sizes="(min-width:1024px) 40vw, 82vw" />
-          </div>
-          <div className="absolute right-0 bottom-[-40px] w-[44%] aspect-square overflow-hidden border-[10px] border-[hsl(var(--secondary))]">
-            <ResponsiveImage src={img.cedre} alt="Balcons en cèdre rouge sur un immeuble montréalais" className="h-full w-full object-cover" sizes="(min-width:1024px) 22vw, 44vw" />
-          </div>
-          <PhotoCredit className="block mt-4 text-muted-foreground" />
-        </div>
-        <div className="col-span-12 lg:col-span-5 lg:col-start-8 flex flex-col justify-center">
-          <p className="label text-accent">Imagine Entrepreneurs</p>
-          <h2 id="intro-title" className="display mt-6 text-[clamp(38px,5vw,68px)]">
-            Votre maison ne s’arrête pas à ses <span className="serif-i">quatre murs.</span>
-          </h2>
-          <p className="mt-8 text-[17px] leading-relaxed max-w-[46ch] text-foreground/85">
-            Depuis 2004, Imagine Entrepreneurs réalise des projets de construction et de rénovation qui transforment les espaces de vie. Des structures extérieures aux rénovations intérieures, notre équipe intervient sur des projets adaptés à chaque propriété.
-          </p>
-          <p className="mt-5 text-[15px] leading-relaxed max-w-[46ch] text-muted-foreground">
-            Une seule équipe, du premier croquis à la dernière planche : c’est ce qui permet de penser la terrasse en même temps que la cuisine qui y donne accès.
-          </p>
-        </div>
-      </div>
-    </section>
-  );
 }
 
 function Expertises() {
@@ -324,38 +294,6 @@ function Portfolio() {
   );
 }
 
-function About() {
-  return (
-    <section id="a-propos" className="py-24 sm:py-40 bg-secondary/60" aria-labelledby="about-title">
-      <div className="wrap grid grid-cols-12 gap-x-6 gap-y-14">
-        <div className="col-span-12 lg:col-span-6">
-          <p className="label text-accent">À propos</p>
-          <h2 id="about-title" className="display mt-6 text-[clamp(38px,5vw,68px)]">
-            Une expertise qui se construit <span className="serif-i">depuis 2004.</span>
-          </h2>
-          <p className="mt-8 text-[17px] leading-relaxed max-w-[48ch]">
-            Fondée par Mathieu Lacroix, l’entreprise a commencé par construire des patios. Les structures extérieures sont restées notre signature, et l’expérience de chantier nous a menés vers des rénovations de plus grande envergure.
-          </p>
-          <ol className="mt-12 border-t border-border">
-            {timeline.map((t, i) => (
-              <li key={t.year} className="grid grid-cols-[120px_1fr] sm:grid-cols-[160px_1fr] gap-4 py-5 border-b border-border">
-                <span className="text-[22px] tracking-tight font-medium">{t.year}</span>
-                <span className="text-[15.5px] leading-relaxed text-foreground/80">{t.text}</span>
-              </li>
-            ))}
-          </ol>
-        </div>
-        <div className="col-span-12 lg:col-span-5 lg:col-start-8">
-          <figure className="lg:mt-24">
-            <div className="aspect-[3/4] overflow-hidden"><ResponsiveImage src={img.atelier} alt="Extension de garage avec véranda vitrée au-dessus, réalisée par Imagine Entrepreneurs" className="h-full w-full object-cover" sizes="(min-width:1024px) 38vw, 100vw" /></div>
-            <figcaption className="mt-3 flex flex-wrap justify-between gap-2 text-muted-foreground"><span className="caption">Extension et véranda</span><PhotoCredit /></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 const stepIcons = [MessagesSquare, PencilRuler, FileText, Hammer, ClipboardCheck];
 function Process() {
   return (
@@ -455,7 +393,7 @@ function Credentials() {
 
 function FinalCta() {
   return (
-    <section className="relative on-dark overflow-hidden" aria-labelledby="cta-title">
+    <section className="relative on-dark on-neutral-dark overflow-hidden" aria-labelledby="cta-title">
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="relative min-h-[360px] lg:min-h-[640px]">
           <ResponsiveImage src={img.balcon} alt="Reproduction d’un balcon de 1922 à Montréal, avec escalier et garde-corps blanc" className="absolute inset-0 h-full w-full object-cover" sizes="(min-width:1024px) 50vw, 100vw" />
@@ -490,17 +428,14 @@ export default function HomePage() {
     <SiteLayout>
       <Hero />
       <Stats />
-      {/* Clarify the offer, then show real work and trust before the longer editorial sections. */}
       <Expertises />
+      <Materials />
       <Portfolio />
       <Reviews />
       <Credentials />
-      <Intro />
-      <Materials />
-      <About />
       <Process />
-      <ServiceAreas />
       <FinalCta />
+      <ServiceAreas />
     </SiteLayout>
   );
 }

@@ -401,6 +401,7 @@ body { font-feature-settings: "ss01", "kern"; text-rendering: optimizeLegibility
 .display { font-weight: 500; letter-spacing: -0.035em; line-height: .96; }
 .serif-i { font-family: var(--app-font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
 .on-dark { background: hsl(var(--spruce)); color: hsl(38 30% 92%); --ring: var(--wood); }
+.on-neutral-dark { background-color: #1b1b1b; }
 :focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
 /* Contextual surfaces: re-scope tokens so every utility (text-accent, border-border, ring…) adapts. */
 .on-accent {
