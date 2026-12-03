@@ -27,7 +27,7 @@ function Hero() {
             <p className="label text-muted-foreground">Construction et rénovation — depuis 2004</p>
             <h1 id="hero-title" className="display mt-6 text-[clamp(52px,9.2vw,124px)]">
               L’art de vivre,<br />
-              <span className="serif-i text-accent">dedans</span> comme<br className="sm:hidden" /> dehors.
+              <span className="serif-i text-accent-ink underline decoration-primary decoration-[3px] underline-offset-8">dedans</span> comme<br className="sm:hidden" /> dehors.
             </h1>
           </div>
           <div className="col-span-12 lg:col-span-4 lg:pb-3">
@@ -35,7 +35,7 @@ function Hero() {
               Patios, terrasses, structures extérieures et rénovations résidentielles. Des espaces conçus autour de votre façon de vivre.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col gap-3 sm:items-center lg:items-start">
-              <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 h-13 py-4 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px]" data-testid="link-hero-quote">
+              <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 h-13 py-4 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors font-medium text-[15px]" data-testid="link-hero-quote">
                 Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
               </Link>
               <NavHashLink href="/#realisations" className="group inline-flex items-center gap-2 py-3 text-[15px] link-u w-fit" testId="link-hero-realisations">
@@ -80,7 +80,7 @@ function Stats() {
                 <StatIcon i={i} />
                 <dt className="caption text-muted-foreground order-2 mt-3">{s.label}</dt>
                 <dd className="order-1 text-[clamp(40px,5vw,64px)] font-medium tracking-[-0.04em] leading-none">{s.value}</dd>
-                <span className="order-3 caption mt-1 text-accent flex items-center gap-1">{s.sub}{s.houzz && <ArrowUpRight className="h-3 w-3" />}</span>
+                <span className="order-3 caption mt-1 text-accent-ink flex items-center gap-1">{s.sub}{s.houzz && <ArrowUpRight className="h-3 w-3" />}</span>
               </>
             );
             const cls = `flex flex-col pt-6 pb-8 pr-4 ${i % 2 ? 'pl-5 border-l' : ''} ${i >= 2 ? 'border-t lg:border-t-0' : ''} ${i === 2 ? 'lg:pl-5 lg:border-l' : ''} border-border`;
@@ -122,7 +122,7 @@ function Expertises() {
                 aria-selected={cat === i}
                 aria-controls="exp-panel"
                 onClick={() => { setCat(i); setActive(0); }}
-                className={`h-11 px-4 text-[14px] border-b-2 transition-colors ${cat === i ? 'border-accent text-foreground' : 'border-border text-muted-foreground hover:text-foreground'}`}
+                className={`h-11 px-4 text-[14px] border-b-2 transition-colors ${cat === i ? 'border-accent-ink bg-primary/20 text-foreground' : 'border-border text-muted-foreground hover:text-foreground'}`}
                 data-testid={`tab-expertise-${g.key}`}
               >
                 {i === 0 ? 'Extérieur' : 'Rénovation'}
@@ -147,9 +147,9 @@ function Expertises() {
                       onMouseEnter={() => window.matchMedia('(hover: hover)').matches && setActive(i)}
                       data-testid={`button-service-${s.id}`}
                     >
-                      <span className={`caption w-6 ${open ? 'text-accent' : 'text-muted-foreground'}`}>0{i + 1}</span>
+                      <span className={`caption w-6 ${open ? 'text-accent-ink' : 'text-muted-foreground'}`}>0{i + 1}</span>
                       <span className={`flex-1 text-[clamp(22px,2.4vw,30px)] tracking-[-0.02em] transition-colors ${open ? 'text-foreground' : 'text-foreground/55 group-hover:text-foreground'}`}>{s.title}</span>
-                      {open ? <Minus className="h-4 w-4 text-accent" /> : <Plus className="h-4 w-4 text-muted-foreground" />}
+                      {open ? <Minus className="h-4 w-4 text-accent-ink" /> : <Plus className="h-4 w-4 text-muted-foreground" />}
                     </button>
                     {open && (
                         <div className="pl-11 pb-6">
@@ -157,7 +157,7 @@ function Expertises() {
                             <ResponsiveImage key={s.id} src={s.image} alt="" className="h-full w-full object-cover" sizes="100vw" />
                           </div>
                           <p className="text-[15.5px] leading-relaxed text-foreground/80 max-w-[44ch]">{s.text}</p>
-                          <Link href={`/soumission?service=${s.quote}`} className="group mt-4 inline-flex items-center gap-2 text-[14px] font-medium text-accent link-u" data-testid={`link-service-quote-${s.id}`}>
+                          <Link href={`/soumission?service=${s.quote}`} className="group mt-4 inline-flex items-center gap-2 text-[14px] font-medium text-accent-ink link-u decoration-primary" data-testid={`link-service-quote-${s.id}`}>
                             Soumission pour ce projet <ArrowUpRight className="h-4 w-4 arrow-move" />
                           </Link>
                         </div>
@@ -193,7 +193,7 @@ function Materials() {
         <div className="col-span-12 lg:col-span-5">
           <p className="label opacity-60">Bibliothèque de matériaux</p>
           <h2 id="mat-title" className="display mt-6 text-[clamp(38px,5.2vw,72px)]">
-            La différence commence par <span className="serif-i text-[hsl(var(--wood))]">la matière.</span>
+            La différence commence par <span className="serif-i text-primary">la matière.</span>
           </h2>
           <p className="mt-8 text-[16px] leading-relaxed opacity-75 max-w-[42ch]">
             Le bois ne se choisit pas sur catalogue. Nous vous aidons à comparer les essences selon l’apparence recherchée, l’exposition et l’entretien que vous êtes prêts à faire.
@@ -206,7 +206,7 @@ function Materials() {
                 data-testid={`tab-material-${i}`}>
                 <span className="caption w-6">{x.n}</span>
                 <span className="flex-1 text-[clamp(22px,2.4vw,30px)] tracking-[-0.02em]">{x.name}</span>
-                <span className={`h-2 w-2 rounded-full bg-[hsl(var(--wood))] transition-opacity ${m === i ? 'opacity-100' : 'opacity-0'}`} />
+                <span className={`h-2 w-2 rounded-full bg-primary transition-opacity ${m === i ? 'opacity-100' : 'opacity-0'}`} />
               </button>
             ))}
           </div>
@@ -251,7 +251,7 @@ function Portfolio() {
           <div className="col-span-12 lg:col-span-5 flex flex-wrap lg:justify-end gap-x-6 gap-y-2" role="group" aria-label="Filtrer les réalisations">
             {projectFilters.map((f) => (
               <button key={f.id} onClick={() => setFilter(f.id)} aria-pressed={filter === f.id}
-                className={`h-10 text-[14px] transition-colors ${filter === f.id ? 'text-foreground border-b-2 border-accent' : 'text-muted-foreground hover:text-foreground border-b-2 border-transparent'}`}
+                className={`h-10 text-[14px] transition-colors ${filter === f.id ? 'text-foreground bg-primary/20 border-b-2 border-accent-ink' : 'text-muted-foreground hover:text-foreground border-b-2 border-transparent'}`}
                 data-testid={`button-filter-${f.id}`}>
                 {f.label} <span className="caption opacity-60">{f.id === 'tous' ? projects.length : projects.filter((p) => p.cat === f.id).length}</span>
               </button>
@@ -284,7 +284,7 @@ function Portfolio() {
             <p className="text-[clamp(22px,2.4vw,30px)] tracking-[-0.02em] leading-tight">Un projet semblable en tête?</p>
             <p className="mt-2 text-[15px] text-muted-foreground max-w-[52ch]">Décrivez votre propriété et ce que vous imaginez. Nous vous recontactons pour en discuter.</p>
           </div>
-          <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px]" data-testid="link-portfolio-quote">
+          <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors font-medium text-[15px]" data-testid="link-portfolio-quote">
             Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
           </Link>
         </div>
@@ -306,8 +306,8 @@ function Process() {
           {processSteps.map((s, i) => (
             <li key={s.n} className={`pt-6 pb-10 md:pr-6 ${i ? 'md:pl-6 md:border-l' : ''} border-b md:border-b-0 border-border`}>
               <div className="flex items-center gap-3">
-                <span className="h-10 w-10 flex items-center justify-center border border-accent/40 text-accent">{(() => { const I = stepIcons[i]; return <I className="h-[18px] w-[18px]" strokeWidth={1.5} aria-hidden="true" />; })()}</span>
-                <span className="caption text-accent">{s.n}</span>
+                <span className="h-10 w-10 flex items-center justify-center border border-primary bg-primary text-primary-foreground">{(() => { const I = stepIcons[i]; return <I className="h-[18px] w-[18px]" strokeWidth={1.5} aria-hidden="true" />; })()}</span>
+                <span className="caption text-accent-ink">{s.n}</span>
                 {i < processSteps.length - 1 && <span className="hidden md:block flex-1 border-t border-dashed border-accent/40" aria-hidden="true" />}
               </div>
               <h3 className="mt-8 md:mt-14 text-[22px] tracking-[-0.02em] font-medium">{s.title}</h3>
@@ -341,7 +341,7 @@ function Reviews() {
           <a href={business.houzzReviewsUrl} target="_blank" rel="noopener noreferrer" className="group mt-8 inline-flex items-center gap-3 h-12 px-6 border border-foreground hover:bg-foreground hover:text-background transition-colors text-[15px]" data-testid="link-houzz-reviews">
             Lire les avis sur Houzz <ArrowUpRight className="h-4 w-4 arrow-move" />
           </a>
-          <Link href="/soumission" className="group mt-8 ml-0 sm:ml-6 inline-flex items-center gap-2 text-[15px] font-medium text-accent link-u" data-testid="link-reviews-quote">
+          <Link href="/soumission" className="group mt-8 ml-0 sm:ml-6 inline-flex items-center gap-2 text-[15px] font-medium text-accent-ink link-u" data-testid="link-reviews-quote">
             Parler de votre projet <ArrowUpRight className="h-4 w-4 arrow-move" />
           </Link>
         </div>
@@ -401,13 +401,13 @@ function FinalCta() {
         </div>
         <div className="px-[var(--gutter)] py-20 lg:py-28 flex flex-col justify-center">
           <h2 id="cta-title" className="display text-[clamp(42px,5.6vw,84px)]">
-            Et si on repensait <span className="serif-i text-[hsl(var(--wood))]">votre espace?</span>
+            Et si on repensait <span className="serif-i text-primary">votre espace?</span>
           </h2>
           <p className="mt-8 text-[17px] leading-relaxed opacity-80 max-w-[42ch]">
             Vous envisagez un nouveau patio, un agrandissement ou une rénovation? Parlons des possibilités pour votre propriété.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4 sm:items-center">
-            <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium" data-testid="link-cta-quote">
+            <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors font-medium" data-testid="link-cta-quote">
               Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
             </Link>
             <a href={business.phoneHref} className="text-[15px] link-u w-fit" data-testid="link-cta-phone">ou appelez le {business.phoneDisplay}</a>

@@ -51,7 +51,7 @@ Outdoor structures (patios, terraces, balconies, fences, pergolas, privacy scree
 - The user wants a small visual in every content section and dislikes the monospaced tag font. Favor warm neutrals over green for this site.
 - The accent color must be visibly present across the site and establish clear visual hierarchy, not be limited to small labels.
 - Use exactly `#1B1B1B` for the navbar, materials, testimonials, main CTA and footer backgrounds, and the neutral base of the quote-page photo overlay.
-- The user chose the gold used for “votre projet” as the site accent: `hsl(30 58% 66%)` (nearest hex `#DBA876`). Use dark text on gold buttons and a deeper gold-family shade for readable text on light surfaces.
+- The user chose the gold used for “votre projet” as the site accent: `hsl(30 58% 66%)` (nearest hex `#DBA876`). Use charcoal text on gold buttons and light surfaces; reserve gold text for dark backgrounds. Darkened gold/bronze text looked like the rejected old accent, so do not reintroduce brown variants for contrast. Keep hover fills in the lighter gold family.
 - Use a real map, not an illustrative territory sketch. Use the actual Houzz award badges from the supplied business profile, not invented badge designs.
 - Keep scrolling lightweight: the user reported severe sluggishness. Avoid fixed SVG noise, blurred sticky headers, scroll-gated content reveals and stacks of hidden full-size photos.
 - Revalidate professional credentials and current statistics before production; do not imply that 32 Houzz projects equal all completed projects.

@@ -43,7 +43,7 @@ export function ServiceAreaMap() {
             onClick={() => setActive(value => !value)}
             aria-pressed={active}
             aria-controls="territory-map"
-            className={`inline-flex min-h-11 items-center gap-2 border px-3 transition-colors ${active ? 'border-accent text-accent' : 'border-border hover:border-foreground'}`}
+            className={`inline-flex min-h-11 items-center gap-2 border px-3 transition-colors ${active ? 'border-accent-ink bg-primary/15 text-accent-ink' : 'border-border hover:border-foreground'}`}
             data-testid="button-map-toggle"
           >
             <MapPinned className="h-4 w-4 text-accent" aria-hidden="true" />
@@ -64,7 +64,7 @@ export function ServiceAreas() {
       <div className="wrap">
         <div className="grid grid-cols-12 gap-x-6 gap-y-6 items-end">
           <div className="col-span-12 lg:col-span-8">
-            <p className="label text-accent">Zones desservies — {areas.length} secteurs</p>
+            <p className="label text-accent-ink">Zones desservies — {areas.length} secteurs</p>
             <h2 id="areas-title" className="display mt-6 text-[clamp(34px,4.6vw,64px)]">
               Montréal, la Rive-Sud <span className="serif-i">et les environs.</span>
             </h2>
@@ -103,7 +103,7 @@ export function ServiceAreas() {
             Votre propriété est ailleurs dans la région? Écrivez-nous quand même : nous vous dirons franchement si nous pouvons réaliser votre projet.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:items-center shrink-0">
-            <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px]" data-testid="link-areas-quote">
+            <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors font-medium text-[15px]" data-testid="link-areas-quote">
               Parler de mon projet <ArrowUpRight className="h-4 w-4 arrow-move" />
             </Link>
             <a href={business.phoneHref} className="inline-flex min-h-11 items-center gap-2 text-[15px] link-u w-fit" data-testid="link-areas-phone">

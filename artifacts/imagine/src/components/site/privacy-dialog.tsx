@@ -6,7 +6,7 @@ export function PrivacyDialog({ open, onOpenChange }: { open: boolean; onOpenCha
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-xl rounded-none border-border bg-background p-8 sm:p-10 max-h-[85dvh] overflow-y-auto" data-testid="dialog-privacy">
         <DialogHeader>
-          <p className="label text-accent">Confidentialité</p>
+          <p className="label text-accent-ink">Confidentialité</p>
           <DialogTitle className="display text-[34px] mt-2">Vos renseignements</DialogTitle>
           <DialogDescription className="text-[15px] text-muted-foreground">
             Comment les renseignements fournis dans le formulaire sont utilisés et protégés.

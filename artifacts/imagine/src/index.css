@@ -32,9 +32,10 @@
   --color-muted-border: var(--muted-border);
 
   --color-accent: hsl(var(--accent));
+  --color-accent-ink: hsl(var(--accent-ink));
   --color-accent-foreground: hsl(var(--accent-foreground));
   --color-accent-border: var(--accent-border);
-  --color-ember: hsl(var(--ember));
+  --color-primary-hover: hsl(var(--gold-hover));
 
   --color-destructive: hsl(var(--destructive));
   --color-destructive-foreground: hsl(var(--destructive-foreground));
@@ -79,40 +80,41 @@
   --elevate-1: rgba(0, 0, 0, 0.03);
   --elevate-2: rgba(0, 0, 0, 0.08);
 
-  --background: 38 40% 94%;
-  --foreground: 22 18% 12%;
-  --border: 30 22% 78%;
-  --card: 40 45% 97%;
-  --card-foreground: 22 18% 12%;
-  --card-border: 32 22% 80%;
-  --sidebar: 32 34% 88%;
-  --sidebar-foreground: 22 18% 12%;
-  --sidebar-border: 30 22% 78%;
+  --background: 40 20% 96%;
+  --foreground: var(--charcoal);
+  --border: 0 0% 78%;
+  --card: 40 24% 98%;
+  --card-foreground: var(--charcoal);
+  --card-border: 0 0% 78%;
+  --sidebar: 40 16% 91%;
+  --sidebar-foreground: var(--charcoal);
+  --sidebar-border: 0 0% 78%;
   --sidebar-primary: var(--gold);
   --sidebar-primary-foreground: var(--charcoal);
-  --sidebar-accent: 32 34% 84%;
-  --sidebar-accent-foreground: 22 18% 12%;
-  --sidebar-ring: var(--gold-ink);
-  --popover: 40 45% 97%;
-  --popover-foreground: 22 18% 12%;
-  --popover-border: 30 22% 78%;
+  --sidebar-accent: var(--gold);
+  --sidebar-accent-foreground: var(--charcoal);
+  --sidebar-ring: var(--charcoal);
+  --popover: 40 24% 98%;
+  --popover-foreground: var(--charcoal);
+  --popover-border: 0 0% 78%;
   --primary: var(--gold);
   --primary-foreground: var(--charcoal);
-  --secondary: 32 34% 87%;
-  --secondary-foreground: 22 18% 12%;
-  --muted: 34 30% 89%;
-  --muted-foreground: 24 14% 32%;
-  --accent: var(--gold-ink);
-  --accent-foreground: 40 45% 97%;
+  --secondary: 40 16% 91%;
+  --secondary-foreground: var(--charcoal);
+  --muted: 40 12% 93%;
+  --muted-foreground: 0 0% 36%;
+  --accent: var(--gold);
+  --accent-ink: var(--charcoal);
+  --accent-foreground: var(--charcoal);
   --destructive: 2 64% 38%;
   --destructive-foreground: 40 45% 97%;
-  --input: 28 14% 50%;
-  --ring: var(--gold-ink);
+  --input: 0 0% 48%;
+  --ring: var(--charcoal);
   --chart-1: var(--gold);
-  --chart-2: 30 52% 64%;
-  --chart-3: 22 18% 12%;
-  --chart-4: 32 34% 70%;
-  --chart-5: 36 20% 78%;
+  --chart-2: var(--gold-hover);
+  --chart-3: var(--charcoal);
+  --chart-4: 40 16% 78%;
+  --chart-5: 0 0% 60%;
 
   --app-font-sans: 'Instrument Sans', ui-sans-serif, sans-serif;
   --app-font-serif: 'Instrument Serif', Georgia, serif;
@@ -201,40 +203,7 @@
   --elevate-1: rgba(255, 255, 255, 0.04);
   --elevate-2: rgba(255, 255, 255, 0.09);
 
-  --background: 38 40% 94%;
-  --foreground: 22 18% 12%;
-  --border: 30 22% 78%;
-  --card: 40 45% 97%;
-  --card-foreground: 22 18% 12%;
-  --card-border: 32 22% 80%;
-  --sidebar: 32 34% 88%;
-  --sidebar-foreground: 22 18% 12%;
-  --sidebar-border: 30 22% 78%;
-  --sidebar-primary: var(--gold);
-  --sidebar-primary-foreground: var(--charcoal);
-  --sidebar-accent: 32 34% 84%;
-  --sidebar-accent-foreground: 22 18% 12%;
-  --sidebar-ring: var(--gold-ink);
-  --popover: 40 45% 97%;
-  --popover-foreground: 22 18% 12%;
-  --popover-border: 30 22% 78%;
-  --primary: var(--gold);
-  --primary-foreground: var(--charcoal);
-  --secondary: 32 34% 87%;
-  --secondary-foreground: 22 18% 12%;
-  --muted: 34 30% 89%;
-  --muted-foreground: 24 14% 32%;
-  --accent: var(--gold-ink);
-  --accent-foreground: 40 45% 97%;
-  --destructive: 2 64% 38%;
-  --destructive-foreground: 40 45% 97%;
-  --input: 28 14% 50%;
-  --ring: var(--gold-ink);
-  --chart-1: var(--gold);
-  --chart-2: 30 52% 64%;
-  --chart-3: 22 18% 12%;
-  --chart-4: 32 34% 70%;
-  --chart-5: 36 20% 78%;
+  /* Product palette is inherited from :root; keep one source of truth. */
 
   --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
   --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
@@ -380,15 +349,12 @@
 
 /* ——— Imagine : système éditorial ——— */
 :root {
-  --stone: 32 34% 87%;
+  --stone: var(--secondary);
   --spruce: 0 0% 10.5882352941%; /* #1B1B1B */
-  --olive: 30 48% 28%;    /* success / done, AA on card */
   --gold: 30 58% 66%;     /* #DBA876 — original “votre projet” accent */
-  --gold-ink: 30 58% 29%; /* accessible gold-family text on light surfaces */
-  --ember: 30 58% 59%;    /* gold hover / pressed */
-  --wood: var(--gold);
+  --gold-hover: 30 58% 72%; /* lighter gold, never a copper/brown hover */
   --charcoal: 0 0% 10.5882352941%;
-  --ivory: 40 45% 95%;
+  --ivory: 40 24% 98%;
   --gutter: clamp(20px, 5.5vw, 96px);
 }
 html { scroll-behavior: smooth; scroll-padding-top: 88px; }
@@ -403,11 +369,12 @@ body { font-feature-settings: "ss01", "kern"; text-rendering: optimizeLegibility
 .serif-i { font-family: var(--app-font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
 .on-dark {
   --background: var(--charcoal);
-  --foreground: 40 45% 97%;
-  --muted-foreground: 36 40% 84%;
+  --foreground: 0 0% 98%;
+  --muted-foreground: 0 0% 78%;
   --accent: var(--gold);
+  --accent-ink: var(--gold);
   --accent-foreground: var(--charcoal);
-  --border: 30 12% 35%;
+  --border: 0 0% 35%;
   --ring: var(--gold);
   background: hsl(var(--spruce));
   color: hsl(var(--foreground));
@@ -427,7 +394,7 @@ body { font-feature-settings: "ss01", "kern"; text-rendering: optimizeLegibility
 
 input::placeholder, textarea::placeholder { color: hsl(var(--muted-foreground)); opacity: 1; }
 .field-line { background: transparent; border: 0; border-bottom: 1px solid hsl(var(--input)); border-radius: 0; padding: 10px 0; width: 100%; font-size: 17px; outline: none; transition: border-color .2s; }
-.field-line:focus { border-color: hsl(var(--accent)); box-shadow: 0 1px 0 0 hsl(var(--accent)); }
+.field-line:focus { border-color: hsl(var(--accent-ink)); box-shadow: 0 1px 0 0 hsl(var(--accent-ink)); }
 .field-line[aria-invalid="true"] { border-color: hsl(var(--destructive)); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }

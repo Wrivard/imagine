@@ -19,12 +19,12 @@ export function Lightbox({ items, index, onIndex, onClose }: { items: LightboxIt
 
   return (
     <Dialog open={open} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="[--ring:var(--wood)] max-w-none w-screen h-[100dvh] p-0 border-0 rounded-none bg-[hsl(var(--spruce))] text-[hsl(42_22%_92%)] flex flex-col [&>button.absolute]:hidden" data-testid="dialog-lightbox">
+      <DialogContent className="[--ring:var(--gold)] max-w-none w-screen h-[100dvh] p-0 border-0 rounded-none bg-[hsl(var(--spruce))] text-[hsl(42_22%_92%)] flex flex-col [&>button.absolute]:hidden" data-testid="dialog-lightbox">
         {item && (
           <>
             <div className="flex items-center justify-between px-5 sm:px-8 h-16 shrink-0">
               <span className="caption opacity-70" aria-live="polite">{String(index! + 1).padStart(2, '0')} / {String(items.length).padStart(2, '0')}</span>
-              <DialogClose className="h-11 w-11 flex items-center justify-center hover:text-[hsl(var(--wood))]" aria-label="Fermer la galerie" data-testid="button-lightbox-close"><X className="h-5 w-5" /></DialogClose>
+              <DialogClose className="h-11 w-11 flex items-center justify-center hover:text-primary" aria-label="Fermer la galerie" data-testid="button-lightbox-close"><X className="h-5 w-5" /></DialogClose>
             </div>
             <div className="relative flex-1 min-h-0 flex items-center justify-center px-4 sm:px-20">
               <img key={item.id} src={item.image} alt={item.alt} className="max-h-full max-w-full object-contain animate-in fade-in duration-300" />

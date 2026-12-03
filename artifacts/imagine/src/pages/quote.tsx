@@ -52,7 +52,7 @@ const GROUPS = {
   int: [...projectTypes.filter((p) => !p.outdoor && p.id !== 'autre'), autre],
 };
 
-const selectCls = 'w-full h-12 px-3 bg-background border border-input text-[15.5px] focus:outline-none focus:border-accent transition-colors';
+const selectCls = 'w-full h-12 px-3 bg-background border border-input text-[15.5px] focus:outline-none focus:border-accent-ink transition-colors';
 
 export default function QuotePage() {
   useSeo({
@@ -204,10 +204,10 @@ export default function QuotePage() {
 
         <div className="wrap grid lg:grid-cols-12 gap-10 lg:gap-14 py-12 sm:py-16 lg:py-20 min-h-[calc(100dvh-72px)] items-start">
           {/* Colonne rassurante */}
-          <aside className="[--ring:var(--wood)] lg:col-span-5 lg:sticky lg:top-[96px]">
-            <p className="label text-[hsl(var(--wood))]">Un projet, une équipe établie</p>
+          <aside className="[--ring:var(--gold)] lg:col-span-5 lg:sticky lg:top-[96px]">
+            <p className="label text-primary">Un projet, une équipe établie</p>
             <h1 className="display mt-5 text-[clamp(44px,5.6vw,84px)]">
-              Parlons de <span className="serif-i text-[hsl(var(--wood))]">votre projet.</span>
+              Parlons de <span className="serif-i text-primary">votre projet.</span>
             </h1>
             <p className="mt-6 text-[17px] leading-relaxed max-w-[44ch] text-[hsl(38_30%_92%/0.82)]">
               Patios, balcons, clôtures, pergolas et rénovations résidentielles. Trois étapes courtes, aucune paperasse : nous vous rappelons pour la suite.
@@ -231,8 +231,8 @@ export default function QuotePage() {
                 <p className="mt-3 text-[13.5px] leading-snug">Membre de l’Association de la construction du Québec</p>
               </li>
               <li>
-                <a href={business.houzzReviewsUrl} target="_blank" rel="noopener noreferrer" className="group block h-full border border-[hsl(38_30%_92%/0.16)] bg-[#1b1b1b]/60 p-4 sm:p-5 hover:border-[hsl(var(--wood))] transition-colors" data-testid="link-houzz-reviews">
-                  <span className="flex gap-0.5 text-[hsl(var(--wood))]" aria-hidden="true">{[0, 1, 2, 3, 4].map((i) => <Star key={i} className="h-3.5 w-3.5 fill-current" />)}</span>
+                <a href={business.houzzReviewsUrl} target="_blank" rel="noopener noreferrer" className="group block h-full border border-[hsl(38_30%_92%/0.16)] bg-[#1b1b1b]/60 p-4 sm:p-5 hover:border-primary transition-colors" data-testid="link-houzz-reviews">
+                  <span className="flex gap-0.5 text-primary" aria-hidden="true">{[0, 1, 2, 3, 4].map((i) => <Star key={i} className="h-3.5 w-3.5 fill-current" />)}</span>
                   <span className="mt-2 block text-[22px] font-medium tracking-tight">4,9 sur 5</span>
                   <span className="caption text-[hsl(38_30%_92%/0.7)] inline-flex items-center gap-1">68 avis sur Houzz <ArrowUpRight className="h-3 w-3 arrow-move" /></span>
                 </a>
@@ -240,13 +240,13 @@ export default function QuotePage() {
             </ul>
 
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[15px]">
-              <a href={business.phoneHref} className="inline-flex items-center gap-2 min-h-11 link-u" data-testid="link-quote-phone"><Phone className="h-4 w-4 text-[hsl(var(--wood))]" />{business.phoneDisplay}</a>
+              <a href={business.phoneHref} className="inline-flex items-center gap-2 min-h-11 link-u" data-testid="link-quote-phone"><Phone className="h-4 w-4 text-primary" />{business.phoneDisplay}</a>
               <span className="text-[hsl(38_30%_92%/0.65)]">{business.area}</span>
             </div>
           </aside>
 
           {/* Panneau formulaire */}
-          <div className="lg:col-span-7 bg-[hsl(var(--card))] text-foreground shadow-[0_30px_60px_-30px_hsl(24_30%_4%/0.6)]">
+          <div className="lg:col-span-7 bg-[hsl(var(--card))] text-foreground shadow-[0_30px_60px_-30px_rgb(0_0_0/0.6)]">
             {receipt ? (
               <div ref={resultRef} tabIndex={-1} className="outline-none p-6 sm:p-10" role="status" aria-live="polite" data-testid="status-quote-success">
                 <span className="inline-flex h-12 w-12 items-center justify-center bg-primary text-primary-foreground"><Check className="h-5 w-5" /></span>
@@ -262,7 +262,7 @@ export default function QuotePage() {
                     <dd className="mt-2 text-[22px] tracking-tight font-medium">{up.tokens.length}</dd>
                   </div>
                 </dl>
-                <Link href="/" className="group mt-8 inline-flex items-center gap-2 h-12 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors" data-testid="link-success-home">Retour à l’accueil <ArrowUpRight className="h-4 w-4 arrow-move" /></Link>
+                <Link href="/" className="group mt-8 inline-flex items-center gap-2 h-12 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors" data-testid="link-success-home">Retour à l’accueil <ArrowUpRight className="h-4 w-4 arrow-move" /></Link>
               </div>
             ) : (
               <Form {...form}>
@@ -279,7 +279,7 @@ export default function QuotePage() {
                             <button type="button" onClick={() => void jump(i)} disabled={!reachable} aria-current={on ? 'step' : undefined}
                               aria-label={`Étape ${i + 1} sur 3 : ${s.label}${done ? ' (complétée)' : ''}`}
                               className="flex flex-col items-center gap-1.5 min-w-11 min-h-11 disabled:cursor-not-allowed group/s" data-testid={`button-step-${i + 1}`}>
-                              <span className={`h-9 w-9 flex items-center justify-center rounded-full border text-[13.5px] font-medium transition-colors ${on ? 'border-accent bg-card text-accent ring-4 ring-accent/15' : done ? 'border-foreground bg-foreground text-background' : 'border-input bg-card text-muted-foreground'}`}>
+                              <span className={`h-9 w-9 flex items-center justify-center rounded-full border text-[13.5px] font-medium transition-colors ${on ? 'border-accent-ink bg-primary text-primary-foreground ring-4 ring-primary/20' : done ? 'border-foreground bg-foreground text-background' : 'border-input bg-card text-muted-foreground'}`}>
                                 {done ? <Check className="h-4 w-4" /> : i + 1}
                               </span>
                               <span className={`caption ${on ? 'text-foreground' : 'text-muted-foreground'}`}>{s.label}</span>
@@ -324,10 +324,10 @@ export default function QuotePage() {
                               return (
                                 <button key={p.id} type="button" role="checkbox" aria-checked={on}
                                   onClick={() => { field.onChange(on ? field.value.filter((v) => v !== p.label) : [...field.value, p.label]); }}
-                                  className={`relative flex flex-col items-center justify-center gap-3 min-h-[112px] p-3 text-center border transition-colors ${on ? 'border-accent bg-accent/10 text-foreground' : `bg-card hover:border-foreground ${fieldState.error ? 'border-destructive/60' : 'border-input'}`}`}
+                                  className={`relative flex flex-col items-center justify-center gap-3 min-h-[112px] p-3 text-center border transition-colors ${on ? 'border-accent-ink bg-accent/10 text-foreground' : `bg-card hover:border-foreground ${fieldState.error ? 'border-destructive/60' : 'border-input'}`}`}
                                   data-testid={`choice-type-${p.id}`}>
                                   {on && <span className="absolute top-2 right-2 h-5 w-5 flex items-center justify-center bg-primary text-primary-foreground"><Check className="h-3 w-3" /></span>}
-                                  <Icon className={`h-6 w-6 ${on ? 'text-accent' : 'text-muted-foreground'}`} strokeWidth={1.5} />
+                                  <Icon className={`h-6 w-6 ${on ? 'text-accent-ink' : 'text-muted-foreground'}`} strokeWidth={1.5} />
                                   <span className="text-[14.5px] font-medium leading-snug">{p.label}</span>
                                 </button>
                               );
@@ -345,14 +345,14 @@ export default function QuotePage() {
                     <div hidden={step !== 1} className="mt-7 space-y-7">
                       <FormField control={form.control} name="description" render={({ field, fieldState }) => (
                         <FormItem className="space-y-2">
-                          <FormLabel className="text-[14px] font-medium">Votre projet en quelques phrases <span className="text-accent">*</span></FormLabel>
+                          <FormLabel className="text-[14px] font-medium">Votre projet en quelques phrases <span className="text-accent-ink">*</span></FormLabel>
                           <FormControl>
-                            <textarea {...field} rows={5} className="w-full p-3 bg-background border border-input text-[15.5px] leading-relaxed resize-y focus:outline-none focus:border-accent transition-colors aria-[invalid=true]:border-destructive" aria-invalid={!!fieldState.error} data-testid="input-description"
+                            <textarea {...field} rows={5} className="w-full p-3 bg-background border border-input text-[15.5px] leading-relaxed resize-y focus:outline-none focus:border-accent-ink transition-colors aria-[invalid=true]:border-destructive" aria-invalid={!!fieldState.error} data-testid="input-description"
                               placeholder="Par exemple : remplacer une terrasse d’environ 4 x 5 m, accès par la porte-patio, cour exposée plein sud." />
                           </FormControl>
                           <div className="flex justify-between gap-3">
                             <FormMessage className="text-[13px]" />
-                            <span className={`caption ml-auto shrink-0 ${description.trim().length < 20 ? 'text-muted-foreground' : 'text-[hsl(var(--olive))]'}`}>{description.trim().length} / 20 min.</span>
+                            <span className={`caption ml-auto shrink-0 ${description.trim().length < 20 ? 'text-muted-foreground' : 'text-accent-ink'}`}>{description.trim().length} / 20 min.</span>
                           </div>
                         </FormItem>
                       )} />
@@ -366,7 +366,7 @@ export default function QuotePage() {
                                 const on = field.value === m;
                                 return (
                                   <button key={m} type="button" role="radio" aria-checked={on} onClick={() => field.onChange(on ? '' : m)}
-                                    className={`min-h-11 px-4 text-[14.5px] border transition-colors ${on ? 'bg-primary text-primary-foreground border-accent' : 'border-input hover:border-foreground'}`}
+                                    className={`min-h-11 px-4 text-[14.5px] border transition-colors ${on ? 'bg-primary text-primary-foreground border-accent-ink' : 'border-input hover:border-foreground'}`}
                                     data-testid={`choice-material-${m.replace(/[^a-z0-9]+/gi, '-').toLowerCase()}`}>{m}</button>
                                 );
                               })}
@@ -404,7 +404,7 @@ export default function QuotePage() {
                             onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
                             onDragLeave={() => setDragging(false)}
                             onDrop={(e) => { e.preventDefault(); setDragging(false); if (e.dataTransfer.files?.length) up.addFiles(e.dataTransfer.files); }}
-                            className={`border border-dashed transition-colors ${dragging ? 'border-accent bg-accent/5' : 'border-input/80'} ${up.uploads.length >= MAX_FILES ? 'opacity-50' : ''}`}>
+                            className={`border border-dashed transition-colors ${dragging ? 'border-accent-ink bg-accent/10' : 'border-input/80'} ${up.uploads.length >= MAX_FILES ? 'opacity-50' : ''}`}>
                             <button type="button" disabled={up.uploads.length >= MAX_FILES} onClick={() => fileInput.current?.click()} aria-describedby="files-help"
                               className="w-full flex items-center gap-4 p-4 text-left disabled:cursor-not-allowed" data-testid="button-add-files">
                               <span className="flex-1">
@@ -431,7 +431,7 @@ export default function QuotePage() {
                                     ) : (
                                       <div className="mt-1.5 flex items-center gap-3">
                                         <div className="h-[3px] flex-1 bg-border overflow-hidden" role="progressbar" aria-valuenow={u.progress} aria-valuemin={0} aria-valuemax={100} aria-label={`Téléversement de ${u.name}`}>
-                                          <div className={`h-full origin-left transition-transform duration-200 ${u.status === 'done' ? 'bg-[hsl(var(--olive))]' : 'bg-accent'}`} style={{ transform: `scaleX(${u.progress / 100})` }} />
+                                          <div className="h-full origin-left transition-transform duration-200 bg-primary" style={{ transform: `scaleX(${u.progress / 100})` }} />
                                         </div>
                                         <span className="caption text-muted-foreground w-20 text-right">{u.status === 'compressing' ? 'Optimisation' : u.status === 'uploading' ? `${u.progress} %` : 'Téléversé'}</span>
                                       </div>
@@ -457,7 +457,7 @@ export default function QuotePage() {
                         ] as const).map(([n, label, ac, type]) => (
                           <FormField key={n} control={form.control} name={n} render={({ field, fieldState }) => (
                             <FormItem className="space-y-2">
-                              <FormLabel className="text-[14px] font-medium">{label} <span className="text-accent">*</span></FormLabel>
+                              <FormLabel className="text-[14px] font-medium">{label} <span className="text-accent-ink">*</span></FormLabel>
                               <FormControl>
                                 <input {...field} type={type} autoComplete={ac} className={`${selectCls} aria-[invalid=true]:border-destructive`} aria-invalid={!!fieldState.error} data-testid={`input-${n}`} />
                               </FormControl>
@@ -483,7 +483,7 @@ export default function QuotePage() {
                         <FormItem className="space-y-2 pt-1">
                           <label className="flex items-start gap-3 cursor-pointer">
                             <input type="checkbox" checked={field.value} onChange={(e) => field.onChange(e.target.checked)} onBlur={field.onBlur} aria-invalid={!!fieldState.error}
-                              className="mt-0.5 h-5 w-5 shrink-0 accent-[hsl(var(--gold-ink))]" data-testid="checkbox-consent" />
+                              className="mt-0.5 h-5 w-5 shrink-0 accent-[hsl(var(--charcoal))]" data-testid="checkbox-consent" />
                             <span className="text-[14.5px] leading-relaxed">
                               J’accepte qu’Imagine Entrepreneurs me contacte au sujet de cette demande et conserve les renseignements fournis à cette fin.{' '}
                               <button type="button" className="underline underline-offset-4" onClick={(e) => { e.preventDefault(); setPrivacy(true); }} data-testid="button-open-privacy">Politique de confidentialité</button>
@@ -515,12 +515,12 @@ export default function QuotePage() {
                         </button>
                       ) : <span className="caption text-muted-foreground">Environ 2 minutes</span>}
                       {step < 2 ? (
-                        <button type="submit" className="group inline-flex items-center gap-3 h-12 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px]" data-testid="button-next">
+                        <button type="submit" className="group inline-flex items-center gap-3 h-12 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors font-medium text-[15px]" data-testid="button-next">
                           Suivant <ArrowRight className="h-4 w-4 arrow-move" />
                         </button>
                       ) : (
                         <button type="submit" disabled={createQuote.isPending}
-                          className="group inline-flex items-center gap-3 h-12 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px] disabled:opacity-60 disabled:cursor-not-allowed"
+                          className="group inline-flex items-center gap-3 h-12 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors font-medium text-[15px] disabled:opacity-60 disabled:cursor-not-allowed"
                           data-testid="button-submit-quote">
                           {createQuote.isPending ? (<><span>Envoi en cours</span><Loader2 className="h-4 w-4 animate-spin" /></>) : (<><span>Envoyer ma demande</span><ArrowUpRight className="h-4 w-4 arrow-move" /></>)}
                         </button>
