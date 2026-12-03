@@ -3,8 +3,8 @@ import { Link } from 'wouter';
 import { ArrowUpRight, MapPinned, Phone } from 'lucide-react';
 import { areas } from '@/content/site';
 import { business } from '@/content/business';
+import { MinimalTerritoryMap } from './minimal-territory-map';
 
-const embedUrl = 'https://www.openstreetmap.org/export/embed.html?bbox=-73.75%2C45.34%2C-73.20%2C45.69&layer=mapnik';
 const mapUrl = 'https://www.openstreetmap.org/#map=10/45.52/-73.49';
 
 type Area = (typeof areas)[number];
@@ -20,22 +20,20 @@ export function ServiceAreaMap() {
   return (
     <figure className="border border-border bg-card">
       <div className="bg-secondary">
-        <iframe
+        <div
           id="territory-map"
-          src={embedUrl}
-          title="Carte de Montréal et de la Rive-Sud"
+          role="region"
+          aria-label="Carte de Montréal et de la Rive-Sud"
           aria-describedby="territory-map-caption"
-          width="1200"
-          height="460"
-          loading="lazy"
-          referrerPolicy="no-referrer"
-          tabIndex={active ? 0 : -1}
-          className={`block h-[300px] sm:h-[400px] lg:h-[460px] w-full border-0 ${active ? '' : 'pointer-events-none'}`}
-        />
+          className="h-[300px] sm:h-[400px] lg:h-[460px] w-full"
+        >
+          <MinimalTerritoryMap active={active} />
+        </div>
       </div>
       <figcaption id="territory-map-caption" className="flex flex-col md:flex-row md:items-center justify-between gap-x-6 gap-y-3 border-t border-border px-4 py-3">
         <p className="caption text-muted-foreground max-w-[60ch]">
-          Fond cartographique OpenStreetMap. {active ? 'Carte interactive : désactivez-la pour reprendre le défilement.' : 'Activez la carte pour la déplacer ou zoomer.'}
+          Fond de carte : <a className="underline underline-offset-2" href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, <a className="underline underline-offset-2" href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a> et <a className="underline underline-offset-2" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a>.
+          <span className="block mt-1">{active ? 'Carte interactive : désactivez-la pour reprendre le défilement.' : 'Activez la carte pour la déplacer ou zoomer.'}</span>
         </p>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[14px]">
           <button

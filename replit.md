@@ -53,6 +53,7 @@ Outdoor structures (patios, terraces, balconies, fences, pergolas, privacy scree
 - Use exactly `#1B1B1B` for the navbar, materials, testimonials, main CTA and footer backgrounds, and the neutral base of the quote-page photo overlay.
 - The user chose the gold used for “votre projet” as the site accent: `hsl(30 58% 66%)` (nearest hex `#DBA876`). Use charcoal text on gold buttons and light surfaces; reserve gold text for dark backgrounds. Darkened gold/bronze text looked like the rejected old accent, so do not reintroduce brown variants for contrast. Keep hover fills in the lighter gold family.
 - Use a real map, not an illustrative territory sketch. Use the actual Houzz award badges from the supplied business profile, not invented badge designs.
+- The map should be clean and simple: retain city names, major roads and water, but omit businesses, buildings, local streets and secondary labels. Keep the service-city list above it and scrolling unobstructed until the visitor activates the map.
 - Keep scrolling lightweight: the user reported severe sluggishness. Avoid fixed SVG noise, blurred sticky headers, scroll-gated content reveals and stacks of hidden full-size photos.
 - Revalidate professional credentials and current statistics before production; do not imply that 32 Houzz projects equal all completed projects.
 
