@@ -170,7 +170,7 @@ function Materials() {
             <p className="text-[16px] leading-relaxed opacity-85 max-w-[48ch]" aria-live="polite">{mat.text}</p>
             <div className="caption opacity-60 sm:text-right">
               <span className="block">Ton : {mat.tone}</span>
-              <span className="block mt-1">{mat.imageLabel}</span>
+              {m > 1 && <span className="block mt-1">{mat.imageLabel}</span>}
             </div>
           </div>
         </div>
