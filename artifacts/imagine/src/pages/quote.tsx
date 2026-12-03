@@ -13,6 +13,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { SiteLayout } from '@/components/site/layout';
 import { ResponsiveImage } from '@/components/site/responsive-image';
 import { PrivacyDialog } from '@/components/site/privacy-dialog';
+import { QuoteFollowupSections } from '@/components/site/quote-followup-sections';
 import { useSeo } from '@/lib/seo';
 import { business, img, projectTypes, materialOptions, budgetOptions, timelineOptions, professionalLogos } from '@/content/site';
 import { useQuoteUploads, apiMessage, fmtSize, MAX_FILES } from '@/hooks/use-quote-uploads';
@@ -534,6 +535,7 @@ export default function QuotePage() {
           </div>
         </div>
       </section>
+      <QuoteFollowupSections />
       <PrivacyDialog open={privacy} onOpenChange={setPrivacy} />
     </SiteLayout>
   );
