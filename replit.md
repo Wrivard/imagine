@@ -45,12 +45,12 @@ Outdoor structures (patios, terraces, balconies, fences, pergolas, privacy scree
 ## User preferences
 
 - Use the new-site brief as the functional requirements source; the accompanying “effet wow” document supplies visual guidance, not a request to preserve or modify the old site.
-- Use the supplied official logo. The user authorized reuse of Imagine Entrepreneurs' project photos from the supplied Houzz profile; retain accurate project titles, locations and source links. Do not republish individual reviews without authorization. Describe material textures accurately without editorial disclaimers or attributing them to completed projects.
+- Use the latest supplied white-and-gold logo. The user authorized reuse of Imagine Entrepreneurs' project photos from the supplied Houzz profile; retain accurate project titles, locations and source links. Do not republish individual reviews without authorization. Describe material textures accurately without editorial disclaimers or attributing them to completed projects.
 - Do not fabricate testimonials, credentials, email addresses, photos of staff, or completed-project totals.
 - Business phone is provisionally 514 617-4787 as specified in the brief; Houzz lists a different number. Keep it centralized for confirmation.
 - The user wants a small visual in every content section and dislikes the monospaced tag font. Favor warm neutrals over green for this site.
 - The accent color must be visibly present across the site and establish clear visual hierarchy, not be limited to small labels.
-- Use exactly `#1B1B1B` for the materials, testimonials, main CTA and footer backgrounds, and the neutral base of the quote-page photo overlay.
+- Use exactly `#1B1B1B` for the navbar, materials, testimonials, main CTA and footer backgrounds, and the neutral base of the quote-page photo overlay.
 - The user chose the gold used for “votre projet” as the site accent: `hsl(30 58% 66%)` (nearest hex `#DBA876`). Use dark text on gold buttons and a deeper gold-family shade for readable text on light surfaces.
 - Use a real map, not an illustrative territory sketch. Use the actual Houzz award badges from the supplied business profile, not invented badge designs.
 - Keep scrolling lightweight: the user reported severe sluggishness. Avoid fixed SVG noise, blurred sticky headers, scroll-gated content reveals and stacks of hidden full-size photos.

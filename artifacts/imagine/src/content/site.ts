@@ -30,7 +30,7 @@ export const img = {
   garapa: d('mat-garapa.jpg'),
   composite: d('mat-composite.jpg'),
 };
-export const logo = `${import.meta.env.BASE_URL}images/logo-tight.webp`;
+export const logo = `${import.meta.env.BASE_URL}images/logo-white-gold.webp`;
 export const professionalLogos = {
   rbq: `${import.meta.env.BASE_URL}images/credentials/rbq.webp`,
   acq: `${import.meta.env.BASE_URL}images/credentials/acq.webp`,

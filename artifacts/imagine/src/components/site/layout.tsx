@@ -41,10 +41,10 @@ function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 bg-background border-b border-border/70">
+    <header className="on-dark on-neutral-dark sticky top-0 z-50 border-b border-white/10">
       <div className="wrap flex h-[72px] items-center justify-between gap-6">
         <Link href="/" className="flex items-center shrink-0" aria-label="Accueil" data-testid="link-home-logo">
-          <img src={logo} alt="" className="logo-light h-[58px] w-auto" width={107} height={58} />
+          <img src={logo} alt="" className="h-[58px] w-auto" width={640} height={343} />
         </Link>
         <nav aria-label="Navigation principale" className="hidden xl:flex items-center gap-5 xl:gap-7">
           <Link href="/" className={`link-u text-[14px] ${location === '/' ? '' : 'text-muted-foreground'}`} data-testid="link-nav-accueil">Accueil</Link>
@@ -68,9 +68,9 @@ function Header() {
       </div>
 
       {open && (
-        <div className="on-dark fixed inset-0 z-[70] bg-[hsl(var(--spruce))] text-[hsl(42_22%_92%)] flex flex-col lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
+        <div className="on-dark on-neutral-dark fixed inset-0 z-[70] text-[hsl(42_22%_92%)] flex flex-col xl:hidden" role="dialog" aria-modal="true" aria-label="Menu">
           <div className="wrap flex h-[72px] items-center justify-between">
-            <img src={logo} alt="Imagine Entrepreneurs" className="logo-dark h-11 w-auto" />
+            <img src={logo} alt="Imagine Entrepreneurs" className="h-[58px] w-auto" width={640} height={343} />
             <button className="h-11 w-11 -mr-2 flex items-center justify-center" onClick={() => setOpen(false)} aria-label="Fermer le menu" autoFocus data-testid="button-menu-close"><X className="h-5 w-5" /></button>
           </div>
           <nav className="wrap flex-1 flex flex-col justify-center gap-1" aria-label="Navigation mobile">
@@ -100,7 +100,7 @@ function Footer() {
       <div className="wrap pt-24 pb-10">
         <div className="grid grid-cols-12 gap-y-14 gap-x-6">
           <div className="col-span-12 md:col-span-5">
-            <img src={logo} alt="Imagine Entrepreneurs" className="logo-dark h-20 w-auto" loading="lazy" />
+            <img src={logo} alt="Imagine Entrepreneurs" className="h-20 w-auto" width={640} height={343} loading="lazy" />
             <p className="mt-8 max-w-sm text-[15px] leading-relaxed opacity-75">
               {business.legalName}, aussi connue sous le nom {business.tradeName}. Construction extérieure et rénovation résidentielle depuis {business.founded}.
             </p>
