@@ -120,7 +120,6 @@ function Footer() {
             <ul className="space-y-3 text-[15px]">
               <li><a href={business.phoneHref} className="link-u" data-testid="link-footer-phone">{business.phoneDisplay}</a></li>
               <li><a href={business.houzzUrl} target="_blank" rel="noopener noreferrer" className="link-u" data-testid="link-footer-houzz">Profil Houzz</a></li>
-              <li className="opacity-55 text-[13px]">Courriel : à confirmer</li>
             </ul>
           </div>
           <div className="col-span-12 md:col-span-3">

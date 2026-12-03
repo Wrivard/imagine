@@ -32,6 +32,7 @@ French-Canadian demonstration website for Imagine Entrepreneurs Inc.: a company 
 ## Architecture decisions
 
 - This is a demonstration, not a replacement for the current company website. Do not connect imaginepatio.com or change its DNS/redirects without approval and a separate migration/SEO plan.
+- The site is only for showing the entrepreneur what a website could look like, not for public launch. The user wants no visible demonstration notices or editorial disclaimers anywhere; retain functional form feedback and privacy information without draft caveats.
 - Exactly two public pages, `/` and `/soumission`, entirely in natural Québec French. Privacy information belongs in a dialog, not a third page. No accounts, dashboards, blog, or commerce.
 - The user explicitly prohibits authentication for visitors. Inquiry attachments instead use random single-use bearer capabilities, short-lived direct-to-private-storage PUT URLs, transactionally claimed tokens, and no public document retrieval endpoint.
 - Temporary PUT objects are reprocessed to new private object keys on submission to prevent later overwrites through an unexpired PUT URL. Source uploads remain available during their token lifetime so a failed transaction can be retried.
@@ -44,7 +45,7 @@ Outdoor structures (patios, terraces, balconies, fences, pergolas, privacy scree
 ## User preferences
 
 - Use the new-site brief as the functional requirements source; the accompanying “effet wow” document supplies visual guidance, not a request to preserve or modify the old site.
-- Use the supplied official logo. The user authorized reuse of Imagine Entrepreneurs' project photos from the supplied Houzz profile; retain accurate project titles, locations and source links. Do not republish individual reviews without authorization. Remaining illustrative material textures must be clearly identified.
+- Use the supplied official logo. The user authorized reuse of Imagine Entrepreneurs' project photos from the supplied Houzz profile; retain accurate project titles, locations and source links. Do not republish individual reviews without authorization. Describe material textures accurately without editorial disclaimers or attributing them to completed projects.
 - Do not fabricate testimonials, credentials, email addresses, photos of staff, or completed-project totals.
 - Business phone is provisionally 514 617-4787 as specified in the brief; Houzz lists a different number. Keep it centralized for confirmation.
 - The user wants a small visual in every content section and dislikes the monospaced tag font. Favor warm neutrals over green for this site.

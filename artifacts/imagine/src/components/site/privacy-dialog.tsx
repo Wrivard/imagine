@@ -9,7 +9,7 @@ export function PrivacyDialog({ open, onOpenChange }: { open: boolean; onOpenCha
           <p className="label text-accent">Confidentialité</p>
           <DialogTitle className="display text-[34px] mt-2">Vos renseignements</DialogTitle>
           <DialogDescription className="text-[15px] text-muted-foreground">
-            Version de démonstration, à valider avec {business.legalName} avant la mise en ligne.
+            Comment les renseignements fournis dans le formulaire sont utilisés et protégés.
           </DialogDescription>
         </DialogHeader>
         <div className="space-y-4 text-[15px] leading-relaxed mt-2">
@@ -17,7 +17,6 @@ export function PrivacyDialog({ open, onOpenChange }: { open: boolean; onOpenCha
           <p>Les fichiers téléversés sont conservés dans un espace de stockage privé. Ils ne sont pas accessibles publiquement et ne sont associés qu’à votre demande.</p>
           <p>La carte est fournie par OpenStreetMap. Son affichage entraîne une connexion de votre navigateur à ce service externe pour charger le fond cartographique. Les liens vers Houzz ouvrent également une plateforme externe.</p>
           <p>Vos renseignements ne sont ni vendus ni partagés à des fins publicitaires. Vous pouvez demander l’accès, la rectification ou la suppression de vos renseignements en communiquant avec l’entreprise au <a className="underline" href={business.phoneHref}>{business.phoneDisplay}</a>.</p>
-          <p className="text-muted-foreground text-[13px]">Conformément à la Loi 25 (Québec), une personne responsable de la protection des renseignements personnels sera désignée dans la version finale.</p>
         </div>
       </DialogContent>
     </Dialog>

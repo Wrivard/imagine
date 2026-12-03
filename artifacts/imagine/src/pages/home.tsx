@@ -2,14 +2,14 @@ import { useMemo, useState } from 'react';
 import { Link } from 'wouter';
 import { ArrowUpRight, ArrowRight, Plus, Minus, CalendarDays, Star, MessageSquareText, Award, MessagesSquare, PencilRuler, FileText, Hammer, ClipboardCheck } from 'lucide-react';
 import { ResponsiveImage } from '@/components/site/responsive-image';
-import { RatingBar, GrowthRings } from '@/components/site/section-visuals';
+import { RatingBar } from '@/components/site/section-visuals';
 import { ServiceAreas } from '@/components/site/service-area-map';
 import { houzzAwards } from '@/content/houzz-awards';
 import { SiteLayout, NavHashLink } from '@/components/site/layout';
 import { Lightbox } from '@/components/site/lightbox';
 import { useSeo } from '@/lib/seo';
 import {
-  business, stats, statsNote, img, expertises, materials, projects, projectFilters,
+  business, stats, img, expertises, materials, projects, projectFilters,
   timeline, processSteps, professionalLogos,
 } from '@/content/site';
 
@@ -91,7 +91,6 @@ function Stats() {
             );
           })}
         </dl>
-        <div className="mt-4 flex items-start gap-5"><GrowthRings className="hidden sm:block h-12 w-12 shrink-0" /><p className="caption text-muted-foreground max-w-2xl">{statsNote}</p></div>
       </div>
     </section>
   );
@@ -305,8 +304,7 @@ function Portfolio() {
             </li>
           ))}
         </ul>
-        <div className="mt-16 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-border pt-6">
-          <p className="caption text-muted-foreground max-w-xl">Photographies de réalisations publiées sur le profil Houzz d’Imagine Entrepreneurs. Les titres et lieux reprennent les renseignements des projets.</p>
+        <div className="mt-16 flex justify-end border-t border-border pt-6">
           <a href={business.houzzUrl} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-2 text-[15px] link-u" data-testid="link-houzz-portfolio">
             Voir les 32 projets publiés sur Houzz <ArrowUpRight className="h-4 w-4 arrow-move" />
           </a>
@@ -400,7 +398,7 @@ function Reviews() {
           </div>
           <div className="mt-6"><RatingBar value={4.9} /></div>
           <p className="mt-10 text-[17px] leading-relaxed max-w-[52ch] text-foreground/85">
-            Nous préférons vous laisser lire nos clients dans leurs propres mots, là où ils les ont publiés. Les témoignages seront reproduits ici une fois leur republication autorisée.
+            Découvrez les expériences de nos clients et leurs impressions sur les projets réalisés par notre équipe.
           </p>
           <a href={business.houzzReviewsUrl} target="_blank" rel="noopener noreferrer" className="group mt-8 inline-flex items-center gap-3 h-12 px-6 border border-foreground hover:bg-foreground hover:text-background transition-colors text-[15px]" data-testid="link-houzz-reviews">
             Lire les avis sur Houzz <ArrowUpRight className="h-4 w-4 arrow-move" />

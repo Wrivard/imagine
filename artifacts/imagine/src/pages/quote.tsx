@@ -251,7 +251,7 @@ export default function QuotePage() {
               <div ref={resultRef} tabIndex={-1} className="outline-none p-6 sm:p-10" role="status" aria-live="polite" data-testid="status-quote-success">
                 <span className="inline-flex h-12 w-12 items-center justify-center bg-primary text-primary-foreground"><Check className="h-5 w-5" /></span>
                 <h2 className="display mt-7 text-[clamp(32px,4vw,52px)]">Demande enregistrée.</h2>
-                <p className="mt-5 text-[16.5px] leading-relaxed">{receipt.message}</p>
+                <p className="mt-5 text-[16.5px] leading-relaxed">Votre demande a été enregistrée de façon sécurisée.</p>
                 <dl className="mt-8 border-y border-border py-5 grid grid-cols-2 gap-6">
                   <div>
                     <dt className="caption text-muted-foreground">Numéro de référence</dt>
@@ -262,12 +262,6 @@ export default function QuotePage() {
                     <dd className="mt-2 text-[22px] tracking-tight font-medium">{up.tokens.length}</dd>
                   </div>
                 </dl>
-                {!receipt.emailSent && (
-                  <div className="mt-7 flex gap-3 bg-secondary/70 p-5 text-[14.5px] leading-relaxed" data-testid="notice-demo-email">
-                    <AlertCircle className="h-5 w-5 shrink-0 text-accent mt-0.5" />
-                    <p>Site de démonstration : votre demande est conservée de façon sécurisée, mais aucune notification par courriel n’a été envoyée à l’entreprise. Pour un projet urgent, appelez le <a href={business.phoneHref} className="underline">{business.phoneDisplay}</a>.</p>
-                  </div>
-                )}
                 <Link href="/" className="group mt-8 inline-flex items-center gap-2 h-12 px-6 bg-primary text-primary-foreground hover:bg-accent transition-colors" data-testid="link-success-home">Retour à l’accueil <ArrowUpRight className="h-4 w-4 arrow-move" /></Link>
               </div>
             ) : (
@@ -498,9 +492,6 @@ export default function QuotePage() {
                           <FormMessage className="text-[13px] pl-8" />
                         </FormItem>
                       )} />
-                      <p className="flex gap-2 border-l-2 border-accent pl-3 text-[13px] text-muted-foreground" data-testid="notice-demo">
-                        Version de démonstration. Les demandes sont enregistrées, mais l’entreprise n’en reçoit pas encore de notification par courriel.
-                      </p>
                     </div>
 
                     {submitError && step === 2 && (

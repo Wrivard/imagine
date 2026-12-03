@@ -9,8 +9,6 @@ export const stats = [
   { value: '68', label: 'Avis publiés sur Houzz', sub: 'Lire les avis', houzz: true },
   { value: '9', label: 'Distinctions Best of Houzz', sub: 'Profil public', houzz: true },
 ];
-export const statsNote =
-  'Indicateurs publiés sur le profil Houzz de l’entreprise, à revalider avant la mise en ligne. Les 32 projets présentés sur Houzz ne représentent pas l’ensemble des travaux réalisés.';
 
 const d = (f: string) => `${import.meta.env.BASE_URL}images/demo/${f.replace(/\.jpg$/, '.webp')}`;
 const projectPhoto = (f: string) => `${import.meta.env.BASE_URL}images/projects/${f}.webp`;
@@ -113,8 +111,8 @@ export const expertises: { key: string; index: string; title: string; lead: stri
 export const materials = [
   { n: '01', name: 'Cèdre rouge de l’Ouest', short: 'Cèdre rouge', text: 'Un bois chaleureux et léger, souvent choisi pour les terrasses, les pergolas et les clôtures. Il prend une teinte argentée s’il n’est pas traité.', tone: 'Teintes rosées à brun miel', image: img.cedre, imageLabel: 'Balcon en cèdre rouge — projet à Montréal' },
   { n: '02', name: 'Ipé', short: 'Ipé', text: 'Un bois franc tropical très dense, utilisé pour les planchers de terrasse. Son grain serré et sa teinte foncée donnent un fini sobre.', tone: 'Brun profond', image: img.ipe, imageLabel: 'Patio contemporain en ipé — projet à Montréal' },
-  { n: '03', name: 'Garapa', short: 'Garapa', text: 'Un bois franc tropical aux tons dorés, plus clair que l’ipé. Une option lumineuse pour les terrasses contemporaines.', tone: 'Doré, miel clair', image: img.garapa, imageLabel: 'Texture illustrative — pas une photo de réalisation' },
-  { n: '04', name: 'Composite', short: 'Composite', text: 'Une alternative pour ceux qui recherchent une autre apparence et un entretien différent du bois naturel.', tone: 'Selon la gamme choisie', image: img.composite, imageLabel: 'Texture illustrative — pas une photo de réalisation' },
+  { n: '03', name: 'Garapa', short: 'Garapa', text: 'Un bois franc tropical aux tons dorés, plus clair que l’ipé. Une option lumineuse pour les terrasses contemporaines.', tone: 'Doré, miel clair', image: img.garapa, imageLabel: 'Texture de garapa' },
+  { n: '04', name: 'Composite', short: 'Composite', text: 'Une alternative pour ceux qui recherchent une autre apparence et un entretien différent du bois naturel.', tone: 'Selon la gamme choisie', image: img.composite, imageLabel: 'Fini composite' },
 ];
 
 export type ProjectCat = 'exterieur' | 'renovation' | 'agrandissement';
