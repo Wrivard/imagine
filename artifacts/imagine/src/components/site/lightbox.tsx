@@ -19,7 +19,7 @@ export function Lightbox({ items, index, onIndex, onClose }: { items: LightboxIt
 
   return (
     <Dialog open={open} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="max-w-none w-screen h-[100dvh] p-0 border-0 rounded-none bg-[hsl(var(--spruce))] text-[hsl(42_22%_92%)] flex flex-col [&>button.absolute]:hidden" data-testid="dialog-lightbox">
+      <DialogContent className="[--ring:var(--wood)] max-w-none w-screen h-[100dvh] p-0 border-0 rounded-none bg-[hsl(var(--spruce))] text-[hsl(42_22%_92%)] flex flex-col [&>button.absolute]:hidden" data-testid="dialog-lightbox">
         {item && (
           <>
             <div className="flex items-center justify-between px-5 sm:px-8 h-16 shrink-0">

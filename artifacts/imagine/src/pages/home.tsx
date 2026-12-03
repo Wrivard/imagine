@@ -35,7 +35,7 @@ function Hero() {
               Patios, terrasses, structures extérieures et rénovations résidentielles. Des espaces conçus autour de votre façon de vivre.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col gap-3 sm:items-center lg:items-start">
-              <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 h-13 py-4 px-6 bg-primary text-primary-foreground hover:bg-accent transition-colors font-medium text-[15px]" data-testid="link-hero-quote">
+              <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 h-13 py-4 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px]" data-testid="link-hero-quote">
                 Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
               </Link>
               <NavHashLink href="/#realisations" className="group inline-flex items-center gap-2 py-3 text-[15px] link-u w-fit" testId="link-hero-realisations">
@@ -73,7 +73,7 @@ function Stats() {
   return (
     <section aria-label="Indicateurs" className="pb-24 sm:pb-32">
       <div className="wrap">
-        <dl className="grid grid-cols-2 lg:grid-cols-4 border-t border-foreground/80">
+        <dl className="grid grid-cols-2 lg:grid-cols-4 border-t-2 border-accent">
           {stats.map((s, i) => {
             const inner = (
               <>
@@ -314,7 +314,7 @@ function Portfolio() {
             <p className="text-[clamp(22px,2.4vw,30px)] tracking-[-0.02em] leading-tight">Un projet semblable en tête?</p>
             <p className="mt-2 text-[15px] text-muted-foreground max-w-[52ch]">Décrivez votre propriété et ce que vous imaginez. Nous vous recontactons pour en discuter.</p>
           </div>
-          <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-accent transition-colors font-medium text-[15px]" data-testid="link-portfolio-quote">
+          <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px]" data-testid="link-portfolio-quote">
             Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
           </Link>
         </div>
@@ -364,7 +364,7 @@ function Process() {
         <h2 id="proc-title" className="display text-[clamp(38px,5.4vw,76px)] max-w-[16ch]">
           Du premier échange <span className="text-muted-foreground">au dernier détail.</span>
         </h2>
-        <ol className="mt-16 sm:mt-24 grid grid-cols-1 md:grid-cols-5 border-t border-foreground/80">
+        <ol className="mt-16 sm:mt-24 grid grid-cols-1 md:grid-cols-5 border-t-2 border-accent">
           {processSteps.map((s, i) => (
             <li key={s.n} className={`pt-6 pb-10 md:pr-6 ${i ? 'md:pl-6 md:border-l' : ''} border-b md:border-b-0 border-border`}>
               <div className="flex items-center gap-3">
@@ -384,8 +384,8 @@ function Process() {
 
 function Reviews() {
   return (
-    <section className="pb-24 sm:pb-40" aria-labelledby="rev-title">
-      <div className="wrap grid grid-cols-12 gap-x-6 gap-y-10 border-t border-border pt-16 sm:pt-24">
+    <section className="on-accent py-20 sm:py-32" aria-labelledby="rev-title">
+      <div className="wrap grid grid-cols-12 gap-x-6 gap-y-10">
         <div className="col-span-12 md:col-span-5">
           <p className="label text-muted-foreground">Avis clients</p>
           <h2 id="rev-title" className="display mt-6 text-[clamp(34px,4.2vw,56px)]">La parole à nos clients.</h2>

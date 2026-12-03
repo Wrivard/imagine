@@ -56,7 +56,7 @@ function Header() {
           <a href={business.phoneHref} className="hidden xl:flex items-center gap-2 text-[14px] link-u" data-testid="link-header-phone">{business.phoneDisplay}</a>
           <Link
             href="/soumission"
-            className={`group hidden sm:inline-flex items-center gap-2 px-5 h-11 text-[14px] font-medium transition-colors ${location === '/soumission' ? 'bg-accent text-accent-foreground' : 'bg-primary text-primary-foreground hover:bg-accent'}`}
+            className={`group hidden sm:inline-flex items-center gap-2 px-5 h-11 text-[14px] font-medium transition-colors ${location === '/soumission' ? 'bg-accent text-accent-foreground hover:bg-ember' : 'bg-primary text-primary-foreground hover:bg-ember'}`}
             data-testid="link-header-quote"
           >
             Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
@@ -68,7 +68,7 @@ function Header() {
       </div>
 
       {open && (
-        <div className="fixed inset-0 z-[70] bg-[hsl(var(--spruce))] text-[hsl(42_22%_92%)] flex flex-col lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
+        <div className="on-dark fixed inset-0 z-[70] bg-[hsl(var(--spruce))] text-[hsl(42_22%_92%)] flex flex-col lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
           <div className="wrap flex h-[72px] items-center justify-between">
             <img src={logo} alt="Imagine Entrepreneurs" className="logo-dark h-11 w-auto" />
             <button className="h-11 w-11 -mr-2 flex items-center justify-center" onClick={() => setOpen(false)} aria-label="Fermer le menu" autoFocus data-testid="button-menu-close"><X className="h-5 w-5" /></button>

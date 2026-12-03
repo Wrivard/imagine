@@ -74,7 +74,7 @@ export function ServiceAreas() {
           </p>
         </div>
 
-        <div className="mt-12 sm:mt-16 grid grid-cols-1 md:grid-cols-3 border-t border-foreground/80" data-testid="list-service-areas">
+        <div className="mt-12 sm:mt-16 grid grid-cols-1 md:grid-cols-3 border-t-2 border-accent" data-testid="list-service-areas">
           {areaGroups.map((g, gi) => (
             <div key={g.id} className={`pt-6 pb-8 md:pr-6 ${gi ? 'border-t md:border-t-0 md:pl-6 md:border-l' : ''} border-border`}>
               <div className="flex items-baseline justify-between gap-4">
@@ -103,7 +103,7 @@ export function ServiceAreas() {
             Votre propriété est ailleurs dans la région? Écrivez-nous quand même : nous vous dirons franchement si nous pouvons réaliser votre projet.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:items-center shrink-0">
-            <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-accent transition-colors font-medium text-[15px]" data-testid="link-areas-quote">
+            <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px]" data-testid="link-areas-quote">
               Parler de mon projet <ArrowUpRight className="h-4 w-4 arrow-move" />
             </Link>
             <a href={business.phoneHref} className="inline-flex min-h-11 items-center gap-2 text-[15px] link-u w-fit" data-testid="link-areas-phone">

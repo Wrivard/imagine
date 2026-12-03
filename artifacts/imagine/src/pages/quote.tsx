@@ -52,7 +52,7 @@ const GROUPS = {
   int: [...projectTypes.filter((p) => !p.outdoor && p.id !== 'autre'), autre],
 };
 
-const selectCls = 'w-full h-12 px-3 bg-background border border-input/70 text-[15.5px] focus:outline-none focus:border-foreground transition-colors';
+const selectCls = 'w-full h-12 px-3 bg-background border border-input text-[15.5px] focus:outline-none focus:border-accent transition-colors';
 
 export default function QuotePage() {
   useSeo({
@@ -204,7 +204,7 @@ export default function QuotePage() {
 
         <div className="wrap grid lg:grid-cols-12 gap-10 lg:gap-14 py-12 sm:py-16 lg:py-20 min-h-[calc(100dvh-72px)] items-start">
           {/* Colonne rassurante */}
-          <aside className="lg:col-span-5 lg:sticky lg:top-[96px]">
+          <aside className="[--ring:var(--wood)] lg:col-span-5 lg:sticky lg:top-[96px]">
             <p className="label text-[hsl(var(--wood))]">Un projet, une équipe établie</p>
             <h1 className="display mt-5 text-[clamp(44px,5.6vw,84px)]">
               Parlons de <span className="serif-i text-[hsl(var(--wood))]">votre projet.</span>
@@ -262,7 +262,7 @@ export default function QuotePage() {
                     <dd className="mt-2 text-[22px] tracking-tight font-medium">{up.tokens.length}</dd>
                   </div>
                 </dl>
-                <Link href="/" className="group mt-8 inline-flex items-center gap-2 h-12 px-6 bg-primary text-primary-foreground hover:bg-accent transition-colors" data-testid="link-success-home">Retour à l’accueil <ArrowUpRight className="h-4 w-4 arrow-move" /></Link>
+                <Link href="/" className="group mt-8 inline-flex items-center gap-2 h-12 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors" data-testid="link-success-home">Retour à l’accueil <ArrowUpRight className="h-4 w-4 arrow-move" /></Link>
               </div>
             ) : (
               <Form {...form}>
@@ -279,7 +279,7 @@ export default function QuotePage() {
                             <button type="button" onClick={() => void jump(i)} disabled={!reachable} aria-current={on ? 'step' : undefined}
                               aria-label={`Étape ${i + 1} sur 3 : ${s.label}${done ? ' (complétée)' : ''}`}
                               className="flex flex-col items-center gap-1.5 min-w-11 min-h-11 disabled:cursor-not-allowed group/s" data-testid={`button-step-${i + 1}`}>
-                              <span className={`h-9 w-9 flex items-center justify-center rounded-full border text-[13.5px] font-medium transition-colors ${on ? 'border-accent bg-card text-accent ring-4 ring-accent/15' : done ? 'border-primary bg-primary text-primary-foreground' : 'border-input bg-card text-muted-foreground'}`}>
+                              <span className={`h-9 w-9 flex items-center justify-center rounded-full border text-[13.5px] font-medium transition-colors ${on ? 'border-accent bg-card text-accent ring-4 ring-accent/15' : done ? 'border-foreground bg-foreground text-background' : 'border-input bg-card text-muted-foreground'}`}>
                                 {done ? <Check className="h-4 w-4" /> : i + 1}
                               </span>
                               <span className={`caption ${on ? 'text-foreground' : 'text-muted-foreground'}`}>{s.label}</span>
@@ -303,7 +303,7 @@ export default function QuotePage() {
 
                     {/* Étape 1 */}
                     <div hidden={step !== 0} className="mt-7">
-                      <div role="tablist" aria-label="Catégorie" className="inline-flex border border-input/70 p-1 gap-1">
+                      <div role="tablist" aria-label="Catégorie" className="inline-flex border border-input p-1 gap-1">
                         {([['ext', 'Extérieur'], ['int', 'Intérieur']] as const).map(([k, l]) => {
                           const count = selected.filter((s) => GROUPS[k].some((p) => p.label === s && p.id !== 'autre')).length;
                           return (
@@ -324,7 +324,7 @@ export default function QuotePage() {
                               return (
                                 <button key={p.id} type="button" role="checkbox" aria-checked={on}
                                   onClick={() => { field.onChange(on ? field.value.filter((v) => v !== p.label) : [...field.value, p.label]); }}
-                                  className={`relative flex flex-col items-center justify-center gap-3 min-h-[112px] p-3 text-center border transition-colors ${on ? 'border-accent bg-accent/[0.06] text-foreground' : `bg-card hover:border-foreground ${fieldState.error ? 'border-destructive/60' : 'border-input/60'}`}`}
+                                  className={`relative flex flex-col items-center justify-center gap-3 min-h-[112px] p-3 text-center border transition-colors ${on ? 'border-accent bg-accent/10 text-foreground' : `bg-card hover:border-foreground ${fieldState.error ? 'border-destructive/60' : 'border-input'}`}`}
                                   data-testid={`choice-type-${p.id}`}>
                                   {on && <span className="absolute top-2 right-2 h-5 w-5 flex items-center justify-center bg-accent text-accent-foreground"><Check className="h-3 w-3" /></span>}
                                   <Icon className={`h-6 w-6 ${on ? 'text-accent' : 'text-muted-foreground'}`} strokeWidth={1.5} />
@@ -347,7 +347,7 @@ export default function QuotePage() {
                         <FormItem className="space-y-2">
                           <FormLabel className="text-[14px] font-medium">Votre projet en quelques phrases <span className="text-accent">*</span></FormLabel>
                           <FormControl>
-                            <textarea {...field} rows={5} className="w-full p-3 bg-background border border-input/70 text-[15.5px] leading-relaxed resize-y focus:outline-none focus:border-foreground transition-colors aria-[invalid=true]:border-destructive" aria-invalid={!!fieldState.error} data-testid="input-description"
+                            <textarea {...field} rows={5} className="w-full p-3 bg-background border border-input text-[15.5px] leading-relaxed resize-y focus:outline-none focus:border-accent transition-colors aria-[invalid=true]:border-destructive" aria-invalid={!!fieldState.error} data-testid="input-description"
                               placeholder="Par exemple : remplacer une terrasse d’environ 4 x 5 m, accès par la porte-patio, cour exposée plein sud." />
                           </FormControl>
                           <div className="flex justify-between gap-3">
@@ -366,7 +366,7 @@ export default function QuotePage() {
                                 const on = field.value === m;
                                 return (
                                   <button key={m} type="button" role="radio" aria-checked={on} onClick={() => field.onChange(on ? '' : m)}
-                                    className={`min-h-11 px-4 text-[14.5px] border transition-colors ${on ? 'bg-primary text-primary-foreground border-primary' : 'border-input/70 hover:border-foreground'}`}
+                                    className={`min-h-11 px-4 text-[14.5px] border transition-colors ${on ? 'bg-primary text-primary-foreground border-primary' : 'border-input hover:border-foreground'}`}
                                     data-testid={`choice-material-${m.replace(/[^a-z0-9]+/gi, '-').toLowerCase()}`}>{m}</button>
                                 );
                               })}
@@ -515,12 +515,12 @@ export default function QuotePage() {
                         </button>
                       ) : <span className="caption text-muted-foreground">Environ 2 minutes</span>}
                       {step < 2 ? (
-                        <button type="submit" className="group inline-flex items-center gap-3 h-12 px-6 bg-primary text-primary-foreground hover:bg-accent transition-colors font-medium text-[15px]" data-testid="button-next">
+                        <button type="submit" className="group inline-flex items-center gap-3 h-12 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px]" data-testid="button-next">
                           Suivant <ArrowRight className="h-4 w-4 arrow-move" />
                         </button>
                       ) : (
                         <button type="submit" disabled={createQuote.isPending}
-                          className="group inline-flex items-center gap-3 h-12 px-6 bg-accent text-accent-foreground hover:bg-primary transition-colors font-medium text-[15px] disabled:opacity-60 disabled:cursor-not-allowed"
+                          className="group inline-flex items-center gap-3 h-12 px-6 bg-accent text-accent-foreground hover:bg-ember transition-colors font-medium text-[15px] disabled:opacity-60 disabled:cursor-not-allowed"
                           data-testid="button-submit-quote">
                           {createQuote.isPending ? (<><span>Envoi en cours</span><Loader2 className="h-4 w-4 animate-spin" /></>) : (<><span>Envoyer ma demande</span><ArrowUpRight className="h-4 w-4 arrow-move" /></>)}
                         </button>
