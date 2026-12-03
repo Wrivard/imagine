@@ -102,7 +102,7 @@ function Footer() {
           <div className="col-span-12 md:col-span-5">
             <img src={logo} alt="Imagine Entrepreneurs" className="h-20 w-auto" width={640} height={343} loading="lazy" />
             <p className="mt-8 max-w-sm text-[15px] leading-relaxed opacity-75">
-              {business.legalName}, aussi connue sous le nom {business.tradeName}. Construction extérieure et rénovation résidentielle depuis {business.founded}.
+              {business.legalName}, aussi connue sous le nom {business.tradeName}. Patios et structures extérieures depuis {business.founded}; rénovations résidentielles depuis 2009.
             </p>
           </div>
           <div className="col-span-6 md:col-span-2">

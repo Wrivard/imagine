@@ -24,7 +24,7 @@ function Hero() {
       <div className="wrap">
         <div className="grid grid-cols-12 gap-x-6 gap-y-10 items-end">
           <div className="col-span-12 lg:col-span-8">
-            <p className="label text-muted-foreground">Construction et rénovation — depuis 2004</p>
+            <p className="label text-muted-foreground">Patios depuis 2004</p>
             <h1 id="hero-title" className="display mt-6 text-[clamp(44px,6.2vw,88px)]">
               Patios à <span className="serif-i text-accent-ink underline decoration-primary decoration-[3px] underline-offset-8">Montréal</span>
               <br />
@@ -33,7 +33,7 @@ function Hero() {
           </div>
           <div className="col-span-12 lg:col-span-4 lg:pb-3">
             <p className="text-[17px] sm:text-[18px] leading-relaxed max-w-[38ch]">
-              Des terrasses aux rénovations résidentielles, en passant par les balcons, clôtures et pergolas.
+              Nous réalisons aussi des terrasses, balcons, clôtures, pergolas et rénovations résidentielles.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col gap-3 sm:items-center lg:items-start">
               <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 h-13 py-4 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors font-medium text-[15px]" data-testid="link-hero-quote">
@@ -422,7 +422,7 @@ function FinalCta() {
 export default function HomePage() {
   useSeo({
     title: 'Imagine Entrepreneurs — Patios, terrasses et rénovations | Montréal et Rive-Sud',
-    description: 'Depuis 2004, Imagine Entrepreneurs construit patios, terrasses, balcons, clôtures et pergolas, et réalise des rénovations résidentielles à Montréal et sur la Rive-Sud. Licence RBQ 5586-8962-01.',
+    description: 'Depuis 2004, Imagine Entrepreneurs construit patios, terrasses, balcons, clôtures et pergolas à Montréal et sur la Rive-Sud. L’entreprise réalise aussi des rénovations résidentielles. Licence RBQ 5586-8962-01.',
     path: '/',
   });
   return (

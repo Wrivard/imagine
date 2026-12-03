@@ -4,7 +4,7 @@
 export { business } from './business';
 
 export const stats = [
-  { value: '2004', label: 'Année de fondation', sub: 'Une entreprise établie', houzz: false },
+  { value: '2004', label: 'Année de fondation', sub: 'Entrepreneur général depuis 2009', houzz: false },
   { value: '4,9/5', label: 'Note moyenne sur Houzz', sub: 'Profil public', houzz: true },
   { value: '68', label: 'Avis publiés sur Houzz', sub: 'Lire les avis', houzz: true },
   { value: '9', label: 'Distinctions Best of Houzz', sub: 'Profil public', houzz: true },
@@ -90,35 +90,35 @@ export const expertises: { key: string; index: string; title: string; lead: stri
     key: 'exterieur',
     index: 'A',
     title: 'Aménagement et construction extérieure',
-    lead: 'Notre spécialité d’origine. Des structures pensées comme un prolongement de la maison, et bâties pour nos hivers.',
+    lead: 'Notre spécialité d’origine : des structures qui prolongent la maison et sont pensées pour le climat d’ici.',
     services: [
-      { id: 'patio', title: 'Patios et terrasses', text: 'Terrasses sur un ou plusieurs niveaux, intégrées à la pente du terrain et aux accès de la maison.', image: img.hero, quote: 'patio' },
+      { id: 'patio', title: 'Patios et terrasses', text: 'Terrasses sur un ou plusieurs niveaux, adaptées à la pente du terrain et aux accès de la maison.', image: img.hero, quote: 'patio' },
       { id: 'balcon', title: 'Balcons', text: 'Construction et reconstruction de balcons, garde-corps et escaliers, en façade comme en cour arrière.', image: img.balcon, quote: 'balcon' },
-      { id: 'cloture', title: 'Clôtures', text: 'Clôtures de bois sur mesure qui délimitent le terrain sans l’enfermer : lattes, espacements et hauteurs dessinés pour le lieu.', image: img.cloture, quote: 'cloture' },
-      { id: 'pergola', title: 'Pergolas et écrans d’intimité', text: 'De l’ombre et de l’intimité là où vous passez vos soirées, avec des proportions qui respectent l’architecture.', image: img.pergolaDetail, quote: 'pergola' },
-      { id: 'structure', title: 'Structures de bois personnalisées', text: 'Bancs intégrés, rampes, abris et ouvrages sur mesure lorsque rien de standard ne convient.', image: img.pergolaTerrasse, quote: 'structure' },
+      { id: 'cloture', title: 'Clôtures', text: 'Clôtures de bois sur mesure, avec des lattes, des espacements et une hauteur choisis selon le terrain.', image: img.cloture, quote: 'cloture' },
+      { id: 'pergola', title: 'Pergolas et écrans d’intimité', text: 'Des structures qui ajoutent de l’ombre et de l’intimité à l’espace extérieur, avec des proportions adaptées à la maison.', image: img.pergolaDetail, quote: 'pergola' },
+      { id: 'structure', title: 'Structures de bois personnalisées', text: 'Bancs intégrés, rampes et abris réalisés selon l’espace disponible.', image: img.pergolaTerrasse, quote: 'structure' },
     ],
   },
   {
     key: 'renovation',
     index: 'B',
     title: 'Rénovation résidentielle',
-    lead: 'Entrepreneur général depuis 2009 : nous coordonnons les travaux intérieurs avec la même rigueur que nos ouvrages extérieurs.',
+    lead: 'Des travaux de cuisine, de salle de bain, de sous-sol et d’agrandissement, selon les besoins de la maison.',
     services: [
-      { id: 'cuisine', title: 'Cuisines', text: 'Réaménagement complet ou partiel, de la démolition à la finition, en tenant compte de la vie qui continue autour.', image: img.cuisine, quote: 'cuisine' },
-      { id: 'salle-de-bain', title: 'Salles de bain', text: 'Douches, vanités, céramique et ventilation : des pièces petites où chaque détail se voit.', image: img.sdb, quote: 'salle-de-bain' },
-      { id: 'sous-sol', title: 'Sous-sols', text: 'Transformer un espace sous-utilisé en pièces de vie confortables, saines et bien éclairées.', image: img.sousSol, quote: 'sous-sol' },
-      { id: 'agrandissement', title: 'Agrandissements', text: 'Ajout d’un étage, extension ou véranda : plus d’espace sans déménager.', image: img.agrandissement, quote: 'agrandissement' },
+      { id: 'cuisine', title: 'Cuisines', text: 'Réaménagement complet ou partiel, de la démolition aux finitions, en tenant compte du quotidien de la maison.', image: img.cuisine, quote: 'cuisine' },
+      { id: 'salle-de-bain', title: 'Salles de bain', text: 'Douches, vanités, céramique et ventilation : les éléments à prévoir pour réaménager la pièce.', image: img.sdb, quote: 'salle-de-bain' },
+      { id: 'sous-sol', title: 'Sous-sols', text: 'Aménagement de sous-sols en pièces de vie pour mieux utiliser l’espace disponible.', image: img.sousSol, quote: 'sous-sol' },
+      { id: 'agrandissement', title: 'Agrandissements', text: 'Ajout d’un étage, extension ou véranda pour adapter la maison à l’évolution de vos besoins.', image: img.agrandissement, quote: 'agrandissement' },
       { id: 'renovation-majeure', title: 'Rénovations majeures', text: 'Projets d’envergure et gestion de chantier, en collaboration avec vos professionnels au besoin.', image: img.atelier, quote: 'renovation-majeure' },
     ],
   },
 ];
 
 export const materials = [
-  { n: '01', name: 'Cèdre rouge de l’Ouest', short: 'Cèdre rouge', text: 'Un bois chaleureux et léger, souvent choisi pour les terrasses, les pergolas et les clôtures. Il prend une teinte argentée s’il n’est pas traité.', tone: 'Teintes rosées à brun miel', image: img.cedre, imageLabel: 'Balcon en cèdre rouge — projet à Montréal' },
+  { n: '01', name: 'Cèdre rouge de l’Ouest', short: 'Cèdre rouge', text: 'Un bois chaleureux et léger, souvent choisi pour les terrasses, les pergolas et les clôtures. Non traité, il prend une teinte argentée avec le temps.', tone: 'Teintes rosées à brun miel', image: img.cedre, imageLabel: 'Balcon en cèdre rouge — projet à Montréal' },
   { n: '02', name: 'Ipé', short: 'Ipé', text: 'Un bois franc tropical très dense, utilisé pour les planchers de terrasse. Son grain serré et sa teinte foncée donnent un fini sobre.', tone: 'Brun profond', image: img.ipe, imageLabel: 'Patio contemporain en ipé — projet à Montréal' },
   { n: '03', name: 'Garapa', short: 'Garapa', text: 'Un bois franc tropical aux tons dorés, plus clair que l’ipé. Une option lumineuse pour les terrasses contemporaines.', tone: 'Doré, miel clair', image: img.garapa, imageLabel: 'Texture de garapa' },
-  { n: '04', name: 'Composite', short: 'Composite', text: 'Une alternative pour ceux qui recherchent une autre apparence et un entretien différent du bois naturel.', tone: 'Selon la gamme choisie', image: img.composite, imageLabel: 'Fini composite' },
+  { n: '04', name: 'Composite', short: 'Composite', text: 'Une alternative au bois naturel, avec une apparence et des besoins d’entretien qui varient selon le produit.', tone: 'Selon la gamme choisie', image: img.composite, imageLabel: 'Fini composite' },
 ];
 
 export type ProjectCat = 'exterieur' | 'renovation' | 'agrandissement';
