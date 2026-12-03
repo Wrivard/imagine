@@ -357,7 +357,7 @@
   --ivory: 40 24% 98%;
   --gutter: clamp(20px, 5.5vw, 96px);
 }
-html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+html { scroll-behavior: smooth; scroll-padding-top: 112px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { font-feature-settings: "ss01", "kern"; text-rendering: optimizeLegibility; }
 ::selection { background: hsl(var(--gold)); color: #1b1b1b; }

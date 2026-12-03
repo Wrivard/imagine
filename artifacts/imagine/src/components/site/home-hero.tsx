@@ -68,7 +68,7 @@ export function HomeHero() {
 
   return (
     <section
-      className="relative isolate flex min-h-[calc(100dvh-72px)] items-end overflow-hidden bg-[#1B1B1B] text-white"
+      className="relative isolate flex min-h-[calc(100dvh-96px)] items-end overflow-hidden bg-[#1B1B1B] text-white"
       aria-labelledby="hero-title"
       aria-roledescription="carrousel"
       onMouseEnter={() => setHoverPaused(true)}

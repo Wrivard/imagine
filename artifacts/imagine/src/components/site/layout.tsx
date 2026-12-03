@@ -42,7 +42,7 @@ function Header() {
 
   return (
     <header className="on-dark on-neutral-dark sticky top-0 z-50 border-b border-white/10">
-      <div className="wrap flex h-[72px] items-center justify-between gap-6">
+      <div className="wrap flex h-[96px] items-center justify-between gap-6">
         <Link href="/" className="flex items-center shrink-0" aria-label="Accueil" data-testid="link-home-logo">
           <img src={logo} alt="" className="h-[58px] w-auto" width={640} height={343} />
         </Link>
@@ -69,7 +69,7 @@ function Header() {
 
       {open && (
         <div className="on-dark on-neutral-dark fixed inset-0 z-[70] text-[hsl(42_22%_92%)] flex flex-col xl:hidden" role="dialog" aria-modal="true" aria-label="Menu">
-          <div className="wrap flex h-[72px] items-center justify-between">
+          <div className="wrap flex h-[96px] items-center justify-between">
             <img src={logo} alt="Imagine Entrepreneurs" className="h-[58px] w-auto" width={640} height={343} />
             <button className="h-11 w-11 -mr-2 flex items-center justify-center" onClick={() => setOpen(false)} aria-label="Fermer le menu" autoFocus data-testid="button-menu-close"><X className="h-5 w-5" /></button>
           </div>
