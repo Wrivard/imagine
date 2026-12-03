@@ -188,7 +188,7 @@ function Materials() {
   const [m, setM] = useState(0);
   const mat = materials[m];
   return (
-    <section id="materiaux" className="on-dark py-24 sm:py-40" aria-labelledby="mat-title">
+    <section id="materiaux" className="on-dark on-neutral-dark py-24 sm:py-40" aria-labelledby="mat-title">
       <div className="wrap grid grid-cols-12 gap-x-6 gap-y-12">
         <div className="col-span-12 lg:col-span-5">
           <p className="label opacity-60">Bibliothèque de matériaux</p>
@@ -322,7 +322,7 @@ function Process() {
 
 function Reviews() {
   return (
-    <section className="on-accent py-20 sm:py-32" aria-labelledby="rev-title">
+    <section className="on-dark on-neutral-dark py-20 sm:py-32" aria-labelledby="rev-title">
       <div className="wrap grid grid-cols-12 gap-x-6 gap-y-10">
         <div className="col-span-12 md:col-span-5">
           <p className="label text-muted-foreground">Avis clients</p>
@@ -407,7 +407,7 @@ function FinalCta() {
             Vous envisagez un nouveau patio, un agrandissement ou une rénovation? Parlons des possibilités pour votre propriété.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4 sm:items-center">
-            <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-accent text-accent-foreground hover:bg-[hsl(var(--ivory))] hover:text-[hsl(var(--charcoal))] transition-colors font-medium" data-testid="link-cta-quote">
+            <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 py-4 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium" data-testid="link-cta-quote">
               Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
             </Link>
             <a href={business.phoneHref} className="text-[15px] link-u w-fit" data-testid="link-cta-phone">ou appelez le {business.phoneDisplay}</a>

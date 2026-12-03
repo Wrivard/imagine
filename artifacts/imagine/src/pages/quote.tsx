@@ -198,9 +198,9 @@ export default function QuotePage() {
 
   return (
     <SiteLayout>
-      <section className="relative isolate overflow-hidden bg-[hsl(var(--charcoal))] text-[hsl(38_30%_92%)]">
+      <section className="relative isolate overflow-hidden bg-[#1b1b1b] text-[hsl(38_30%_92%)]">
         <ResponsiveImage src={img.pergolaTerrasse} alt="" className="absolute inset-0 -z-20 h-full w-full object-cover" loading="eager" sizes="100vw" />
-        <div className="absolute inset-0 -z-10 bg-[hsl(24_12%_9%/0.78)] lg:bg-[linear-gradient(90deg,hsl(24_12%_9%/0.9)_0%,hsl(24_12%_9%/0.72)_55%,hsl(24_12%_9%/0.55)_100%)]" aria-hidden="true" />
+        <div className="absolute inset-0 -z-10 bg-[#1b1b1b]/80 lg:bg-[linear-gradient(90deg,rgb(27_27_27/0.92)_0%,rgb(27_27_27/0.78)_55%,rgb(27_27_27/0.68)_100%)]" aria-hidden="true" />
 
         <div className="wrap grid lg:grid-cols-12 gap-10 lg:gap-14 py-12 sm:py-16 lg:py-20 min-h-[calc(100dvh-72px)] items-start">
           {/* Colonne rassurante */}
@@ -217,21 +217,21 @@ export default function QuotePage() {
               Depuis {business.founded} <span aria-hidden="true">·</span> RBQ {business.rbq} <span aria-hidden="true">·</span> 4,9/5 sur Houzz
             </p>
             <ul className="mt-9 hidden lg:grid grid-cols-2 gap-3 max-w-[460px]">
-              <li className="border border-[hsl(38_30%_92%/0.16)] bg-[hsl(24_12%_9%/0.55)] p-4 sm:p-5">
+              <li className="border border-[hsl(38_30%_92%/0.16)] bg-[#1b1b1b]/60 p-4 sm:p-5">
                 <p className="text-[30px] font-medium tracking-tight leading-none">{business.founded}</p>
                 <p className="mt-2 caption text-[hsl(38_30%_92%/0.7)]">Année de fondation</p>
               </li>
-              <li className="border border-[hsl(38_30%_92%/0.16)] bg-[hsl(24_12%_9%/0.55)] p-4 sm:p-5">
+              <li className="border border-[hsl(38_30%_92%/0.16)] bg-[#1b1b1b]/60 p-4 sm:p-5">
                 <img src={professionalLogos.rbq} alt="Régie du bâtiment du Québec" width={568} height={172} className="h-7 w-auto brightness-0 invert opacity-85" loading="lazy" />
                 <p className="mt-3 text-[14px] font-medium">Licence RBQ</p>
                 <p className="caption text-[hsl(38_30%_92%/0.7)] tabular-nums" data-testid="text-rbq">{business.rbq}</p>
               </li>
-              <li className="border border-[hsl(38_30%_92%/0.16)] bg-[hsl(24_12%_9%/0.55)] p-4 sm:p-5">
+              <li className="border border-[hsl(38_30%_92%/0.16)] bg-[#1b1b1b]/60 p-4 sm:p-5">
                 <img src={professionalLogos.acq} alt="Association de la construction du Québec" width={1080} height={219} className="h-7 w-auto brightness-0 invert opacity-85" loading="lazy" />
                 <p className="mt-3 text-[13.5px] leading-snug">Membre de l’Association de la construction du Québec</p>
               </li>
               <li>
-                <a href={business.houzzReviewsUrl} target="_blank" rel="noopener noreferrer" className="group block h-full border border-[hsl(38_30%_92%/0.16)] bg-[hsl(24_12%_9%/0.55)] p-4 sm:p-5 hover:border-[hsl(var(--wood))] transition-colors" data-testid="link-houzz-reviews">
+                <a href={business.houzzReviewsUrl} target="_blank" rel="noopener noreferrer" className="group block h-full border border-[hsl(38_30%_92%/0.16)] bg-[#1b1b1b]/60 p-4 sm:p-5 hover:border-[hsl(var(--wood))] transition-colors" data-testid="link-houzz-reviews">
                   <span className="flex gap-0.5 text-[hsl(var(--wood))]" aria-hidden="true">{[0, 1, 2, 3, 4].map((i) => <Star key={i} className="h-3.5 w-3.5 fill-current" />)}</span>
                   <span className="mt-2 block text-[22px] font-medium tracking-tight">4,9 sur 5</span>
                   <span className="caption text-[hsl(38_30%_92%/0.7)] inline-flex items-center gap-1">68 avis sur Houzz <ArrowUpRight className="h-3 w-3 arrow-move" /></span>
@@ -309,7 +309,7 @@ export default function QuotePage() {
                           return (
                             <button key={k} type="button" role="tab" aria-selected={group === k} onClick={() => setGroup(k)}
                               className={`min-h-10 px-4 text-[14.5px] inline-flex items-center gap-2 transition-colors ${group === k ? 'bg-primary text-primary-foreground' : 'hover:bg-secondary'}`} data-testid={`tab-group-${k}`}>
-                              {l}{count > 0 && <span className={`text-[11.5px] px-1.5 tabular-nums ${group === k ? 'bg-primary-foreground/20' : 'bg-accent text-accent-foreground'}`}>{count}</span>}
+                              {l}{count > 0 && <span className={`text-[11.5px] px-1.5 tabular-nums ${group === k ? 'bg-primary-foreground/10' : 'bg-primary text-primary-foreground'}`}>{count}</span>}
                             </button>
                           );
                         })}
@@ -326,7 +326,7 @@ export default function QuotePage() {
                                   onClick={() => { field.onChange(on ? field.value.filter((v) => v !== p.label) : [...field.value, p.label]); }}
                                   className={`relative flex flex-col items-center justify-center gap-3 min-h-[112px] p-3 text-center border transition-colors ${on ? 'border-accent bg-accent/10 text-foreground' : `bg-card hover:border-foreground ${fieldState.error ? 'border-destructive/60' : 'border-input'}`}`}
                                   data-testid={`choice-type-${p.id}`}>
-                                  {on && <span className="absolute top-2 right-2 h-5 w-5 flex items-center justify-center bg-accent text-accent-foreground"><Check className="h-3 w-3" /></span>}
+                                  {on && <span className="absolute top-2 right-2 h-5 w-5 flex items-center justify-center bg-primary text-primary-foreground"><Check className="h-3 w-3" /></span>}
                                   <Icon className={`h-6 w-6 ${on ? 'text-accent' : 'text-muted-foreground'}`} strokeWidth={1.5} />
                                   <span className="text-[14.5px] font-medium leading-snug">{p.label}</span>
                                 </button>
@@ -366,7 +366,7 @@ export default function QuotePage() {
                                 const on = field.value === m;
                                 return (
                                   <button key={m} type="button" role="radio" aria-checked={on} onClick={() => field.onChange(on ? '' : m)}
-                                    className={`min-h-11 px-4 text-[14.5px] border transition-colors ${on ? 'bg-primary text-primary-foreground border-primary' : 'border-input hover:border-foreground'}`}
+                                    className={`min-h-11 px-4 text-[14.5px] border transition-colors ${on ? 'bg-primary text-primary-foreground border-accent' : 'border-input hover:border-foreground'}`}
                                     data-testid={`choice-material-${m.replace(/[^a-z0-9]+/gi, '-').toLowerCase()}`}>{m}</button>
                                 );
                               })}
@@ -483,7 +483,7 @@ export default function QuotePage() {
                         <FormItem className="space-y-2 pt-1">
                           <label className="flex items-start gap-3 cursor-pointer">
                             <input type="checkbox" checked={field.value} onChange={(e) => field.onChange(e.target.checked)} onBlur={field.onBlur} aria-invalid={!!fieldState.error}
-                              className="mt-0.5 h-5 w-5 shrink-0 accent-[hsl(var(--cedar))]" data-testid="checkbox-consent" />
+                              className="mt-0.5 h-5 w-5 shrink-0 accent-[hsl(var(--gold-ink))]" data-testid="checkbox-consent" />
                             <span className="text-[14.5px] leading-relaxed">
                               J’accepte qu’Imagine Entrepreneurs me contacte au sujet de cette demande et conserve les renseignements fournis à cette fin.{' '}
                               <button type="button" className="underline underline-offset-4" onClick={(e) => { e.preventDefault(); setPrivacy(true); }} data-testid="button-open-privacy">Politique de confidentialité</button>
@@ -520,7 +520,7 @@ export default function QuotePage() {
                         </button>
                       ) : (
                         <button type="submit" disabled={createQuote.isPending}
-                          className="group inline-flex items-center gap-3 h-12 px-6 bg-accent text-accent-foreground hover:bg-ember transition-colors font-medium text-[15px] disabled:opacity-60 disabled:cursor-not-allowed"
+                          className="group inline-flex items-center gap-3 h-12 px-6 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium text-[15px] disabled:opacity-60 disabled:cursor-not-allowed"
                           data-testid="button-submit-quote">
                           {createQuote.isPending ? (<><span>Envoi en cours</span><Loader2 className="h-4 w-4 animate-spin" /></>) : (<><span>Envoyer ma demande</span><ArrowUpRight className="h-4 w-4 arrow-move" /></>)}
                         </button>

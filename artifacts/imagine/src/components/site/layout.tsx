@@ -56,7 +56,7 @@ function Header() {
           <a href={business.phoneHref} className="hidden xl:flex items-center gap-2 text-[14px] link-u" data-testid="link-header-phone">{business.phoneDisplay}</a>
           <Link
             href="/soumission"
-            className={`group hidden sm:inline-flex items-center gap-2 px-5 h-11 text-[14px] font-medium transition-colors ${location === '/soumission' ? 'bg-accent text-accent-foreground hover:bg-ember' : 'bg-primary text-primary-foreground hover:bg-ember'}`}
+            className="group hidden sm:inline-flex items-center gap-2 px-5 h-11 text-[14px] font-medium transition-colors bg-primary text-primary-foreground hover:bg-ember"
             data-testid="link-header-quote"
           >
             Demander une soumission <ArrowUpRight className="h-4 w-4 arrow-move" />
@@ -82,7 +82,7 @@ function Header() {
             ))}
           </nav>
           <div className="wrap pb-10 flex flex-col gap-3">
-            <Link href="/soumission" onClick={() => setOpen(false)} className="flex items-center justify-between h-14 px-5 bg-accent text-accent-foreground font-medium" data-testid="link-mobile-quote">
+            <Link href="/soumission" onClick={() => setOpen(false)} className="flex items-center justify-between h-14 px-5 bg-primary text-primary-foreground hover:bg-ember transition-colors font-medium" data-testid="link-mobile-quote">
               Demander une soumission <ArrowUpRight className="h-5 w-5" />
             </Link>
             <a href={business.phoneHref} className="flex items-center gap-2 h-12 text-[15px] opacity-80" data-testid="link-mobile-phone"><Phone className="h-4 w-4" /> {business.phoneDisplay}</a>

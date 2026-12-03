@@ -88,27 +88,27 @@
   --sidebar: 32 34% 88%;
   --sidebar-foreground: 22 18% 12%;
   --sidebar-border: 30 22% 78%;
-  --sidebar-primary: 17 66% 37%;
-  --sidebar-primary-foreground: 40 45% 97%;
+  --sidebar-primary: var(--gold);
+  --sidebar-primary-foreground: var(--charcoal);
   --sidebar-accent: 32 34% 84%;
   --sidebar-accent-foreground: 22 18% 12%;
-  --sidebar-ring: 17 66% 37%;
+  --sidebar-ring: var(--gold-ink);
   --popover: 40 45% 97%;
   --popover-foreground: 22 18% 12%;
   --popover-border: 30 22% 78%;
-  --primary: 17 66% 37%;
-  --primary-foreground: 40 45% 97%;
+  --primary: var(--gold);
+  --primary-foreground: var(--charcoal);
   --secondary: 32 34% 87%;
   --secondary-foreground: 22 18% 12%;
   --muted: 34 30% 89%;
   --muted-foreground: 24 14% 32%;
-  --accent: 17 66% 37%;
+  --accent: var(--gold-ink);
   --accent-foreground: 40 45% 97%;
   --destructive: 2 64% 38%;
   --destructive-foreground: 40 45% 97%;
   --input: 28 14% 50%;
-  --ring: 17 66% 37%;
-  --chart-1: 17 66% 37%;
+  --ring: var(--gold-ink);
+  --chart-1: var(--gold);
   --chart-2: 30 52% 64%;
   --chart-3: 22 18% 12%;
   --chart-4: 32 34% 70%;
@@ -210,27 +210,27 @@
   --sidebar: 32 34% 88%;
   --sidebar-foreground: 22 18% 12%;
   --sidebar-border: 30 22% 78%;
-  --sidebar-primary: 17 66% 37%;
-  --sidebar-primary-foreground: 40 45% 97%;
+  --sidebar-primary: var(--gold);
+  --sidebar-primary-foreground: var(--charcoal);
   --sidebar-accent: 32 34% 84%;
   --sidebar-accent-foreground: 22 18% 12%;
-  --sidebar-ring: 17 66% 37%;
+  --sidebar-ring: var(--gold-ink);
   --popover: 40 45% 97%;
   --popover-foreground: 22 18% 12%;
   --popover-border: 30 22% 78%;
-  --primary: 17 66% 37%;
-  --primary-foreground: 40 45% 97%;
+  --primary: var(--gold);
+  --primary-foreground: var(--charcoal);
   --secondary: 32 34% 87%;
   --secondary-foreground: 22 18% 12%;
   --muted: 34 30% 89%;
   --muted-foreground: 24 14% 32%;
-  --accent: 17 66% 37%;
+  --accent: var(--gold-ink);
   --accent-foreground: 40 45% 97%;
   --destructive: 2 64% 38%;
   --destructive-foreground: 40 45% 97%;
   --input: 28 14% 50%;
-  --ring: 17 66% 37%;
-  --chart-1: 17 66% 37%;
+  --ring: var(--gold-ink);
+  --chart-1: var(--gold);
   --chart-2: 30 52% 64%;
   --chart-3: 22 18% 12%;
   --chart-4: 32 34% 70%;
@@ -381,41 +381,39 @@
 /* ——— Imagine : système éditorial ——— */
 :root {
   --stone: 32 34% 87%;
-  --spruce: 20 24% 11%;   /* walnut: dark surfaces */
+  --spruce: 0 0% 10.5882352941%; /* #1B1B1B */
   --olive: 30 48% 28%;    /* success / done, AA on card */
-  --cedar: 17 66% 37%;    /* the accent */
-  --ember: 14 68% 27%;    /* accent hover / pressed */
-  --wood: 30 58% 66%;     /* accent on dark surfaces */
-  --charcoal: 20 24% 11%;
+  --gold: 30 58% 66%;     /* #DBA876 — original “votre projet” accent */
+  --gold-ink: 30 58% 29%; /* accessible gold-family text on light surfaces */
+  --ember: 30 58% 59%;    /* gold hover / pressed */
+  --wood: var(--gold);
+  --charcoal: 0 0% 10.5882352941%;
   --ivory: 40 45% 95%;
   --gutter: clamp(20px, 5.5vw, 96px);
 }
 html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { font-feature-settings: "ss01", "kern"; text-rendering: optimizeLegibility; }
-::selection { background: hsl(var(--cedar)); color: hsl(var(--background)); }
+::selection { background: hsl(var(--gold)); color: #1b1b1b; }
 
 .wrap { width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: var(--gutter); }
 .label { font-family: var(--app-font-sans); font-size: 12px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
 .caption { font-family: var(--app-font-sans); font-size: 12.5px; font-weight: 500; letter-spacing: .01em; }
 .display { font-weight: 500; letter-spacing: -0.035em; line-height: .96; }
 .serif-i { font-family: var(--app-font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
-.on-dark { background: hsl(var(--spruce)); color: hsl(38 30% 92%); --ring: var(--wood); }
-.on-neutral-dark { background-color: #1b1b1b; }
-:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
-/* Contextual surfaces: re-scope tokens so every utility (text-accent, border-border, ring…) adapts. */
-.on-accent {
-  --background: var(--cedar);
+.on-dark {
+  --background: var(--charcoal);
   --foreground: 40 45% 97%;
-  --muted-foreground: 36 52% 88%;
-  --accent: 36 70% 86%;
-  --accent-foreground: 17 66% 22%;
-  --border: 30 50% 64%;
-  --ring: 40 45% 97%;
-  background: hsl(var(--background));
+  --muted-foreground: 36 40% 84%;
+  --accent: var(--gold);
+  --accent-foreground: var(--charcoal);
+  --border: 30 12% 35%;
+  --ring: var(--gold);
+  background: hsl(var(--spruce));
   color: hsl(var(--foreground));
 }
-.on-accent ::selection { background: hsl(var(--foreground)); color: hsl(var(--cedar)); }
+.on-neutral-dark { background-color: #1b1b1b; }
+:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
 .logo-dark { filter: invert(1); mix-blend-mode: screen; }
 .logo-light { mix-blend-mode: multiply; }
 
