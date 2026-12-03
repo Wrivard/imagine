@@ -25,25 +25,10 @@ function simplify(style: StyleSpecification): StyleSpecification {
   };
 }
 
-function setInteractive(map: MapInstance, active: boolean) {
-  for (const handler of [map.dragPan, map.scrollZoom, map.boxZoom, map.doubleClickZoom, map.keyboard, map.touchZoomRotate]) {
-    if (active) handler.enable();
-    else handler.disable();
-  }
-  map.touchZoomRotate.disableRotation();
-  map.getCanvas().tabIndex = active ? 0 : -1;
-}
-
-export function MinimalTerritoryMap({ active }: { active: boolean }) {
+export function MinimalTerritoryMap() {
   const host = useRef<HTMLDivElement>(null);
   const map = useRef<MapInstance | null>(null);
-  const activeRef = useRef(active);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
-
-  useEffect(() => {
-    activeRef.current = active;
-    if (map.current) setInteractive(map.current, active);
-  }, [active]);
 
   useEffect(() => {
     const container = host.current;
@@ -71,7 +56,8 @@ export function MinimalTerritoryMap({ active }: { active: boolean }) {
           fitBoundsOptions: { padding: 20, maxZoom: 10.5 },
           minZoom: 7,
           maxZoom: 13,
-          attributionControl: false, // Credits stay visible in the figure caption.
+          attributionControl: false, // Compact credits are overlaid by the parent figure.
+          interactive: false,
           dragRotate: false,
           pitchWithRotate: false,
           touchPitch: false,
@@ -79,15 +65,10 @@ export function MinimalTerritoryMap({ active }: { active: boolean }) {
           renderWorldCopies: false,
           fadeDuration: 0,
           pixelRatio: Math.min(window.devicePixelRatio || 1, 1.5),
-          locale: {
-            'NavigationControl.ZoomIn': 'Agrandir la carte',
-            'NavigationControl.ZoomOut': 'Réduire la carte',
-          },
         });
         map.current = instance;
-        instance.addControl(new lib.NavigationControl({ showCompass: false }), 'top-right');
         instance.getCanvas().setAttribute('aria-label', 'Carte simplifiée de Montréal et de la Rive-Sud');
-        setInteractive(instance, activeRef.current);
+        instance.getCanvas().tabIndex = -1;
         instance.on('load', () => { if (!disposed) setStatus('ready'); });
         instance.on('error', () => { if (!disposed) setStatus('error'); });
         resize = new ResizeObserver(() => {
@@ -121,13 +102,13 @@ export function MinimalTerritoryMap({ active }: { active: boolean }) {
     <div className="relative h-full w-full bg-background">
       <div
         ref={host}
-        inert={!active}
-        className={`territory-map h-full w-full ${active ? '' : 'pointer-events-none [&_.maplibregl-ctrl-top-right]:hidden'}`}
+        inert
+        className="territory-map h-full w-full pointer-events-none"
       />
       {status !== 'ready' && (
         <p role="status" className="absolute inset-0 flex items-center justify-center px-6 text-center text-[14px] text-muted-foreground bg-background">
           {status === 'error'
-            ? 'La carte est indisponible pour le moment. Vous pouvez l’ouvrir dans OpenStreetMap ci-dessous.'
+            ? 'La carte est indisponible pour le moment.'
             : 'Chargement de la carte…'}
         </p>
       )}

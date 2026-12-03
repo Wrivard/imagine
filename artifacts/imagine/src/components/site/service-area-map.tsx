@@ -1,11 +1,8 @@
-import { useState } from 'react';
 import { Link } from 'wouter';
-import { ArrowUpRight, MapPinned, Phone } from 'lucide-react';
+import { ArrowUpRight, Phone } from 'lucide-react';
 import { areas } from '@/content/site';
 import { business } from '@/content/business';
 import { MinimalTerritoryMap } from './minimal-territory-map';
-
-const mapUrl = 'https://www.openstreetmap.org/#map=10/45.52/-73.49';
 
 type Area = (typeof areas)[number];
 // Geographic grouping of the 11 published service areas — no added locations.
@@ -16,41 +13,22 @@ export const areaGroups: { id: string; title: string; note: string; cities: Area
 ];
 
 export function ServiceAreaMap() {
-  const [active, setActive] = useState(false);
   return (
-    <figure className="border border-border bg-card">
+    <figure className="relative border border-border bg-card">
       <div className="bg-secondary">
         <div
           id="territory-map"
-          role="region"
+          role="img"
           aria-label="Carte de Montréal et de la Rive-Sud"
-          aria-describedby="territory-map-caption"
           className="h-[300px] sm:h-[400px] lg:h-[460px] w-full"
         >
-          <MinimalTerritoryMap active={active} />
+          <MinimalTerritoryMap />
         </div>
       </div>
-      <figcaption id="territory-map-caption" className="flex flex-col md:flex-row md:items-center justify-between gap-x-6 gap-y-3 border-t border-border px-4 py-3">
-        <p className="caption text-muted-foreground max-w-[60ch]">
-          Fond de carte : <a className="underline underline-offset-2" href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, <a className="underline underline-offset-2" href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a> et <a className="underline underline-offset-2" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a>.
-          <span className="block mt-1">{active ? 'Carte interactive : désactivez-la pour reprendre le défilement.' : 'Activez la carte pour la déplacer ou zoomer.'}</span>
-        </p>
-        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[14px]">
-          <button
-            type="button"
-            onClick={() => setActive(value => !value)}
-            aria-pressed={active}
-            aria-controls="territory-map"
-            className={`inline-flex min-h-11 items-center gap-2 border px-3 transition-colors ${active ? 'border-accent-ink bg-primary/15 text-accent-ink' : 'border-border hover:border-foreground'}`}
-            data-testid="button-map-toggle"
-          >
-            <MapPinned className="h-4 w-4 text-accent" aria-hidden="true" />
-            {active ? 'Désactiver la carte' : 'Activer la carte'}
-          </button>
-          <a href={mapUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 link-u" data-testid="link-map-open">
-            Ouvrir dans OpenStreetMap <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          </a>
-        </div>
+      <figcaption aria-label="Sources cartographiques" className="absolute bottom-1 right-1 z-10 max-w-[calc(100%-8px)] bg-card/95 px-1.5 py-0.5 text-[10px] leading-4 text-muted-foreground">
+        <a className="underline underline-offset-2" href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>
+        {' · '}<a className="underline underline-offset-2" href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a>
+        {' · '}<a className="underline underline-offset-2" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a>
       </figcaption>
     </figure>
   );

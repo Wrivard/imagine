@@ -397,10 +397,6 @@ input::placeholder, textarea::placeholder { color: hsl(var(--muted-foreground));
 .field-line:focus { border-color: hsl(var(--accent-ink)); box-shadow: 0 1px 0 0 hsl(var(--accent-ink)); }
 .field-line[aria-invalid="true"] { border-color: hsl(var(--destructive)); }
 
-/* Keep the simplified map controls neutral and comfortably tappable. */
-.territory-map .maplibregl-ctrl-group { border: 1px solid hsl(var(--border)); border-radius: 0; box-shadow: none; }
-.territory-map .maplibregl-ctrl-group button { width: 44px; height: 44px; }
-.territory-map .maplibregl-ctrl-group button:focus-visible { outline: 2px solid hsl(var(--charcoal)); outline-offset: -3px; box-shadow: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
