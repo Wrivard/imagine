@@ -127,9 +127,6 @@ function Footer() {
             <p className="text-[15px] leading-relaxed opacity-80">{areas.slice(0, 6).join(', ')} et environs.</p>
           </div>
         </div>
-        <p aria-hidden="true" className="display select-none mt-24 text-[clamp(64px,15.5vw,240px)] leading-[.8] tracking-[-0.055em] text-[hsl(42_22%_92%/0.09)] whitespace-nowrap">
-          Imagine<span className="serif-i tracking-normal">.</span>
-        </p>
         <div className="mt-10 pt-6 border-t border-white/15 flex flex-col md:flex-row gap-3 md:items-center justify-between caption opacity-70">
           <span>© {new Date().getFullYear()} {business.legalName} — Licence RBQ {business.rbq}</span>
           <span className="flex gap-6">
