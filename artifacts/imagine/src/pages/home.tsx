@@ -25,14 +25,15 @@ function Hero() {
         <div className="grid grid-cols-12 gap-x-6 gap-y-10 items-end">
           <div className="col-span-12 lg:col-span-8">
             <p className="label text-muted-foreground">Construction et rénovation — depuis 2004</p>
-            <h1 id="hero-title" className="display mt-6 text-[clamp(52px,9.2vw,124px)]">
-              L’art de vivre,<br />
-              <span className="serif-i text-accent-ink underline decoration-primary decoration-[3px] underline-offset-8">dedans</span> comme<br className="sm:hidden" /> dehors.
+            <h1 id="hero-title" className="display mt-6 text-[clamp(44px,6.2vw,88px)]">
+              Patios à <span className="serif-i text-accent-ink underline decoration-primary decoration-[3px] underline-offset-8">Montréal</span>
+              <br />
+              et sur la Rive-Sud.
             </h1>
           </div>
           <div className="col-span-12 lg:col-span-4 lg:pb-3">
             <p className="text-[17px] sm:text-[18px] leading-relaxed max-w-[38ch]">
-              Patios, terrasses, structures extérieures et rénovations résidentielles. Des espaces conçus autour de votre façon de vivre.
+              Des terrasses aux rénovations résidentielles, en passant par les balcons, clôtures et pergolas.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col gap-3 sm:items-center lg:items-start">
               <Link href="/soumission" className="group inline-flex items-center justify-between gap-4 h-13 py-4 px-6 bg-primary text-primary-foreground hover:bg-primary-hover transition-colors font-medium text-[15px]" data-testid="link-hero-quote">
